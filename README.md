@@ -7,7 +7,7 @@ Mr D. Plumé, un coq ruiné, raconte l'évolution des prix entre 2016 et 2026 : 
 
 - Sharmeka MARIO JOY
 - Erwan ABGRALL
-- Babisha SATHIYAMORTHY
+- Babisha SATHIYAMOORTHY
 
 ## Contenu
 
