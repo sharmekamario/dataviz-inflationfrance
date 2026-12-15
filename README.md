@@ -1,4 +1,4 @@
-# MOD2VIE — l'inflation vue du poulailler
+# MOD2VIE - l'inflation vue du poulailler
 
 Site de datavisualisation réalisé pour la SAÉ 3.03 « Dataviz » (BUT MMI).
 Mr D. Plumé, un coq ruiné, raconte l'évolution des prix entre 2016 et 2026 : alimentation, carburants, transports (Navigo) et électricité.
