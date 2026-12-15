@@ -1,444 +1,525 @@
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <title>MOD2VIE - L'inflation vue du poulailler</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Patrick+Hand&family=Permanent+Marker&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Patrick+Hand&family=Permanent+Marker&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+
 </head>
+
 <body>
-<!--
-    Les positions viennent de ma maquette (1280px de large) :
-    --x = position horizontale, --y = position depuis le haut, --l = largeur
--->
-<div class="page">
+    
+    <div class="page">
 
-    <!-- Menu -->
-    <header>
-        <nav class="menu">
-            <a class="orange" href="#aliments">Aliments</a>
-            <a class="jaune" href="#carburant">Carburant</a>
-            <a class="logo" href="#accueil"><img src="images/logo.png" alt="MOD2VIE"></a>
-            <a class="vert" href="#transport">Transport</a>
-            <a class="noir" href="#electricite">Électricité</a>
-        </nav>
-    </header>
+        <!-- Navbar -->
+        <header>
+            <nav class="menu">
+                <a class="orange" href="#aliments">Aliments</a>
+                <a class="jaune" href="#carburant">Carburant</a>
+                <a class="logo" href="#accueil"><img src="images/logo.png" alt="MOD2VIE"></a>
+                <a class="vert" href="#transport">Transport</a>
+                <a class="noir" href="#electricite">Électricité</a>
+            </nav>
+        </header>
 
-    <!-- Accueil -->
-    <section class="accueil scene" id="accueil">
-        <img class="pos bord-g" src="images/nuage-gauche.png" alt="" style="--x:0; --y:2; --l:283">
-        <img class="pos" src="images/nuage-milieu.png" alt="" style="--x:364; --y:0; --l:524">
-        <img class="pos bord-d" src="images/nuage-droite.png" alt="" style="--x:912; --y:26; --l:368">
-        <div class="case">
-            <div class="photo encadre">
-                <div class="couverture">
-                    <img class="eclats" src="images/fond-eclats.jpg" alt="">
-                    <img class="coq-lit" src="images/coq-lit.png" alt="Mr D. Plumé pleure dans son lit">
-                    <p class="parole gauche">Salut, sniiff moi c’est Mr D. Plumé<br>Laissez-moi vous raconter sniff<br>comment l’inflation m’a mis sur la<br>paille …</p>
-                    <p class="parole droite">apprenez de mes<br>erreurs …</p>
+        <!-- Page d'accueil -->
+        <section class="accueil scene" id="accueil">
+            <img class="pos bord-g" src="images/nuage-gauche.png" alt="" style="--x:0; --y:2; --l:283">
+            <img class="pos" src="images/nuage-milieu.png" alt="" style="--x:364; --y:0; --l:524">
+            <img class="pos bord-d" src="images/nuage-droite.png" alt="" style="--x:912; --y:26; --l:368">
+            <div class="case">
+                <div class="photo encadre">
+                    <div class="couverture">
+                        <img class="eclats" src="images/fond-eclats.jpg" alt="">
+                        <img class="coq-lit" src="images/coq-lit.png" alt="Mr D. Plumé pleure dans son lit">
+                        <p class="parole gauche">Salut, sniiff moi c’est Mr D. Plumé<br>Laissez-moi vous raconter
+                            sniff<br>comment l’inflation m’a mis sur la<br>paille …</p>
+                        <p class="parole droite">apprenez de mes<br>erreurs …</p>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Le roi du poulailler -->
-    <section class="roi">
-        <svg class="vague" viewBox="0 950 1280 700" preserveAspectRatio="none">
-            <path fill="#fd7003" d="M 0 950 C 525 1000 705 1006 1285 950 L 1285 1594 C 666 1609 499 1604 0 1586 Z"/>
-        </svg>
-        <svg class="pos" viewBox="80 1062 1134 385" style="--x:80; --y:1062; --l:1134" aria-hidden="true"><path fill="#ffb881" d="M 80 1065 C 80 1063 82 1062 83 1062 C 525 1097 773 1096 1211 1062 C 1212 1062 1214 1063 1214 1065 L 1214 1444 C 1214 1446 1212 1447 1211 1447 C 777 1418 530 1417 83 1447 C 82 1447 80 1446 80 1444 Z"/></svg>
-        <p class="pos parole centre cadre" style="--x:247; --y:1139; --l:800; --h2:256">Pousse-toi de là, v’là le roi du<br>poulailler ! <b>GWAHAHA</b> !<br>Sauf que j’avais zéro idée que<br>l’inflation rôdait dans le coin pour me<br>plumer jusqu’à l’os…</p>
-        <img class="pos bord-d anim glisse sautille" src="images/coq-roi.png" alt="Le coq couronné avec ses pièces" style="--x:895; --y:1233; --l:385">
-    </section>
+        <!-- Mascotte version roi du poulailler -->
+        <section class="roi">
+            <svg class="vague" viewBox="0 950 1280 700" preserveAspectRatio="none">
+                <path fill="#fd7003"
+                    d="M 0 950 C 525 1000 705 1006 1285 950 L 1285 1594 C 666 1609 499 1604 0 1586 Z" />
+            </svg>
+            <svg class="pos" viewBox="80 1062 1134 385" style="--x:80; --y:1062; --l:1134" aria-hidden="true">
+                <path fill="#ffb881"
+                    d="M 80 1065 C 80 1063 82 1062 83 1062 C 525 1097 773 1096 1211 1062 C 1212 1062 1214 1063 1214 1065 L 1214 1444 C 1214 1446 1212 1447 1211 1447 C 777 1418 530 1417 83 1447 C 82 1447 80 1446 80 1444 Z" />
+            </svg>
+            <p class="pos parole centre cadre" style="--x:247; --y:1139; --l:800; --h2:256">Pousse-toi de là, v’là le
+                roi du<br>poulailler ! <b>GWAHAHA</b> !<br>Sauf que j’avais zéro idée que<br>l’inflation rôdait dans le
+                coin pour me<br>plumer jusqu’à l’os…</p>
+            <img class="pos bord-d anim glisse sautille" src="images/coq-roi.png" alt="Le coq couronné avec ses pièces"
+                style="--x:895; --y:1233; --l:385">
+        </section>
 
-    <!-- Supermarché -->
-    <section class="magasin scene" id="aliments">
-        <div class="case">
-            <div class="photo encadre">
-                <img class="fond" src="images/supermarche.jpg" alt="Le coq au supermarché avec son panier" width="2720" height="1530">
+        <!-- Scene au supermarché -->
+        <section class="magasin scene" id="aliments">
+            <div class="case">
+                <div class="photo encadre">
+                    <img class="fond" src="images/supermarche.jpg" alt="Le coq au supermarché avec son panier"
+                        width="2720" height="1530">
+                </div>
+                <div class="bulle anim" style="--px:23.7%; --py:19.5%; --pl:34.3%">
+                    <svg viewBox="276 1664 476 205">
+                        <path
+                            d="M280 1825L292 1795C293 1745 340 1652 522 1682C748 1720 608 1865 455 1865C395 1865 315 1825 315 1825Z" />
+                        <path class="contour"
+                            d="M 280 1825 L 278 1824 L 276 1827 L 280 1827 L 280 1825 Z M 292 1795 L 294 1796 L 294 1795 L 294 1795 L 292 1795 Z M 522 1682 L 521 1684 L 522 1682 Z M 315 1825 L 316 1823 L 316 1822 L 315 1822 L 315 1825 Z M 280 1825 L 282 1826 L 294 1796 L 292 1795 L 289 1794 L 278 1824 L 280 1825 Z M 292 1795 L 294 1795 C 295 1771 306 1735 340 1710 C 374 1685 431 1669 521 1684 L 522 1682 L 522 1680 C 431 1664 373 1680 337 1706 C 302 1732 290 1769 289 1795 L 292 1795 Z M 522 1682 L 521 1684 C 578 1694 611 1710 626 1728 C 634 1737 638 1747 638 1757 C 638 1766 635 1776 629 1786 C 616 1806 592 1825 561 1839 C 530 1853 493 1862 455 1862 L 455 1865 L 455 1867 C 494 1867 532 1858 563 1844 C 594 1830 620 1810 633 1789 C 639 1778 643 1767 643 1757 C 643 1746 639 1735 630 1725 C 613 1705 579 1689 522 1680 L 522 1682 Z M 455 1865 L 455 1862 C 425 1862 391 1853 363 1843 C 350 1838 338 1833 329 1829 C 325 1827 322 1826 320 1824 C 318 1824 318 1823 317 1823 C 317 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 315 1825 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 315 1828 315 1828 C 315 1828 316 1828 317 1829 C 320 1830 323 1832 327 1834 C 336 1837 348 1842 362 1847 C 389 1857 425 1867 455 1867 L 455 1865 Z M 315 1825 L 315 1822 L 280 1822 L 280 1825 L 280 1827 L 315 1827 L 315 1825 Z" />
+                    </svg>
+                    <p style="--cx:41.1%; --cy:52.2%; --f:23.3">COT-COT-QUOI ?!<br>8 BALLES LE PAQUET<br>DE GRAINES ?!
+                    </p>
+                </div>
             </div>
-        <div class="bulle anim" style="--px:23.7%; --py:19.5%; --pl:34.3%">
-            <svg viewBox="276 1664 476 205"><path d="M280 1825L292 1795C293 1745 340 1652 522 1682C748 1720 608 1865 455 1865C395 1865 315 1825 315 1825Z"/><path class="contour" d="M 280 1825 L 278 1824 L 276 1827 L 280 1827 L 280 1825 Z M 292 1795 L 294 1796 L 294 1795 L 294 1795 L 292 1795 Z M 522 1682 L 521 1684 L 522 1682 Z M 315 1825 L 316 1823 L 316 1822 L 315 1822 L 315 1825 Z M 280 1825 L 282 1826 L 294 1796 L 292 1795 L 289 1794 L 278 1824 L 280 1825 Z M 292 1795 L 294 1795 C 295 1771 306 1735 340 1710 C 374 1685 431 1669 521 1684 L 522 1682 L 522 1680 C 431 1664 373 1680 337 1706 C 302 1732 290 1769 289 1795 L 292 1795 Z M 522 1682 L 521 1684 C 578 1694 611 1710 626 1728 C 634 1737 638 1747 638 1757 C 638 1766 635 1776 629 1786 C 616 1806 592 1825 561 1839 C 530 1853 493 1862 455 1862 L 455 1865 L 455 1867 C 494 1867 532 1858 563 1844 C 594 1830 620 1810 633 1789 C 639 1778 643 1767 643 1757 C 643 1746 639 1735 630 1725 C 613 1705 579 1689 522 1680 L 522 1682 Z M 455 1865 L 455 1862 C 425 1862 391 1853 363 1843 C 350 1838 338 1833 329 1829 C 325 1827 322 1826 320 1824 C 318 1824 318 1823 317 1823 C 317 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 315 1825 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 315 1828 315 1828 C 315 1828 316 1828 317 1829 C 320 1830 323 1832 327 1834 C 336 1837 348 1842 362 1847 C 389 1857 425 1867 455 1867 L 455 1865 Z M 315 1825 L 315 1822 L 280 1822 L 280 1825 L 280 1827 L 315 1827 L 315 1825 Z"/></svg>
-            <p style="--cx:41.1%; --cy:52.2%; --f:23.3">COT-COT-QUOI ?!<br>8 BALLES LE PAQUET<br>DE GRAINES ?!</p>
-        </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Les tickets de caisse (prix d'aujourd'hui ramenés avec les indices Insee) -->
-    <section class="tickets">
-        <svg class="vague" viewBox="0 2250 1280 800" preserveAspectRatio="none">
-            <path fill="#fd7003" d="M -8 2290 C 497 2222 782 2227 1294 2299 L 1318 3050 L -28 3050 Z"/>
-            
-        </svg>
+        <!-- Les tckets de caisse -->
+        <section class="tickets">
+            <svg class="vague" viewBox="0 2250 1280 800" preserveAspectRatio="none">
+                <path fill="#fd7003" d="M -8 2290 C 497 2222 782 2227 1294 2299 L 1318 3050 L -28 3050 Z" />
 
-        <svg class="pos fond-clair" viewBox="0 2936 1287 1384" preserveAspectRatio="none" style="--y:2936" aria-hidden="true"><rect fill="#fd7003" x="0" y="3050" width="1287" height="1270"/><path fill="#ffa35b" d="M 0 3025 C 0 3025 148 3113 645 3025 C 1142 2936 1287 3073 1287 3073 L 1287 3801 C 1287 3801 1114 3740 645 3801 C 175 3862 0 3801 0 3801 Z"/></svg>
+            </svg>
 
-        <div class="pos ticket anim tombe t2016" style="--x:8; --y:2245; --l:440">
-            <div class="contenu">
-                <h3>Supermarché A2 Pattes</h3>
-                <p>123 Rue Principale<br>Date : 24/09/2016<br>Heure : 14h45</p>
-                <ul>
-                    <li><span>1 × Lait (1L)</span><i></i><span>0,83 €</span></li>
-                    <li><span>1 × Baguette</span><i></i><span>0,88 €</span></li>
-                    <li><span>1 × Œufs (x12)</span><i></i><span>2,75 €</span></li>
-                    <li><span>1 × Emmental (1kg)</span><i></i><span>7,86 €</span></li>
-                    <li><span>1 × Poulet (1kg)</span><i></i><span>6,11 €</span></li>
-                    <li><span>1 × Riz (1kg)</span><i></i><span>1,74 €</span></li>
-                    <li><span>1 × Pâtes (1kg)</span><i></i><span>1,53 €</span></li>
-                    <li><span>1 × Jus d’orange (1L)</span><i></i><span>1,88 €</span></li>
-                    <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>3,42 €</span></li>
-                    <li><span>Sous-total :</span><i></i><span>27,00 €</span></li>
-                    <li><span>Total :</span><i></i><span>27,00 €</span></li>
-                </ul>
-                <p class="merci">Merci pour votre visite !</p>
+            <svg class="pos fond-clair" viewBox="0 2936 1287 1384" preserveAspectRatio="none" style="--y:2936"
+                aria-hidden="true">
+                <rect fill="#fd7003" x="0" y="3050" width="1287" height="1270" />
+                <path fill="#ffa35b"
+                    d="M 0 3025 C 0 3025 148 3113 645 3025 C 1142 2936 1287 3073 1287 3073 L 1287 3801 C 1287 3801 1114 3740 645 3801 C 175 3862 0 3801 0 3801 Z" />
+            </svg>
+
+            <div class="pos ticket anim tombe t2016" style="--x:8; --y:2245; --l:440">
+                <div class="contenu">
+                    <h3>Supermarché A2 Pattes</h3>
+                    <p>123 Rue Principale<br>Date : 24/09/2016<br>Heure : 14h45</p>
+                    <ul>
+                        <li><span>1 × Lait (1L)</span><i></i><span>0,83 €</span></li>
+                        <li><span>1 × Baguette</span><i></i><span>0,88 €</span></li>
+                        <li><span>1 × Œufs (x12)</span><i></i><span>2,75 €</span></li>
+                        <li><span>1 × Emmental (1kg)</span><i></i><span>7,86 €</span></li>
+                        <li><span>1 × Poulet (1kg)</span><i></i><span>6,11 €</span></li>
+                        <li><span>1 × Riz (1kg)</span><i></i><span>1,74 €</span></li>
+                        <li><span>1 × Pâtes (1kg)</span><i></i><span>1,53 €</span></li>
+                        <li><span>1 × Jus d’orange (1L)</span><i></i><span>1,88 €</span></li>
+                        <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>3,42 €</span></li>
+                        <li><span>Sous-total :</span><i></i><span>27,00 €</span></li>
+                        <li><span>Total :</span><i></i><span>27,00 €</span></li>
+                    </ul>
+                    <p class="merci">Merci pour votre visite !</p>
+                </div>
             </div>
-        </div>
 
-        <div class="pos ticket anim tombe t2021" style="--x:852; --y:2272; --l:430">
-            <div class="contenu">
-                <h3>Supermarché A2 Pattes</h3>
-                <p>123 Rue Principale<br>Date : 18/03/2021<br>Heure : 14:37</p>
-                <ul>
-                    <li><span>1 × Lait (1L)</span><i></i><span>0,89 €</span></li>
-                    <li><span>1 × Baguette</span><i></i><span>0,92 €</span></li>
-                    <li><span>1 × Œufs (x12)</span><i></i><span>2,89 €</span></li>
-                    <li><span>1 × Emmental (1kg)</span><i></i><span>8,27 €</span></li>
-                    <li><span>1 × Poulet (1kg)</span><i></i><span>6,56 €</span></li>
-                    <li><span>1 × Riz (1kg)</span><i></i><span>1,73 €</span></li>
-                    <li><span>1 × Pâtes (1kg)</span><i></i><span>1,50 €</span></li>
-                    <li><span>1 × Jus d’orange (1L)</span><i></i><span>1,95 €</span></li>
-                    <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>3,49 €</span></li>
-                    <li><span>Sous-total :</span><i></i><span>28,20 €</span></li>
-                    <li><span>Total :</span><i></i><span>28,20 €</span></li>
-                </ul>
-                <p class="merci">Merci pour votre visite !</p>
+            <div class="pos ticket anim tombe t2021" style="--x:852; --y:2272; --l:430">
+                <div class="contenu">
+                    <h3>Supermarché A2 Pattes</h3>
+                    <p>123 Rue Principale<br>Date : 18/03/2021<br>Heure : 14:37</p>
+                    <ul>
+                        <li><span>1 × Lait (1L)</span><i></i><span>0,89 €</span></li>
+                        <li><span>1 × Baguette</span><i></i><span>0,92 €</span></li>
+                        <li><span>1 × Œufs (x12)</span><i></i><span>2,89 €</span></li>
+                        <li><span>1 × Emmental (1kg)</span><i></i><span>8,27 €</span></li>
+                        <li><span>1 × Poulet (1kg)</span><i></i><span>6,56 €</span></li>
+                        <li><span>1 × Riz (1kg)</span><i></i><span>1,73 €</span></li>
+                        <li><span>1 × Pâtes (1kg)</span><i></i><span>1,50 €</span></li>
+                        <li><span>1 × Jus d’orange (1L)</span><i></i><span>1,95 €</span></li>
+                        <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>3,49 €</span></li>
+                        <li><span>Sous-total :</span><i></i><span>28,20 €</span></li>
+                        <li><span>Total :</span><i></i><span>28,20 €</span></li>
+                    </ul>
+                    <p class="merci">Merci pour votre visite !</p>
+                </div>
             </div>
-        </div>
 
-        <div class="pos ticket anim tombe tactuel" style="--x:397; --y:2182; --l:482">
-            <div class="contenu">
-                <h3>Supermarché A2 Pattes</h3>
-                <p>123 Rue Principale<br>Date : aujourd’hui<br>Heure : à l’instant</p>
-                <ul>
-                    <li><span>1 × Lait (1L)</span><i></i><span>1,15 €</span></li>
-                    <li><span>1 × Baguette</span><i></i><span>1,10 €</span></li>
-                    <li><span>1 × Œufs (x12)</span><i></i><span>3,60 €</span></li>
-                    <li><span>1 × Emmental (1kg)</span><i></i><span>10,50 €</span></li>
-                    <li><span>1 × Poulet (1kg)</span><i></i><span>7,85 €</span></li>
-                    <li><span>1 × Riz (1kg)</span><i></i><span>2,20 €</span></li>
-                    <li><span>1 × Pâtes (1kg)</span><i></i><span>1,90 €</span></li>
-                    <li><span>1 × Jus d’orange (1L)</span><i></i><span>2,60 €</span></li>
-                    <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>4,00 €</span></li>
-                    <li><span>Sous-total :</span><i></i><span>34,90 €</span></li>
-                    <li><span>Total :</span><i></i><span>34,90 €</span></li>
-                </ul>
-                <p class="merci">Merci pour votre visite !</p>
+            <div class="pos ticket anim tombe tactuel" style="--x:397; --y:2182; --l:482">
+                <div class="contenu">
+                    <h3>Supermarché A2 Pattes</h3>
+                    <p>123 Rue Principale<br>Date : aujourd’hui<br>Heure : à l’instant</p>
+                    <ul>
+                        <li><span>1 × Lait (1L)</span><i></i><span>1,15 €</span></li>
+                        <li><span>1 × Baguette</span><i></i><span>1,10 €</span></li>
+                        <li><span>1 × Œufs (x12)</span><i></i><span>3,60 €</span></li>
+                        <li><span>1 × Emmental (1kg)</span><i></i><span>10,50 €</span></li>
+                        <li><span>1 × Poulet (1kg)</span><i></i><span>7,85 €</span></li>
+                        <li><span>1 × Riz (1kg)</span><i></i><span>2,20 €</span></li>
+                        <li><span>1 × Pâtes (1kg)</span><i></i><span>1,90 €</span></li>
+                        <li><span>1 × Jus d’orange (1L)</span><i></i><span>2,60 €</span></li>
+                        <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>4,00 €</span></li>
+                        <li><span>Sous-total :</span><i></i><span>34,90 €</span></li>
+                        <li><span>Total :</span><i></i><span>34,90 €</span></li>
+                    </ul>
+                    <p class="merci">Merci pour votre visite !</p>
+                </div>
             </div>
-        </div>
 
-        <img class="pos aliment" src="images/oeuf.png" alt="" style="--x:287; --y:2205; --l:217">
-        <img class="pos bord-d aliment" src="images/baguette.png" alt="" style="--x:985; --y:2068; --l:295">
-        <img class="pos bord-d aliment" src="images/poulet.png" alt="" style="--x:1071; --y:2809; --l:209">
-        <img class="pos bord-g aliment" src="images/fromage.png" alt="" style="--x:0; --y:2913; --l:132">
-    </section>
+            <img class="pos aliment" src="images/oeuf.png" alt="" style="--x:287; --y:2205; --l:217">
+            <img class="pos bord-d aliment" src="images/baguette.png" alt="" style="--x:985; --y:2068; --l:295">
+            <img class="pos bord-d aliment" src="images/poulet.png" alt="" style="--x:1071; --y:2809; --l:209">
+            <img class="pos bord-g aliment" src="images/fromage.png" alt="" style="--x:0; --y:2913; --l:132">
+        </section>
 
-    <!-- Graphique 1 : le panier du coq -->
-    <section class="panier">
-        <div class="pos carte carte-panier" style="--x:75; --y:3079; --l:1151">
-            <h2>Évolution du prix des aliments au fil des années</h2>
-            <label class="curseur">
-                2016
-                <input type="range" id="annee-panier" min="2016" max="2025" value="2025">
-                2025
-            </label>
-            <div id="colonnes"></div>
-            <p class="info" id="info-panier" aria-live="polite"></p>
-        </div>
-        <img class="pos bord-g aliment pates" src="images/pates.png" alt="" style="--x:0; --y:3460; --l:131">
-    </section>
-
-    <!-- La caisse -->
-    <section class="caisse">
-        <img class="pos respire" src="images/coq-caisse.png" alt="Le coq à la caisse" style="--x:246; --y:3727; --l:542">
-        <div class="pos contre" aria-hidden="true" style="--y:3846"></div>
-        <img class="pos bord-g" src="images/caisse-g.png" alt="" style="--x:0; --y:3846; --l:130">
-        <img class="pos" src="images/caisse-m.png" alt="" style="--x:130; --y:3846; --l:710">
-        <img class="pos bord-d" src="images/caisse-d.png" alt="" style="--x:840; --y:3846; --l:440">
-        <div class="pos bulle anim" style="--x:567; --y:3668; --l:524; --mx:455">
-            <svg viewBox="567 3668 524 268"><path d="M571 3881L584 3843C585 3781 638 3665 838 3702C1089 3750 935 3931 765 3931C698 3931 610 3881 610 3881Z"/><path class="contour" d="M 571 3881 L 569 3880 L 568 3883 L 571 3883 L 571 3881 Z M 584 3843 L 586 3844 L 586 3844 L 586 3843 L 584 3843 Z M 838 3702 L 838 3705 L 838 3702 Z M 610 3881 L 611 3879 L 610 3878 L 610 3878 L 610 3881 Z M 571 3881 L 573 3882 L 586 3844 L 584 3843 L 581 3843 L 569 3880 L 571 3881 Z M 584 3843 L 586 3843 C 587 3813 600 3769 638 3737 C 676 3706 738 3686 838 3705 L 838 3702 L 839 3700 C 738 3681 674 3700 635 3733 C 596 3766 582 3811 581 3843 L 584 3843 Z M 838 3702 L 838 3705 C 900 3717 937 3737 954 3760 C 972 3782 971 3808 957 3833 C 943 3858 916 3882 882 3899 C 848 3917 807 3928 765 3928 L 765 3931 L 765 3933 C 808 3933 849 3922 884 3904 C 919 3886 947 3862 961 3836 C 976 3809 977 3781 958 3757 C 940 3732 902 3712 839 3700 L 838 3702 Z M 765 3931 L 765 3928 C 732 3928 694 3916 663 3903 C 648 3897 635 3891 626 3886 C 621 3884 617 3882 615 3881 C 614 3880 613 3880 612 3879 C 612 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 610 3881 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 610 3884 C 610 3884 611 3884 612 3885 C 615 3887 619 3888 623 3891 C 633 3896 646 3902 661 3908 C 692 3921 731 3933 765 3933 L 765 3931 Z M 610 3881 L 610 3878 L 571 3878 L 571 3881 L 571 3883 L 610 3883 L 610 3881 Z"/></svg>
-            <p style="--cx:40.3%; --cy:54.5%; --f:31">Je suis plutôt à 2<br>pattes du paiement<br>refusé ?!</p>
-        </div>
-    </section>
-
-    <!-- Station essence -->
-    <section class="station scene" id="carburant">
-        <div class="case">
-            <img class="fond" src="images/station.jpg" alt="Le coq s'est trompé de carburant" width="2440" height="1664">
-        <img class="fumee anim-fumee" src="images/fumee.png" alt="" style="--px:41.2%; --py:-1.8%; --pl:52.1%">
-        <div class="bulle anim" style="--px:64.4%; --py:25.9%; --pl:25.5%">
-            <svg viewBox="852 4450 376 266"><path d="M856 4663L868 4626C869 4564 916 4450 1098 4487C1324 4534 1184 4712 1031 4712C971 4712 891 4663 891 4663Z"/><path class="contour" d="M 856 4663 L 854 4662 L 853 4665 L 856 4665 L 856 4663 Z M 868 4626 L 870 4627 L 870 4626 L 870 4626 L 868 4626 Z M 1098 4487 L 1097 4490 L 1098 4487 Z M 891 4663 L 892 4661 L 892 4660 L 891 4660 L 891 4663 Z M 856 4663 L 858 4664 L 870 4627 L 868 4626 L 865 4625 L 854 4662 L 856 4663 Z M 868 4626 L 870 4626 C 871 4596 883 4552 917 4521 C 951 4490 1007 4471 1097 4490 L 1098 4487 L 1098 4485 C 1007 4466 949 4485 913 4518 C 878 4550 866 4595 865 4626 L 868 4626 Z M 1098 4487 L 1097 4490 C 1153 4501 1186 4521 1202 4544 C 1218 4566 1217 4591 1204 4616 C 1192 4641 1168 4664 1137 4681 C 1106 4699 1069 4710 1031 4710 L 1031 4712 L 1031 4715 C 1070 4715 1108 4703 1139 4686 C 1171 4668 1196 4644 1209 4618 C 1222 4593 1223 4565 1206 4541 C 1189 4517 1155 4497 1098 4485 L 1098 4487 Z M 1031 4712 L 1031 4710 C 1002 4710 967 4697 940 4685 C 926 4679 914 4673 906 4668 C 901 4666 898 4664 896 4663 C 895 4662 894 4662 893 4661 C 893 4661 893 4661 893 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 891 4663 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 891 4666 C 891 4666 892 4666 893 4667 C 896 4669 899 4670 903 4673 C 912 4677 924 4684 937 4690 C 965 4702 1000 4715 1031 4715 L 1031 4712 Z M 891 4663 L 891 4660 L 856 4660 L 856 4663 L 856 4665 L 891 4665 L 891 4663 Z"/></svg>
-            <p style="--cx:51.9%; --cy:57.1%; --f:19.3">Pas cher, pas cher… j’ai<br>versé l’E85 à l’aveugle<br>pour économiser, adieu<br>mon moteuuur !</p>
-        </div>
-        </div>
-    </section>
-
-    <!-- La route : de 2016 à 2026 -->
-    <section class="route">
-        <svg class="vague" viewBox="0 5055 1280 1990" preserveAspectRatio="none">
-            <path fill="#ffd800" d="M 0 5098 C 0 5098 210 5052 627 5052 C 1062 5052 1280 5113 1280 5113 L 1280 6960 L 0 6960 Z"/>
-            <path class="trait" d="M 0 5098 C 0 5098 210 5052 627 5052 C 1062 5052 1280 5113 1280 5113"/>
-        </svg>
-        <img class="pos" src="images/route.png" alt="" style="--x:292; --y:5046; --l:938">
-
-        <!-- les traces de pattes apparaissent une par une -->
-        <div id="pattes">
-            <img class="pos patte" src="images/patte-1.png" alt="" style="--x:569; --y:5054; --l:18">
-            <img class="pos patte" src="images/patte-2.png" alt="" style="--x:540; --y:5075; --l:18">
-            <img class="pos patte" src="images/patte-3.png" alt="" style="--x:540; --y:5108; --l:18">
-            <img class="pos patte" src="images/patte-4.png" alt="" style="--x:514; --y:5124; --l:18">
-            <img class="pos patte" src="images/patte-5.png" alt="" style="--x:482; --y:5155; --l:23">
-            <img class="pos patte" src="images/patte-6.png" alt="" style="--x:447; --y:5186; --l:23">
-            <img class="pos patte" src="images/patte-7.png" alt="" style="--x:450; --y:5229; --l:23">
-            <img class="pos patte" src="images/patte-8.png" alt="" style="--x:418; --y:5252; --l:23">
-            <img class="pos patte" src="images/patte-9.png" alt="" style="--x:379; --y:5315; --l:25">
-            <img class="pos patte" src="images/patte-10.png" alt="" style="--x:339; --y:5348; --l:26">
-            <img class="pos patte" src="images/patte-11.png" alt="" style="--x:341; --y:5395; --l:26">
-            <img class="pos patte" src="images/patte-12.png" alt="" style="--x:305; --y:5419; --l:26">
-            <img class="pos patte" src="images/patte-13.png" alt="" style="--x:281; --y:5532; --l:38">
-            <img class="pos patte" src="images/patte-14.png" alt="" style="--x:284; --y:5610; --l:39">
-            <img class="pos patte" src="images/patte-15.png" alt="" style="--x:344; --y:5650; --l:38">
-            <img class="pos patte" src="images/patte-16.png" alt="" style="--x:341; --y:5716; --l:39">
-            <img class="pos patte" src="images/patte-17.png" alt="" style="--x:373; --y:5778; --l:42">
-            <img class="pos patte" src="images/patte-18.png" alt="" style="--x:377; --y:5863; --l:42">
-            <img class="pos patte" src="images/patte-19.png" alt="" style="--x:442; --y:5907; --l:42">
-            <img class="pos patte" src="images/patte-20.png" alt="" style="--x:439; --y:5978; --l:42">
-            <img class="pos patte" src="images/patte-21.png" alt="" style="--x:435; --y:5820; --l:34">
-            <img class="pos patte" src="images/patte-22.png" alt="" style="--x:447; --y:6141; --l:52">
-            <img class="pos patte" src="images/patte-23.png" alt="" style="--x:518; --y:6198; --l:52">
-            <img class="pos patte" src="images/patte-24.png" alt="" style="--x:543; --y:6290; --l:48">
-            <img class="pos patte" src="images/patte-25.png" alt="" style="--x:577; --y:6374; --l:48">
-            <img class="pos patte" src="images/patte-26.png" alt="" style="--x:646; --y:6334; --l:47">
-            <img class="pos patte" src="images/patte-27.png" alt="" style="--x:666; --y:6422; --l:47">
-            <img class="pos patte" src="images/patte-28.png" alt="" style="--x:743; --y:6456; --l:46">
-            <img class="pos patte" src="images/patte-29.png" alt="" style="--x:752; --y:6531; --l:47">
-            <img class="pos patte" src="images/patte-30.png" alt="" style="--x:886; --y:6632; --l:47">
-            <img class="pos patte" src="images/patte-31.png" alt="" style="--x:906; --y:6720; --l:47">
-            <img class="pos patte" src="images/patte-32.png" alt="" style="--x:983; --y:6754; --l:46">
-            <img class="pos patte" src="images/patte-33.png" alt="" style="--x:992; --y:6829; --l:47">
-        </div>
-
-        <img class="pos bord-g anim glisse-gauche image-cliquable" tabindex="0" src="images/panneau-2016.png" alt="Prix en 2016 : SP95 1,28 €, SP98 1,36 €, E85 0,69 €, gazole 1,12 €" style="--x:0; --y:5020; --l:445">
-        <img class="pos bord-d anim glisse image-cliquable" tabindex="0" src="images/panneau-2021.png" alt="Prix en 2021 : SP95 1,55 €, SP98 1,61 €, E85 0,68 €, gazole 1,43 €" style="--x:722; --y:5448; --l:558">
-        <img class="pos bord-g anim glisse-gauche image-cliquable" tabindex="0" src="images/panneau-2026.png" alt="Prix en 2026 : SP95 1,97 €, SP98 2,01 €, E85 0,88 €, gazole 2,00 €" style="--x:19; --y:6045; --l:559">
-
-        <img class="pos bord-d pompe" src="images/pompe.png" alt="" style="--x:819; --y:4992; --l:461">
-        <!-- les gouttes ouvrent le graphique des carburants -->
-        <button class="pos goutte" data-carburant="gazole" style="--x:795; --y:5165; --l:214"><img src="images/goutte-gazole.png" alt="Gazole : +79 %. Voir le graphique"></button>
-        <button class="pos goutte" data-carburant="sp95" style="--x:731; --y:5301; --l:175"><img src="images/goutte-sp95.png" alt="SP95 : +54 %. Voir le graphique"></button>
-        <p class="pos clique" style="--x:690; --y:5520; --l:240">clique sur une goutte !</p>
-
-        <p class="pos chanson chanson1 cadre" style="--x:990; --y:5399; --l:250; --h2:169">2 kilomètres à<br>pattes ça use ça<br>useeeuhh …</p>
-        <img class="pos note" src="images/notes-1.png" alt="" style="--x:1230; --y:5474; --l:28">
-        <p class="pos chanson chanson2 cadre" style="--x:55; --y:5846; --l:260; --h2:151">10 kilomètres à<br>pattes ça use les<br>souliers …</p>
-        <img class="pos note" src="images/notes-2.png" alt="" style="--x:35; --y:5915; --l:97">
-
-        <img class="pos" id="velo" src="images/coq-velo.png" alt="Le coq épuisé sur un petit vélo" style="--x:870; --y:6556; --l:410">
-        <div class="pos bulle anim" style="--x:591; --y:6418; --l:404; --mx:420">
-            <svg viewBox="591 6418 404 290"><path d="M993 6648L980 6605C979 6534 927 6401 729 6444C481 6499 634 6705 802 6705C867 6705 955 6648 955 6648Z"/><path class="contour" d="M 993 6648 L 995 6647 L 996 6651 L 993 6651 L 993 6648 Z M 980 6605 L 978 6606 L 978 6606 L 978 6605 L 980 6605 Z M 729 6444 L 730 6447 L 729 6444 Z M 955 6648 L 953 6646 L 954 6646 L 955 6646 L 955 6648 Z M 993 6648 L 991 6649 L 978 6606 L 980 6605 L 983 6605 L 995 6647 L 993 6648 Z M 980 6605 L 978 6605 C 977 6570 964 6520 927 6484 C 890 6448 828 6425 730 6447 L 729 6444 L 728 6442 C 828 6420 892 6443 930 6480 C 969 6517 982 6569 983 6605 L 980 6605 Z M 729 6444 L 730 6447 C 668 6460 632 6483 614 6509 C 597 6535 598 6565 612 6594 C 640 6651 719 6703 802 6703 L 802 6705 L 802 6708 C 717 6708 636 6655 607 6596 C 593 6566 592 6535 610 6507 C 629 6479 666 6456 728 6442 L 729 6444 Z M 802 6705 L 802 6703 C 834 6703 872 6688 902 6674 C 917 6667 930 6660 939 6655 C 943 6652 947 6650 950 6648 C 951 6648 952 6647 952 6647 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 955 6648 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 955 6651 955 6651 C 954 6651 953 6652 952 6653 C 950 6654 946 6656 941 6659 C 932 6664 919 6672 904 6679 C 874 6693 835 6708 802 6708 L 802 6705 Z M 955 6648 L 955 6646 L 993 6646 L 993 6648 L 993 6651 L 955 6651 L 955 6648 Z"/></svg>
-            <p style="--cx:49.8%; --cy:48.6%; --f:27">Nom d’un bec !<br>Un vélo ! Après deux<br>heures à pattes, j’ai<br>les plumes en feu !</p>
-        </div>
-        <div class="pos damier" aria-hidden="true" style="--y:6901"></div>
-    </section>
-
-    <!-- Le métro -->
-    <section class="metro scene" id="transport">
-        <div class="case">
-            <div class="photo encadre">
-                <img class="fond" src="images/metro.jpg" alt="Le coq dans un métro rempli de poules" width="2383" height="1728">
+        <!-- Graphique aliments -->
+        <section class="panier">
+            <div class="pos carte carte-panier" style="--x:75; --y:3079; --l:1151">
+                <h2>Évolution du prix des aliments au fil des années</h2>
+                <label class="curseur">
+                    2016
+                    <input type="range" id="annee-panier" min="2016" max="2025" value="2025">
+                    2025
+                </label>
+                <div id="colonnes"></div>
+                <p class="info" id="info-panier" aria-live="polite"></p>
             </div>
-        <div class="bulle anim" style="--px:49.5%; --py:29.1%; --pl:21.4%">
-            <svg viewBox="634 7140 302 225"><path d="M638 7318L647 7285C648 7230 686 7129 832 7162C1013 7204 901 7361 778 7361C730 7361 666 7318 666 7318Z"/><path class="contour" d="M 638 7318 L 636 7317 L 635 7320 L 638 7320 L 638 7318 Z M 647 7285 L 650 7286 L 650 7285 L 650 7285 L 647 7285 Z M 832 7162 L 831 7165 L 832 7162 Z M 666 7318 L 667 7316 L 667 7315 L 666 7315 L 666 7318 Z M 638 7318 L 640 7318 L 650 7286 L 647 7285 L 645 7284 L 636 7317 L 638 7318 Z M 647 7285 L 650 7285 C 650 7258 660 7220 687 7193 C 714 7165 759 7149 831 7165 L 832 7162 L 832 7160 C 759 7143 712 7160 684 7189 C 655 7218 645 7257 645 7285 L 647 7285 Z M 832 7162 L 831 7165 C 876 7175 902 7192 915 7212 C 928 7232 927 7254 917 7276 C 897 7320 839 7359 778 7359 L 778 7361 L 778 7364 C 841 7364 900 7324 921 7278 C 932 7255 933 7231 919 7210 C 906 7188 878 7170 832 7160 L 832 7162 Z M 778 7361 L 778 7359 C 755 7359 727 7348 705 7337 C 694 7332 685 7326 678 7322 C 675 7320 672 7319 670 7317 C 669 7317 669 7316 668 7316 C 668 7316 668 7316 668 7316 C 668 7316 668 7316 668 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 666 7318 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 666 7321 667 7321 668 7322 C 669 7323 672 7324 676 7327 C 682 7331 692 7336 703 7342 C 725 7352 754 7364 778 7364 L 778 7361 Z M 666 7318 L 666 7315 L 638 7315 L 638 7318 L 638 7320 L 666 7320 L 666 7318 Z"/></svg>
-            <p style="--cx:52.0%; --cy:55.1%; --f:17.6">Même le train me picore<br>le moral… encore un<br>retard, j’suis bon pour<br>la brochette !</p>
-        </div>
-        </div>
-    </section>
+            <img class="pos bord-g aliment pates" src="images/pates.png" alt="" style="--x:0; --y:3460; --l:131">
+        </section>
 
-    <!-- Paris et le Navigo -->
-    <section class="paris">
-        <svg class="vague" viewBox="0 7830 1280 1710" preserveAspectRatio="none">
-            <path fill="#4baf50" d="M 0 7835 C 293 7797 615 7785 615 7785 C 1032 7785 1282 7835 1282 7835 L 1282 9540 L 0 9540 Z"/>
-            <path class="trait" d="M 0 7835 C 293 7797 615 7785 615 7785 C 1032 7785 1282 7835 1282 7835"/>
-        </svg>
-        <svg class="pos paris-fond" viewBox="-1280 0 3840 1343" aria-hidden="true" style="--x:-1280; --y:7865; --l:3840">
-            <defs>
-                <path id="ville" fill-rule="evenodd" d="M1084.0 61.2L1082.0 62.8L1081.0 65.3L1080.8 92.0L1080.1 94.0L1077.9 96.7L1076.9 99.3L1076.8 103.3L1078.1 108.7L1077.0 112.0L1076.7 115.3L1077.9 121.3L1076.9 125.3L1076.7 129.3L1077.6 132.7L1076.8 137.3L1075.7 138.7L1066.7 144.6L1062.7 148.0L1058.0 154.0L1056.2 157.3L1055.0 158.7L1053.3 164.0L1053.2 178.7L1054.5 182.0L1057.5 184.7L1057.8 187.3L1057.3 188.1L1056.0 188.9L1052.6 189.3L1051.5 190.7L1050.7 193.3L1051.0 201.3L1052.4 204.7L1056.7 212.0L1059.0 220.0L1059.8 226.7L1059.8 265.3L1059.1 321.3L1058.6 328.0L1058.5 340.7L1057.8 344.7L1056.7 395.3L1055.9 399.3L1056.0 406.0L1055.1 410.0L1054.3 437.3L1053.2 455.3L1052.6 459.3L1051.2 494.7L1049.7 512.7L1048.9 531.3L1047.3 540.7L1046.7 548.0L1046.1 563.3L1044.9 574.0L1043.4 599.3L1041.8 612.7L1041.0 626.0L1039.1 638.0L1038.2 652.0L1036.6 665.3L1035.6 681.3L1034.3 689.3L1033.3 703.8L1031.4 713.3L1030.7 722.7L1029.2 733.3L1027.9 748.7L1027.4 750.0L1026.7 750.7L1022.0 751.9L1018.7 755.2L1016.7 755.6L1008.7 755.8L1006.7 757.1L1005.4 759.3L1005.3 766.7L1003.0 771.3L1002.9 772.7L1004.1 776.0L1007.9 791.3L1010.3 795.3L1011.3 796.4L1014.1 797.3L1014.8 798.7L1013.8 801.3L1012.1 813.3L1010.8 817.3L1010.2 822.0L1007.9 828.7L1007.0 834.7L1002.6 853.3L1002.2 856.7L1000.0 862.0L999.5 865.3L997.7 871.3L994.2 886.7L992.4 890.0L988.2 906.7L986.2 913.3L984.5 916.7L980.7 930.7L979.3 934.0L978.4 937.3L976.7 940.1L975.5 944.7L970.7 958.9L969.1 961.3L967.7 965.3L966.0 966.9L964.0 967.5L946.0 967.4L944.0 967.7L942.4 969.3L941.9 971.3L942.2 973.3L944.3 978.7L944.2 990.7L941.6 996.7L941.0 999.3L941.0 1002.0L942.1 1005.3L943.0 1010.0L943.0 1016.7L941.8 1024.7L939.5 1032.0L937.3 1035.3L936.7 1037.3L933.8 1043.3L927.3 1054.2L923.5 1062.0L921.7 1064.0L918.0 1072.0L915.7 1076.0L914.0 1078.1L908.0 1090.0L903.7 1096.7L900.3 1104.0L898.2 1106.7L894.7 1113.9L892.0 1118.7L890.5 1120.7L884.3 1132.7L882.6 1134.7L881.5 1137.3L879.5 1140.0L876.7 1141.6L875.7 1142.7L875.3 1145.8L873.2 1150.7L872.0 1151.4L870.0 1151.5L865.5 1150.0L864.3 1146.0L869.3 1143.9L874.2 1144.0L875.2 1143.3L874.1 1142.0L872.7 1141.6L868.7 1141.9L865.3 1141.4L860.0 1141.2L857.3 1141.7L856.4 1142.7L856.4 1143.3L858.0 1144.8L861.3 1145.4L862.4 1146.0L861.0 1148.7L856.0 1151.6L854.7 1151.7L853.7 1150.7L854.3 1148.0L854.1 1145.3L854.4 1142.7L853.5 1137.3L853.6 1091.3L854.2 1090.0L856.1 1088.0L856.2 1085.3L858.4 1080.7L858.5 1076.0L858.0 1074.3L855.9 1072.7L855.2 1070.0L854.0 1069.1L852.0 1068.8L850.4 1067.3L850.1 1062.0L848.6 1059.3L848.3 1056.7L847.6 1000.0L847.0 994.0L847.0 976.7L846.4 970.7L846.3 950.7L845.9 946.7L845.3 877.3L844.3 873.3L844.4 854.0L843.6 849.3L843.6 830.0L843.0 824.0L842.8 781.3L842.4 776.7L842.4 757.3L841.7 751.3L841.7 733.3L841.1 727.3L840.4 665.3L837.5 650.7L835.7 646.7L834.9 642.0L833.1 636.0L829.6 618.7L827.8 614.7L826.8 608.7L826.0 607.4L824.7 608.0L823.3 610.7L821.6 618.7L819.8 622.7L818.9 628.7L814.7 645.5L814.1 649.3L811.9 654.7L811.5 658.7L809.8 665.3L808.4 769.3L807.8 775.3L807.8 794.7L807.1 798.7L806.5 866.0L806.0 872.0L806.1 891.3L805.2 896.0L805.2 915.3L804.3 921.3L803.6 988.0L803.2 994.0L803.2 1012.0L802.6 1018.0L802.6 1035.3L801.9 1042.0L801.9 1056.7L801.6 1059.3L800.6 1062.7L800.4 1067.3L799.3 1068.4L796.7 1069.1L795.5 1070.0L795.0 1072.0L792.4 1074.7L791.9 1076.0L792.1 1080.0L794.2 1085.3L794.2 1088.0L794.7 1088.9L796.7 1090.3L797.2 1091.3L797.4 1098.0L796.7 1100.1L794.7 1099.9L793.4 1098.7L790.9 1095.3L783.8 1088.7L782.7 1087.1L780.7 1085.5L775.3 1079.3L763.1 1067.3L761.3 1064.9L748.0 1051.7L745.3 1048.3L733.3 1036.5L730.0 1032.5L725.8 1028.7L718.0 1020.8L714.6 1016.7L702.7 1005.1L698.7 1000.3L692.6 994.7L682.8 984.0L679.3 980.9L667.3 968.0L662.4 963.3L657.1 957.3L651.1 951.3L648.7 950.2L646.7 951.2L642.0 955.8L635.3 961.4L633.9 963.3L631.3 965.2L619.3 976.1L616.7 977.8L614.7 980.2L608.6 985.3L604.7 989.3L582.7 1008.7L581.0 1010.7L574.0 1016.5L570.7 1020.0L565.3 1024.3L555.3 1033.8L548.7 1039.3L546.7 1041.6L538.6 1048.0L532.0 1054.6L530.0 1055.8L528.7 1057.5L521.0 1064.0L517.8 1067.3L515.0 1069.3L508.2 1076.0L496.0 1086.5L494.2 1088.7L486.2 1095.3L484.5 1097.3L478.1 1102.7L476.7 1104.4L468.7 1111.0L464.0 1115.7L462.7 1116.1L462.0 1115.6L461.3 1113.3L461.4 1068.0L460.9 1065.3L459.5 1062.0L459.1 1058.7L459.1 1018.7L459.8 1016.7L461.2 1015.3L461.2 1014.7L459.3 1012.5L457.3 1008.7L455.7 1004.0L455.3 999.3L452.7 996.7L451.9 994.7L451.8 978.7L453.3 974.0L452.9 972.7L452.0 971.9L449.5 968.0L449.1 965.3L449.2 944.0L450.6 939.3L453.1 937.3L453.7 936.0L452.9 934.0L450.0 931.3L449.6 927.3L448.4 923.3L448.4 893.3L448.6 892.0L450.3 889.3L451.2 886.0L453.8 882.0L453.6 880.7L453.0 880.0L450.7 878.9L450.8 876.7L450.1 873.3L450.5 871.3L453.3 869.5L453.7 868.7L452.7 867.6L450.4 866.7L450.3 866.0L451.8 863.3L453.7 861.3L454.9 858.7L453.6 855.3L454.2 850.7L453.9 845.3L454.7 842.0L454.1 841.3L453.3 841.2L451.3 841.8L450.5 842.7L449.4 846.7L448.0 847.9L446.8 847.3L446.0 846.0L445.4 843.3L443.6 840.7L443.8 839.3L445.4 838.0L445.8 836.7L444.8 830.0L445.5 827.3L445.3 825.5L444.7 824.9L442.7 827.0L440.7 827.5L440.0 827.6L439.6 826.0L439.7 749.3L440.3 745.3L440.0 741.3L440.3 739.3L442.7 735.3L440.9 732.7L439.8 730.0L437.3 728.4L436.0 726.9L434.0 722.7L434.0 720.7L435.6 718.0L435.3 716.1L433.3 713.7L431.9 710.7L428.7 708.7L428.2 707.3L428.6 706.0L432.6 701.3L432.8 696.0L430.6 688.7L433.1 683.3L432.0 682.8L430.0 684.2L428.7 684.0L427.9 682.7L426.7 678.7L425.3 676.6L424.0 675.7L419.1 675.3L416.0 671.1L414.0 671.3L412.9 670.7L409.8 665.3L409.0 662.7L409.0 660.0L408.7 659.3L408.0 659.1L407.3 660.0L407.0 662.0L404.7 664.4L402.1 669.3L400.5 673.3L400.2 676.0L398.0 677.6L325.3 677.6L321.3 676.5L315.3 676.3L314.0 676.5L312.0 677.6L307.8 682.7L306.0 688.0L304.8 694.0L303.2 695.3L302.3 696.7L301.3 708.7L300.2 712.0L300.1 714.7L299.4 717.3L298.7 719.1L295.7 719.3L294.9 720.0L294.4 721.3L294.3 726.7L293.3 731.3L294.4 735.3L294.4 741.3L293.6 745.3L292.2 748.7L291.7 750.7L291.9 752.0L293.0 754.7L293.4 757.3L293.3 804.0L292.9 806.7L291.3 810.8L290.7 811.2L290.2 810.7L289.6 808.7L288.7 807.4L287.3 807.5L286.4 808.7L286.3 839.3L285.3 841.3L282.7 842.1L224.0 842.1L222.7 841.8L221.5 840.7L221.1 839.3L221.2 830.0L220.2 818.7L220.3 814.0L221.1 811.3L221.1 809.3L220.7 808.3L220.0 807.8L219.0 808.0L218.2 808.7L218.1 809.3L218.6 811.3L218.0 811.8L217.3 811.6L216.4 810.0L214.2 808.0L213.5 805.3L213.4 757.3L213.8 754.0L215.5 751.3L213.4 745.3L212.4 738.0L212.4 736.0L213.6 731.3L212.3 725.3L212.8 720.7L212.0 719.4L208.0 719.3L206.6 714.7L205.7 709.3L204.5 696.7L201.3 691.3L200.3 684.7L199.7 683.3L194.7 677.5L192.0 676.4L187.3 676.2L183.3 677.4L180.7 677.6L108.0 677.6L106.5 676.0L106.1 672.0L101.8 664.0L100.8 659.3L100.0 658.8L98.8 660.0L98.2 662.7L96.6 665.3L95.3 668.7L94.2 670.0L90.0 671.6L88.3 674.7L87.3 675.5L82.7 675.9L81.3 676.6L79.3 681.8L78.0 683.1L76.7 683.4L74.0 682.6L73.3 683.1L73.3 684.0L74.8 685.3L76.3 688.7L74.1 696.0L74.8 699.3L74.4 701.3L75.1 702.7L77.4 704.7L78.2 706.0L78.3 707.3L77.4 708.7L75.8 710.0L74.3 712.7L71.2 716.7L71.3 718.0L72.4 719.3L72.9 720.7L72.9 722.7L72.0 725.3L69.3 728.6L67.3 729.9L66.5 732.7L64.7 734.2L64.2 735.3L67.0 740.0L66.9 744.7L67.5 751.3L67.5 824.0L67.1 829.3L66.7 830.9L66.0 831.2L64.1 826.0L63.3 825.7L62.5 826.7L62.3 830.0L61.5 833.3L61.7 836.7L62.9 840.7L61.8 845.3L60.7 847.0L58.7 847.6L57.4 846.7L56.7 843.3L55.3 841.6L53.3 840.8L52.7 841.0L52.1 842.0L52.3 843.3L53.7 845.3L53.1 850.7L53.9 855.3L53.7 856.0L52.2 857.3L51.8 858.7L56.6 866.0L56.4 866.7L53.2 868.7L53.5 869.3L55.3 870.2L56.7 871.3L56.9 872.7L56.4 878.7L56.0 879.4L54.0 880.3L53.8 881.3L54.6 884.7L56.4 887.3L57.1 890.0L58.4 892.7L58.4 923.3L57.1 927.3L56.8 931.3L54.3 934.0L53.6 936.0L54.0 937.1L55.9 938.7L56.7 940.0L57.6 944.7L57.7 964.7L57.0 968.7L54.7 972.0L54.2 973.3L54.7 979.3L54.7 993.3L54.3 996.0L52.0 998.7L51.4 1004.0L48.3 1011.3L46.3 1014.7L47.2 1018.7L47.2 1052.7L47.2 1060.0L46.2 1070.0L46.0 1228.0L45.3 1229.3L42.7 1230.0L22.0 1230.0L20.0 1229.7L18.7 1228.9L18.2 1226.0L18.3 423.3L17.7 420.0L16.7 419.0L9.3 418.9L7.8 418.0L7.4 416.0L7.3 407.3L7.6 406.0L8.7 404.9L14.0 403.1L15.0 402.0L15.1 396.0L14.5 394.7L13.3 393.7L11.3 393.6L8.0 394.7L0.0 394.6L-0.3 396.0L-0.3 1334.0L0.0 1335.6L1279.3 1335.6L1279.7 1334.0L1279.7 1212.7L1279.3 1211.8L1274.0 1211.5L1261.7 1206.0L1262.0 1205.0L1263.3 1204.4L1279.3 1204.4L1279.6 1204.0L1279.6 1201.3L1279.3 1200.9L1260.0 1201.0L1258.7 1200.8L1257.9 1200.0L1258.8 1197.3L1265.8 1191.3L1273.3 1183.9L1275.3 1183.1L1279.3 1184.3L1279.7 1183.3L1279.6 1173.3L1279.3 1172.9L1275.3 1176.5L1272.7 1176.9L1268.7 1175.1L1265.9 1173.3L1257.1 1170.0L1256.0 1169.3L1255.8 1168.7L1256.2 1168.0L1257.3 1167.6L1262.0 1167.2L1274.7 1168.3L1279.3 1169.8L1279.6 1169.3L1279.7 1148.0L1279.3 1146.4L1278.1 1146.0L1277.5 1145.3L1278.0 1144.8L1279.3 1144.8L1279.7 1142.7L1279.3 1141.3L1271.3 1141.5L1265.3 1140.7L1264.5 1140.0L1266.0 1139.3L1279.3 1139.4L1279.7 1137.3L1279.3 1134.0L1260.7 1134.2L1259.3 1133.7L1258.8 1132.7L1259.0 1132.0L1263.4 1128.7L1267.3 1124.5L1272.0 1120.5L1272.7 1120.4L1274.0 1121.1L1275.5 1122.7L1279.3 1129.7L1279.7 1127.3L1279.5 1116.7L1276.2 1110.0L1272.0 1103.3L1268.3 1095.3L1266.5 1093.3L1260.4 1081.3L1256.1 1074.7L1255.5 1072.7L1252.7 1067.4L1250.7 1065.1L1245.2 1054.0L1243.0 1051.3L1237.9 1041.3L1236.9 1038.7L1234.9 1036.0L1232.5 1030.0L1229.8 1020.0L1229.6 1015.3L1229.8 1008.0L1231.6 1003.3L1231.7 997.3L1228.5 991.3L1228.2 988.7L1228.2 978.7L1230.8 972.7L1230.6 970.0L1229.3 968.1L1228.0 967.3L1208.0 967.5L1206.1 966.7L1203.9 964.0L1200.3 952.7L1198.7 949.3L1198.0 946.1L1195.7 942.0L1192.4 930.0L1190.5 925.3L1190.1 922.7L1188.0 918.7L1187.5 916.0L1185.7 910.7L1182.2 897.3L1180.5 894.0L1179.5 889.3L1177.9 884.7L1176.8 878.7L1175.1 873.3L1174.4 868.7L1172.4 864.7L1171.4 858.7L1170.3 855.3L1166.2 836.0L1164.5 832.0L1163.9 827.3L1162.2 821.3L1161.0 812.0L1159.3 805.3L1158.8 800.7L1158.0 798.7L1158.7 797.3L1162.3 795.3L1163.6 793.3L1164.6 788.7L1166.4 785.3L1167.3 780.7L1168.8 776.7L1169.6 772.0L1168.9 769.3L1167.6 768.0L1167.1 766.7L1167.0 758.7L1166.0 756.8L1164.7 756.0L1162.0 755.6L1155.3 755.6L1154.0 754.9L1152.7 753.3L1150.0 751.4L1146.7 751.0L1145.2 748.7L1144.4 744.0L1143.0 728.0L1141.9 724.7L1140.9 718.0L1140.2 707.3L1139.4 704.0L1138.9 699.3L1137.4 678.7L1135.9 667.3L1135.5 660.0L1133.0 642.7L1132.7 634.0L1130.7 615.3L1129.6 595.3L1128.0 581.3L1127.3 566.0L1126.4 563.3L1125.1 550.7L1124.4 532.7L1123.8 526.7L1123.1 524.0L1121.8 490.0L1120.5 478.0L1119.5 448.7L1118.7 444.7L1118.7 438.7L1117.7 435.3L1116.5 396.7L1116.0 392.7L1115.9 384.0L1115.3 380.0L1114.0 317.3L1114.0 297.3L1113.3 293.3L1113.4 250.7L1112.7 246.7L1112.7 229.3L1115.2 214.0L1117.7 208.0L1121.6 202.7L1122.0 201.3L1122.1 192.7L1121.5 190.7L1120.7 189.8L1119.3 189.1L1116.0 188.7L1115.1 188.0L1114.6 186.7L1115.0 184.7L1118.4 181.3L1119.4 179.3L1119.5 164.7L1118.9 162.0L1114.2 153.3L1108.7 146.8L1103.3 142.6L1096.8 138.7L1096.1 137.3L1094.9 132.7L1096.0 129.3L1095.9 125.3L1094.2 122.0L1094.3 120.7L1096.0 116.7L1095.9 112.7L1095.5 111.3L1094.4 110.0L1093.9 108.7L1095.8 104.0L1095.9 100.0L1095.6 98.7L1091.9 92.7L1091.5 90.7L1091.5 65.3L1090.0 61.9L1087.3 60.9ZM1068.0 261.2L1066.7 262.1L1066.3 265.3L1067.3 266.3L1069.3 266.1L1070.7 264.0L1070.9 262.7L1069.3 261.4ZM1104.0 261.2L1102.0 262.0L1101.4 263.3L1102.5 265.3L1104.6 266.7L1105.7 266.7L1106.4 266.0L1106.5 263.3L1106.0 261.3L1105.3 260.9ZM1082.0 261.9L1081.1 262.7L1081.1 264.0L1082.0 265.1L1082.7 265.0L1083.5 263.3L1082.7 262.0ZM1090.0 261.8L1089.0 262.7L1089.0 264.7L1089.3 265.6L1090.0 265.8L1090.7 265.4L1091.4 263.3L1090.7 262.1ZM1082.0 277.2L1081.1 278.0L1080.7 280.7L1081.3 282.2L1082.7 282.5L1083.7 281.3L1083.7 279.3L1083.3 278.0ZM1090.0 277.1L1089.0 278.0L1088.7 280.0L1089.0 282.0L1090.0 282.7L1091.6 281.3L1091.7 280.0L1091.3 278.3ZM1104.7 277.9L1102.9 278.7L1102.6 279.3L1103.2 281.3L1105.2 282.7L1106.5 282.0L1106.9 280.7L1106.0 278.2ZM1067.3 278.3L1066.5 279.3L1066.4 281.3L1067.3 282.1L1068.7 282.1L1069.6 281.3L1069.6 278.7L1068.7 278.1ZM1071.3 290.5L1070.0 291.3L1069.8 292.0L1070.2 292.7L1073.3 294.9L1074.0 295.2L1074.9 294.7L1075.3 292.7L1074.9 291.3L1073.3 290.6ZM1099.3 290.6L1098.0 291.3L1097.6 292.0L1097.8 294.0L1099.3 294.5L1100.7 294.1L1102.2 292.7L1102.5 291.3L1100.7 290.5ZM1066.0 296.0L1065.6 297.3L1065.8 304.0L1066.7 304.7L1068.8 303.3L1070.2 302.0L1070.9 299.3L1068.7 296.5L1066.7 295.6ZM1082.0 295.8L1081.3 296.2L1080.8 297.3L1080.6 301.3L1081.0 303.3L1082.0 304.4L1083.3 303.8L1083.8 301.3L1083.5 296.7L1082.7 295.9ZM1089.3 295.6L1088.7 298.0L1088.9 304.0L1089.3 305.2L1090.0 305.5L1090.7 305.0L1092.0 302.0L1091.6 297.3L1090.7 295.7L1090.0 295.4ZM1104.7 295.8L1101.3 299.3L1101.7 301.3L1104.0 303.4L1105.3 304.3L1106.0 304.3L1106.9 302.0L1106.8 296.7L1106.0 295.5ZM1074.0 304.7L1070.5 307.3L1069.7 310.0L1071.0 310.7L1073.3 310.5L1074.8 309.3L1075.1 306.0L1074.7 304.8ZM1098.7 305.7L1098.0 306.0L1097.8 306.7L1098.2 309.3L1099.3 310.4L1102.0 310.7L1103.1 310.0L1101.7 307.3L1100.4 306.0ZM1071.3 314.6L1069.7 315.3L1070.0 316.7L1070.7 318.2L1073.5 320.0L1074.0 320.4L1074.9 320.0L1075.1 318.0L1074.8 316.0L1073.3 314.9ZM1100.0 314.6L1098.5 316.0L1098.3 318.0L1099.3 319.4L1100.7 319.3L1103.1 315.3L1102.0 314.6ZM1066.0 319.7L1065.2 321.3L1065.2 328.0L1066.0 329.2L1066.7 329.3L1068.0 328.0L1070.3 326.0L1070.2 324.0L1069.6 322.7L1067.3 320.1L1066.7 319.7ZM1090.0 320.4L1089.3 320.7L1088.9 322.0L1088.8 328.0L1089.3 329.7L1090.0 330.0L1090.9 329.3L1092.3 326.7L1092.4 324.0L1091.8 322.7ZM1105.3 320.4L1102.4 323.3L1101.8 324.7L1102.1 326.0L1104.4 328.0L1105.3 329.0L1106.0 329.0L1107.0 328.0L1107.1 327.3L1106.9 321.3L1106.0 320.3ZM1082.0 321.2L1080.6 322.7L1080.3 325.3L1080.6 328.0L1082.0 329.5L1082.9 329.3L1083.7 328.0L1083.7 324.0L1083.3 321.9ZM1073.3 329.8L1071.3 330.8L1068.5 333.3L1068.7 334.0L1070.0 334.7L1072.7 334.8L1074.7 333.8L1074.9 330.7L1074.6 330.0ZM1100.0 330.0L1099.3 330.1L1098.4 331.3L1098.2 332.7L1098.6 334.0L1100.0 334.8L1102.7 334.7L1104.0 334.0L1104.2 333.3ZM1070.0 339.8L1069.3 340.7L1069.6 342.0L1072.7 344.3L1074.0 344.8L1074.7 344.5L1075.1 343.3L1074.5 340.7L1072.7 339.6ZM1099.3 339.8L1098.3 341.3L1098.5 343.3L1099.3 344.3L1100.0 344.4L1101.4 343.3L1102.9 342.0L1103.3 340.7L1102.0 339.6ZM1066.0 343.9L1065.3 344.7L1065.0 346.0L1064.7 353.3L1065.3 354.7L1066.0 355.0L1067.5 354.0L1070.1 350.7L1070.4 348.7L1067.3 344.5L1066.7 343.8ZM1090.0 344.6L1089.3 344.9L1088.9 346.0L1088.7 351.3L1089.3 353.4L1090.0 353.7L1090.7 353.3L1092.2 351.3L1092.4 348.7L1091.5 346.0ZM1082.0 345.2L1080.6 346.7L1080.3 349.3L1080.6 352.0L1082.0 353.4L1083.4 352.7L1083.8 350.7L1083.5 346.0ZM1105.3 344.9L1102.0 348.1L1101.5 349.3L1102.0 350.5L1105.3 354.0L1106.7 354.3L1107.8 354.0L1108.1 351.3L1107.5 346.0L1106.7 345.1ZM1074.0 353.9L1070.7 355.8L1069.8 356.7L1068.2 359.3L1068.4 360.0L1069.3 360.5L1072.7 360.4L1074.4 359.3L1074.9 355.3L1074.7 354.3ZM1099.3 354.6L1098.4 356.7L1098.8 359.3L1099.3 360.1L1100.7 360.6L1103.3 360.5L1104.5 360.0L1104.7 359.3L1104.3 358.7L1100.7 354.7ZM1070.7 364.0L1068.7 364.4L1068.2 365.3L1070.4 369.3L1071.3 370.4L1072.7 371.0L1074.0 371.1L1074.7 370.6L1075.0 369.3L1074.7 366.0L1074.0 364.7L1073.3 364.4ZM1100.7 363.9L1099.3 364.4L1098.8 365.3L1098.4 369.3L1099.3 370.9L1100.7 370.9L1101.3 370.1L1103.3 367.9L1104.3 365.3L1104.2 364.7L1103.3 364.1ZM1090.0 368.6L1089.3 369.0L1088.8 370.7L1088.8 380.7L1089.3 383.3L1090.0 383.6L1090.9 382.7L1093.0 379.3L1093.1 373.3L1091.5 370.0ZM1082.0 369.3L1081.0 370.0L1080.5 371.3L1080.3 375.3L1079.4 378.0L1080.7 381.3L1081.9 382.7L1082.7 382.7L1083.3 382.1L1083.7 380.0L1083.6 370.7L1083.3 369.9ZM1064.0 369.9L1063.7 370.7L1063.7 375.3L1063.0 378.7L1062.7 382.7L1063.3 383.7L1064.0 383.8L1066.4 381.3L1069.3 378.0L1070.0 375.3L1069.4 374.0L1066.7 370.5L1065.3 369.9ZM1107.3 370.0L1105.3 371.3L1101.9 375.3L1102.3 376.7L1105.8 380.7L1108.0 383.1L1108.7 382.8L1109.0 382.0L1108.7 370.7L1108.0 369.8ZM1073.3 380.6L1070.7 382.0L1068.0 385.3L1068.0 387.3L1069.3 388.4L1073.3 388.0L1074.6 386.7L1074.9 384.7L1074.7 381.3L1074.0 380.5ZM1099.3 381.0L1098.6 384.0L1099.3 387.4L1100.7 388.3L1104.0 388.2L1104.8 387.3L1104.5 385.3L1100.7 381.0ZM1069.3 392.5L1067.5 393.3L1067.8 394.7L1071.3 399.2L1072.7 399.6L1073.8 399.3L1074.2 398.7L1073.9 394.0L1073.3 393.2L1072.0 392.6ZM1100.7 392.6L1099.3 393.2L1098.9 394.0L1098.8 398.0L1099.2 399.3L1100.0 399.7L1100.7 399.4L1101.8 398.0L1103.5 396.7L1105.2 394.0L1105.2 393.3L1103.3 392.5ZM1063.3 396.2L1062.6 397.3L1062.3 398.7L1062.3 411.3L1062.8 412.0L1064.0 412.2L1066.1 410.0L1069.1 406.7L1070.0 404.0L1064.7 396.7L1064.0 396.1ZM1108.0 397.0L1104.0 402.0L1102.3 403.3L1102.1 404.0L1106.1 409.3L1108.0 411.5L1109.3 411.6L1109.9 410.7L1109.6 400.0L1108.7 397.3ZM1089.3 399.1L1088.7 402.0L1088.9 409.3L1089.2 410.7L1090.0 411.2L1091.4 410.0L1092.8 408.0L1093.1 406.7L1093.0 402.7L1092.5 401.3L1090.7 399.3L1090.0 398.7ZM1081.3 399.9L1079.8 402.7L1079.3 406.0L1080.5 409.3L1081.9 410.7L1082.7 410.6L1083.6 409.3L1083.7 402.0L1083.2 400.0L1082.7 399.6ZM1072.0 409.9L1070.0 411.2L1067.1 414.7L1067.0 416.7L1069.3 417.2L1072.0 417.0L1073.3 416.1L1074.1 414.7L1074.0 410.3L1073.3 409.8ZM1100.0 409.7L1099.0 410.7L1098.6 412.7L1099.3 416.0L1100.7 417.1L1104.0 417.2L1105.6 416.7L1105.9 415.3L1105.4 414.0L1100.9 410.0ZM1063.3 421.1L1062.7 422.0L1062.9 422.7L1064.7 424.0L1069.4 428.7L1070.9 430.7L1072.0 430.9L1072.9 430.0L1074.3 426.7L1074.3 422.7L1073.3 421.4L1071.3 420.9ZM1100.0 421.1L1099.3 421.4L1098.6 422.7L1098.7 427.3L1099.3 429.7L1100.0 430.3L1100.7 430.3L1104.0 428.0L1108.9 423.3L1109.0 421.3L1107.3 420.8ZM1090.0 426.5L1089.3 426.7L1088.9 428.0L1088.8 440.0L1089.2 441.3L1090.0 441.8L1091.3 440.6L1093.5 438.0L1093.6 430.7L1092.7 428.7ZM1081.3 427.0L1079.3 430.7L1079.2 437.3L1081.3 440.7L1082.0 441.1L1083.1 440.7L1083.7 437.3L1083.6 428.0L1082.7 426.8ZM1110.0 427.9L1107.5 430.0L1105.3 432.5L1104.9 434.0L1105.3 435.7L1109.2 440.0L1110.7 441.5L1111.7 440.7L1112.0 439.3L1111.5 428.7L1110.7 427.5ZM1062.0 428.5L1061.0 430.7L1060.5 435.3L1060.6 439.3L1061.3 440.3L1064.7 438.8L1067.5 435.3L1067.6 433.3L1064.2 428.7ZM1071.3 437.2L1065.6 443.3L1065.4 444.7L1066.0 445.6L1068.7 445.9L1072.0 445.7L1073.3 444.8L1074.2 443.3L1074.2 440.7L1072.7 437.9L1072.0 437.2ZM1100.0 437.9L1099.2 438.7L1098.6 441.3L1099.3 444.7L1100.7 445.7L1105.3 445.9L1106.8 445.3L1107.0 444.0L1106.5 442.7L1103.9 440.0L1100.7 437.9ZM1066.0 449.9L1065.1 450.7L1065.3 452.0L1070.7 458.7L1071.3 459.2L1072.5 458.7L1073.6 456.0L1073.5 452.0L1072.9 450.7L1071.3 449.8ZM1100.7 450.0L1099.2 451.3L1098.9 455.3L1099.3 457.9L1100.0 458.7L1100.7 458.7L1103.8 456.7L1106.1 454.0L1107.6 451.3L1107.5 450.7L1105.3 449.8ZM1060.7 454.9L1060.0 455.5L1059.7 456.7L1059.3 469.3L1060.0 470.5L1061.3 470.7L1063.3 468.2L1067.4 464.7L1067.9 463.3L1067.7 461.3L1066.0 459.0L1062.0 455.2ZM1110.0 455.1L1108.7 457.0L1105.1 460.7L1104.5 462.7L1105.1 464.7L1108.7 467.8L1110.3 470.0L1113.3 470.9L1114.1 469.3L1113.3 466.0L1113.4 462.0L1112.6 456.0L1112.0 455.0ZM1089.3 455.9L1088.8 458.7L1088.8 469.3L1089.1 470.7L1090.0 471.2L1092.0 469.5L1093.6 466.7L1093.4 459.3L1092.7 458.0L1090.7 456.0L1090.0 455.7ZM1081.3 456.6L1079.3 458.7L1078.5 462.7L1078.7 466.7L1081.3 470.6L1082.0 470.9L1082.9 470.7L1083.7 468.7L1083.5 457.3L1082.7 456.3ZM1071.3 466.0L1068.3 468.7L1064.7 472.8L1062.7 474.0L1062.6 474.7L1063.2 475.3L1064.7 475.6L1072.0 473.4L1073.2 472.0L1073.5 468.7L1072.6 466.7ZM1100.7 466.6L1100.0 466.7L1099.2 468.0L1099.0 470.7L1099.3 472.1L1100.7 473.3L1108.0 475.6L1109.3 474.8L1109.3 474.0L1103.6 468.0ZM1058.0 495.2L1057.5 497.3L1057.5 500.7L1058.0 501.5L1058.7 501.7L1060.0 500.1L1061.5 498.7L1061.7 497.3L1059.3 495.0ZM1113.3 495.2L1112.0 495.9L1110.8 498.0L1112.8 500.7L1114.0 501.0L1114.8 500.7L1115.1 500.0L1114.9 496.7L1114.0 495.4ZM1068.0 499.3L1066.0 500.0L1064.7 501.7L1063.2 502.7L1061.8 505.3L1062.0 506.0L1062.7 506.3L1067.3 506.4L1072.0 506.3L1073.0 505.3L1073.6 503.3L1073.3 501.3L1072.3 500.0L1070.0 499.3ZM1103.3 499.2L1100.7 499.8L1099.6 500.7L1099.0 502.7L1099.3 505.0L1100.7 506.3L1106.7 506.5L1110.0 506.4L1110.9 506.0L1110.9 505.3L1109.1 502.7L1106.0 499.6ZM1062.7 510.6L1061.9 511.3L1062.8 513.3L1068.7 519.2L1070.7 519.8L1072.1 519.3L1072.8 518.0L1073.6 514.7L1073.4 512.7L1072.7 511.2L1070.7 510.4ZM1102.0 510.6L1100.2 511.3L1099.5 512.7L1099.2 516.0L1099.8 518.0L1100.8 519.3L1102.7 520.1L1103.3 519.9L1105.3 517.6L1108.7 514.6L1110.9 511.3L1110.0 510.5ZM1056.7 515.1L1055.9 516.7L1054.5 532.0L1055.3 533.1L1056.7 533.0L1058.0 531.0L1060.2 529.3L1065.8 524.7L1066.1 523.3L1065.2 521.3L1060.9 517.3L1059.3 515.2L1058.0 514.7ZM1113.3 515.3L1111.7 517.3L1107.3 521.3L1106.5 524.0L1106.7 524.7L1113.3 530.1L1115.3 532.5L1116.0 532.7L1116.9 532.0L1117.2 529.3L1116.6 516.0L1116.0 515.0L1115.3 514.8ZM1082.0 515.8L1078.7 518.8L1078.1 521.3L1078.2 527.3L1080.7 530.4L1082.0 531.2L1082.7 531.2L1083.3 530.6L1083.7 529.3L1083.6 517.3L1082.8 516.0ZM1089.3 515.7L1088.8 517.3L1088.9 530.7L1089.3 531.8L1090.0 532.1L1091.5 530.7L1093.0 529.3L1093.6 528.0L1093.6 519.3L1093.0 518.0L1090.7 515.8L1090.0 515.5ZM1102.7 526.6L1100.7 527.9L1099.6 529.3L1099.3 534.7L1100.3 536.0L1101.3 536.4L1108.7 536.6L1110.7 536.5L1112.0 536.0L1112.4 534.7L1112.0 534.0L1110.0 532.8L1108.7 531.1ZM1069.3 527.1L1063.5 531.3L1060.3 534.7L1060.7 536.0L1061.3 536.4L1064.7 536.6L1071.3 536.6L1072.8 535.3L1073.1 534.0L1072.9 529.3L1072.0 527.8ZM1059.3 541.2L1058.0 542.0L1058.0 542.9L1061.7 546.7L1063.0 548.7L1066.0 551.7L1066.7 552.2L1068.7 552.6L1070.6 551.3L1072.1 550.0L1073.0 548.0L1073.2 543.3L1072.7 541.7L1072.0 541.2L1070.7 541.0ZM1101.3 541.2L1100.0 541.7L1099.2 542.7L1099.2 547.3L1100.7 550.2L1102.7 552.0L1105.3 552.9L1108.7 549.4L1109.9 547.3L1114.3 543.3L1114.4 542.0L1112.7 541.1ZM1078.7 541.9L1078.7 543.0L1079.3 543.5L1080.0 543.4L1080.4 542.7L1080.0 541.6ZM1055.3 546.0L1054.2 546.7L1053.7 548.0L1052.6 558.0L1052.3 566.0L1053.2 567.3L1054.0 567.2L1056.0 566.2L1058.0 564.1L1062.0 559.8L1063.6 558.7L1064.3 557.3L1064.3 556.0L1064.1 555.3L1057.9 548.7L1056.9 546.7ZM1081.3 546.6L1080.0 548.3L1078.6 549.3L1078.0 551.3L1077.9 565.3L1078.7 566.9L1080.3 568.0L1082.0 569.0L1082.8 568.0L1083.5 548.0L1082.7 546.5ZM1090.0 546.6L1089.2 547.3L1089.1 548.7L1090.5 566.0L1091.3 568.2L1092.0 568.5L1093.0 568.0L1094.0 566.0L1094.3 563.3L1093.7 550.0L1092.7 548.1ZM1116.7 546.6L1115.3 547.3L1113.5 550.0L1109.1 554.7L1108.4 556.0L1108.4 557.3L1109.0 558.7L1111.3 560.5L1115.1 564.7L1118.0 567.6L1119.3 567.6L1120.2 566.0L1119.3 549.3L1118.4 546.7ZM1104.7 561.2L1102.1 562.7L1099.8 566.0L1099.2 570.0L1099.6 572.0L1100.7 573.2L1102.7 573.8L1110.7 573.8L1116.0 573.8L1116.4 572.0L1116.0 570.7L1106.0 561.2ZM1066.0 561.8L1064.7 563.5L1057.7 570.0L1056.4 573.3L1056.7 573.8L1063.3 573.8L1071.3 573.9L1072.2 573.3L1073.1 571.3L1073.0 566.7L1072.4 565.3L1070.7 564.0L1069.3 561.9L1068.0 561.4ZM1054.0 577.8L1053.1 578.7L1053.7 580.0L1057.3 583.4L1063.3 590.5L1064.7 590.8L1066.7 590.2L1068.7 588.0L1072.4 584.0L1073.0 579.3L1072.0 577.7ZM1100.7 577.9L1099.6 579.3L1100.2 584.0L1102.7 587.1L1106.0 590.1L1107.3 590.7L1108.7 590.6L1112.2 587.3L1113.3 585.6L1117.7 580.7L1119.4 579.3L1119.3 578.2L1118.7 577.6L1103.3 577.6ZM1078.7 583.1L1078.0 584.0L1077.8 585.3L1077.7 594.7L1078.4 600.7L1078.7 601.6L1079.3 602.4L1079.5 602.0L1080.3 599.3L1081.0 584.7L1080.7 583.5L1080.0 582.9ZM1092.7 583.2L1092.0 583.3L1091.5 584.0L1091.2 585.3L1091.8 594.7L1092.5 596.7L1092.7 597.1L1093.3 596.3L1093.6 594.7L1093.9 587.3L1093.5 584.0ZM1120.7 584.5L1117.7 586.0L1111.7 594.0L1111.8 595.3L1112.3 596.0L1117.7 601.3L1121.3 604.8L1122.1 604.7L1122.9 603.3L1122.2 586.7L1121.5 584.7ZM1052.0 585.2L1051.2 586.0L1050.8 587.3L1049.6 599.3L1049.6 604.7L1050.4 606.0L1051.3 605.8L1054.7 601.8L1059.3 597.4L1061.4 594.7L1059.1 591.3L1055.0 587.3L1053.8 585.3L1053.3 585.0ZM1071.3 590.6L1068.0 594.0L1067.8 594.7L1070.0 598.1L1071.3 599.3L1072.0 599.2L1072.8 597.3L1072.7 592.0L1072.0 590.8ZM1100.0 591.9L1099.6 596.7L1100.0 597.9L1100.7 598.4L1103.3 597.3L1104.7 595.3L1104.7 594.0L1102.7 592.3L1100.7 591.5ZM1086.7 597.0L1085.0 600.0L1084.0 606.7L1084.3 610.0L1085.3 610.9L1087.3 611.2L1088.0 610.6L1088.4 609.3L1087.9 600.0L1087.3 597.5ZM1063.3 598.6L1059.0 603.3L1055.1 606.7L1052.6 610.0L1052.8 610.7L1054.0 611.2L1062.7 611.2L1071.3 611.3L1072.2 610.7L1072.8 608.7L1072.4 606.7L1066.2 599.3L1064.7 598.6ZM1108.0 598.6L1106.7 599.3L1101.6 604.7L1100.0 607.4L1099.9 609.3L1100.7 610.6L1102.7 611.2L1112.0 611.2L1118.5 611.3L1119.7 610.7L1119.9 610.0L1118.4 608.0L1111.3 600.7L1109.3 599.1ZM1054.7 614.7L1052.7 615.3L1052.7 616.3L1053.9 618.7L1057.3 622.4L1060.7 626.9L1062.0 627.5L1064.0 627.3L1067.7 623.3L1072.7 618.7L1072.8 616.7L1072.0 614.9L1070.7 614.5ZM1086.7 614.6L1085.3 615.1L1084.8 616.0L1085.3 617.9L1086.7 618.9L1087.3 618.8L1087.9 618.0L1088.2 616.0L1088.0 615.3ZM1103.3 614.6L1100.7 615.2L1099.6 617.3L1100.0 618.7L1102.6 621.3L1106.0 624.3L1108.0 626.7L1109.3 627.5L1111.3 627.6L1113.5 624.7L1118.7 618.7L1120.0 616.0L1119.9 615.3L1118.0 614.5ZM1048.0 619.8L1047.2 621.3L1045.8 641.3L1046.7 642.2L1048.0 642.1L1052.3 638.0L1056.8 634.0L1058.8 631.3L1058.7 630.7L1050.8 620.7ZM1123.3 619.8L1117.6 625.3L1115.2 628.7L1114.3 630.7L1114.5 632.0L1115.3 633.4L1122.0 639.7L1126.0 643.0L1127.0 642.7L1127.4 641.3L1126.5 638.7L1125.6 634.0L1124.9 621.3L1124.2 620.0ZM1071.3 625.0L1070.7 625.4L1069.5 627.3L1065.8 630.7L1065.7 631.3L1069.6 637.3L1071.3 639.5L1072.5 638.7L1072.8 637.3L1072.8 626.7L1072.3 625.3ZM1100.0 626.0L1099.7 626.7L1099.6 635.3L1100.0 637.1L1100.7 637.8L1102.7 637.6L1103.3 637.2L1104.6 635.3L1106.3 633.3L1106.8 631.3L1106.6 630.7L1104.0 628.0L1100.7 626.0ZM1086.0 634.7L1084.2 636.7L1082.9 641.3L1081.7 644.0L1081.4 646.0L1082.0 647.3L1082.7 647.5L1086.7 647.5L1090.1 647.3L1090.8 646.7L1091.1 644.7L1087.9 635.3L1087.3 634.6ZM1110.0 635.2L1103.8 642.7L1102.3 644.0L1101.7 645.3L1101.7 646.7L1102.3 647.3L1103.3 647.6L1113.3 647.5L1120.7 647.5L1121.9 646.7L1121.8 646.0L1120.1 643.3L1111.6 635.3ZM1060.7 635.6L1052.4 643.3L1050.5 646.7L1051.1 647.3L1052.0 647.5L1060.7 647.5L1068.7 647.6L1069.9 647.3L1070.7 646.7L1069.5 643.3L1064.7 637.5L1062.0 635.5ZM1049.3 651.8L1049.0 652.7L1050.0 655.2L1055.3 662.3L1058.0 664.9L1059.3 664.7L1064.7 659.8L1069.5 654.7L1070.3 652.7L1070.0 651.9L1068.0 651.4L1051.3 651.4ZM1082.7 651.8L1082.1 652.7L1082.3 654.0L1084.3 658.7L1085.3 659.7L1086.7 660.3L1087.7 660.0L1088.4 658.7L1090.5 654.7L1090.2 652.0L1088.7 651.5ZM1102.7 651.5L1102.0 652.0L1102.0 652.7L1103.1 654.7L1112.7 664.3L1114.0 664.7L1115.3 664.0L1118.4 660.7L1122.9 654.7L1123.7 652.7L1123.3 651.8L1120.7 651.5ZM1045.3 656.6L1044.7 656.9L1044.1 658.0L1043.4 670.0L1042.2 680.0L1042.7 681.0L1043.3 681.0L1047.3 677.3L1053.4 671.3L1054.3 670.0L1054.4 668.0L1048.7 659.6ZM1126.7 656.5L1125.6 657.3L1119.5 666.0L1118.0 667.2L1117.6 668.0L1118.0 670.1L1124.7 676.8L1128.7 680.4L1129.3 680.6L1130.0 680.3L1130.3 679.3L1129.7 668.0L1128.8 660.7L1128.3 658.0L1127.3 656.7ZM1079.3 659.1L1078.3 660.7L1077.5 673.3L1077.9 674.7L1078.7 675.0L1080.0 674.7L1080.7 673.4L1083.0 668.7L1083.4 665.3L1082.3 662.7L1080.0 659.3ZM1070.7 659.7L1068.0 661.9L1064.7 665.9L1062.7 667.2L1062.2 668.0L1061.9 670.0L1062.4 671.3L1066.7 676.5L1068.1 678.7L1069.3 679.4L1070.7 679.0L1071.6 677.3L1072.4 672.7L1072.4 660.7L1072.0 659.6L1071.3 659.3ZM1092.0 660.0L1089.4 664.7L1089.1 666.7L1091.6 672.7L1092.7 674.0L1094.7 675.2L1095.0 673.3L1093.5 661.3L1092.7 659.9ZM1100.7 660.6L1100.3 663.3L1100.3 672.7L1101.2 678.7L1102.0 680.0L1103.3 680.1L1106.0 676.5L1110.3 670.7L1110.2 668.7L1109.0 666.7L1103.9 661.3L1102.7 660.6ZM1086.7 672.4L1084.9 673.3L1084.0 674.5L1082.9 677.3L1078.3 685.3L1078.7 686.7L1079.3 687.0L1085.3 687.0L1092.0 687.1L1093.3 686.7L1093.7 686.0L1093.1 683.3L1091.8 681.3L1088.0 673.3L1087.3 672.5ZM1058.0 673.0L1055.3 674.7L1049.3 681.5L1047.1 683.3L1045.2 686.0L1046.7 686.9L1055.3 687.0L1066.0 687.1L1067.3 686.8L1068.3 686.0L1067.0 683.3L1065.3 681.3L1064.7 680.0L1062.7 678.2L1059.1 673.3ZM1113.3 673.9L1107.5 680.7L1104.7 684.8L1104.3 686.0L1104.8 686.7L1106.0 687.1L1118.7 687.0L1126.0 687.0L1127.3 686.2L1127.2 685.3L1116.7 674.4L1115.3 673.7ZM1046.0 691.3L1044.8 692.0L1044.5 694.0L1052.9 705.3L1054.0 705.5L1056.0 704.8L1060.7 699.9L1066.6 694.0L1066.8 692.7L1066.0 691.5ZM1082.7 691.3L1080.4 692.0L1080.4 694.0L1084.0 699.1L1085.3 700.2L1087.3 700.4L1088.8 698.7L1092.3 694.0L1092.2 692.0L1090.0 691.4ZM1108.7 691.3L1106.7 691.5L1106.0 692.0L1106.1 694.0L1117.3 705.5L1118.7 706.0L1119.3 705.7L1122.1 702.0L1125.3 697.2L1128.1 694.0L1128.1 692.7L1127.3 691.6L1125.3 691.3ZM1040.0 696.9L1039.1 703.3L1037.7 720.0L1038.7 720.6L1040.7 720.2L1044.0 716.3L1048.7 712.0L1050.2 710.0L1050.2 708.7L1049.2 706.7L1047.2 704.7L1043.3 698.5L1040.7 696.7ZM1130.7 697.8L1125.7 703.3L1123.0 707.3L1122.3 709.3L1122.5 710.0L1124.6 712.7L1130.1 718.0L1134.0 721.9L1134.9 721.3L1135.2 720.0L1133.2 708.7L1132.7 699.3L1132.0 697.7L1131.3 697.5ZM1094.0 698.5L1090.0 703.3L1089.4 704.7L1091.5 708.7L1093.9 711.3L1094.7 712.2L1095.3 712.3L1095.9 711.3L1096.1 709.3L1096.1 699.3L1095.3 698.1L1094.7 698.0ZM1077.3 699.2L1076.8 700.0L1076.9 710.0L1077.3 710.8L1078.7 710.7L1080.0 710.3L1080.7 709.2L1082.7 706.6L1083.1 704.0L1080.0 700.0L1078.7 699.3ZM1104.7 700.0L1104.2 702.0L1104.5 706.7L1106.6 719.3L1107.3 720.2L1108.7 720.1L1111.3 716.7L1114.3 712.7L1115.0 709.3L1106.0 699.6L1105.3 699.4ZM1066.0 700.3L1062.7 703.3L1057.4 709.3L1057.9 712.0L1062.3 718.0L1063.3 719.3L1065.3 720.4L1066.0 720.4L1066.8 719.3L1068.3 702.0L1068.0 700.7L1067.3 700.1ZM1085.3 709.9L1084.0 711.0L1077.6 719.3L1077.1 720.7L1076.6 724.7L1077.3 725.7L1078.7 726.3L1087.3 726.4L1094.7 726.2L1095.9 725.3L1096.1 723.3L1095.3 720.0L1088.4 710.7L1087.3 709.5ZM1052.7 713.9L1046.7 719.3L1045.8 720.7L1041.4 724.7L1041.3 725.2L1042.7 726.3L1050.7 726.4L1060.7 726.4L1062.0 726.0L1062.4 725.3L1062.1 724.0L1060.7 722.6L1056.6 716.7L1054.0 714.2ZM1118.0 713.9L1114.0 719.9L1111.3 723.3L1109.7 724.7L1109.6 725.3L1110.1 726.0L1111.3 726.4L1122.7 726.4L1130.0 726.2L1131.2 725.3L1131.1 724.7L1120.7 714.7L1119.3 713.8ZM1045.3 731.2L1043.6 732.0L1043.7 733.3L1045.9 734.7L1048.0 736.9L1050.7 737.6L1052.8 736.7L1054.0 735.5L1057.6 733.3L1057.9 732.7L1057.3 731.6L1055.3 731.1ZM1080.7 731.3L1079.4 732.0L1079.6 733.3L1082.3 734.7L1084.9 736.7L1087.3 736.9L1090.0 734.8L1093.0 733.3L1093.4 732.7L1093.2 732.0L1092.0 731.3L1089.3 731.0ZM1116.0 731.3L1114.8 732.0L1114.6 732.7L1114.9 733.3L1117.3 734.5L1120.7 737.0L1124.0 737.0L1125.8 735.3L1128.8 733.3L1128.9 732.0L1128.0 731.4L1126.0 731.0ZM1036.7 734.3L1035.8 736.0L1035.0 746.0L1035.9 746.7L1037.3 746.7L1040.7 744.5L1044.7 741.3L1044.9 740.0L1043.4 738.0L1039.1 734.7L1038.0 734.1ZM1062.7 734.4L1055.3 739.5L1054.5 740.7L1054.7 741.3L1058.7 744.8L1060.7 746.7L1061.3 746.8L1062.2 746.0L1064.7 736.0L1064.0 734.3ZM1110.0 734.7L1108.7 735.1L1108.1 736.0L1109.5 746.0L1110.0 746.8L1111.3 747.1L1114.0 744.7L1117.3 741.5L1117.6 740.7L1116.6 739.3L1112.7 736.7L1111.3 735.1ZM1133.3 734.4L1131.3 736.6L1129.2 738.0L1128.0 739.4L1127.7 740.7L1128.0 741.5L1133.3 745.5L1136.7 747.0L1137.5 746.7L1137.9 745.3L1137.5 739.3L1136.8 735.3L1136.0 734.3ZM1070.7 735.8L1069.3 738.8L1068.3 742.7L1068.3 745.3L1068.7 746.1L1069.3 746.3L1070.7 745.3L1071.6 743.3L1071.5 736.0L1071.3 735.6ZM1102.0 735.7L1101.2 738.7L1101.0 744.0L1102.0 746.7L1103.3 746.9L1104.2 745.3L1104.2 742.0L1103.3 736.6L1102.7 735.6ZM121.3 737.3L120.0 738.4L117.5 742.0L115.3 748.0L117.0 750.7L116.9 752.0L113.7 754.7L113.1 756.7L113.1 836.7L113.4 839.3L114.0 840.6L114.7 841.0L116.7 841.4L123.3 841.4L131.3 841.4L132.4 840.7L132.9 839.3L133.0 757.3L132.3 754.0L130.0 752.3L129.5 751.3L130.4 748.0L129.5 743.3L126.9 739.3L124.7 737.1L123.3 736.8ZM158.7 737.2L157.3 738.1L153.8 742.7L152.3 748.0L153.4 751.3L151.1 754.0L150.4 756.7L150.3 836.7L150.5 839.3L151.3 840.9L152.7 841.4L160.7 841.4L168.0 841.4L169.1 840.7L169.6 839.3L169.8 757.3L169.4 754.7L166.8 751.3L167.6 748.7L167.5 747.3L165.9 742.0L163.6 738.7L162.0 737.4L160.7 736.9ZM345.3 737.1L342.0 739.9L340.0 743.3L339.0 748.0L339.7 751.3L337.1 754.7L336.7 756.7L336.7 837.3L337.0 840.0L338.0 841.1L349.3 841.4L352.7 841.4L355.3 841.0L356.3 840.0L356.6 838.7L356.7 757.3L356.2 754.7L353.4 751.3L354.2 748.7L354.1 746.0L351.6 740.7L348.5 737.3ZM382.0 737.1L380.8 738.0L378.3 741.3L376.4 746.0L376.0 748.0L377.5 751.3L376.7 752.7L374.3 754.0L373.4 756.7L373.4 837.3L373.8 840.0L374.7 841.0L377.3 841.4L385.3 841.4L392.0 841.1L392.8 840.7L393.5 838.7L393.6 757.3L393.1 754.7L390.7 752.6L390.1 751.3L391.4 748.7L390.8 744.7L388.0 740.1L385.5 737.3L384.0 736.9ZM1078.0 737.7L1076.8 738.7L1076.8 740.0L1078.0 741.1L1079.3 741.1L1080.0 740.6L1080.3 738.7L1079.3 737.7ZM1093.3 737.7L1092.5 738.7L1092.8 740.7L1094.0 741.5L1095.3 741.4L1096.1 740.0L1095.8 738.0L1094.7 737.4ZM1084.7 742.4L1077.7 747.3L1076.9 748.7L1077.2 750.7L1078.0 751.7L1079.3 752.2L1088.7 752.2L1095.3 752.0L1096.2 750.7L1096.2 748.7L1095.3 747.3L1090.0 744.2L1088.0 742.4L1086.7 742.1ZM1050.0 743.8L1046.7 745.1L1044.6 746.7L1042.0 748.0L1038.6 750.7L1038.3 751.3L1039.3 752.1L1040.7 752.3L1048.0 752.2L1058.0 752.3L1059.6 751.3L1059.5 750.7L1056.8 748.0L1051.3 744.2ZM1120.7 744.6L1115.9 748.0L1112.9 750.7L1112.8 751.3L1114.0 752.2L1126.7 752.2L1133.3 752.2L1134.5 751.3L1134.1 750.7L1124.7 744.5L1122.7 744.2ZM1026.7 795.2L1026.0 796.0L1026.7 798.1L1028.0 798.8L1030.0 798.3L1031.3 796.0L1030.9 795.3L1028.7 794.8ZM1050.0 795.1L1049.0 796.0L1049.2 796.7L1050.0 798.0L1050.7 798.5L1051.3 798.2L1052.6 796.0L1052.0 795.2ZM1071.3 795.0L1070.7 796.0L1073.3 799.3L1074.7 799.6L1076.0 798.6L1077.4 796.7L1077.6 796.0L1077.3 795.3L1076.0 794.9ZM1094.7 795.3L1094.5 796.0L1097.3 799.3L1098.7 799.3L1100.0 798.5L1101.5 796.0L1101.1 795.3L1099.3 794.9L1095.3 794.9ZM1120.7 795.1L1120.0 796.0L1120.7 797.4L1121.3 797.9L1122.5 797.3L1123.7 796.0L1123.3 795.3L1122.0 794.9ZM1141.3 795.3L1141.1 796.0L1143.3 798.7L1144.7 799.3L1145.7 798.7L1146.4 796.7L1146.5 796.0L1146.0 795.5L1143.3 794.8ZM1086.0 796.6L1084.0 797.2L1082.7 798.7L1079.9 800.7L1078.9 802.0L1078.4 803.3L1078.7 804.0L1080.7 805.2L1084.0 808.3L1086.0 809.5L1087.6 809.3L1093.4 804.0L1093.7 802.7L1092.8 800.7L1088.7 797.3L1087.3 796.6ZM1064.0 798.3L1062.5 804.7L1062.5 806.7L1064.0 807.5L1065.7 806.0L1068.7 803.9L1069.1 802.7L1069.1 801.3L1068.7 800.5L1066.3 798.7ZM1107.3 798.3L1104.5 800.0L1103.9 800.7L1103.6 802.0L1104.0 803.8L1106.0 805.2L1106.6 806.0L1107.3 806.9L1108.7 807.0L1109.3 805.3L1108.7 798.7L1108.0 798.2ZM1128.7 799.3L1126.7 800.0L1125.8 800.7L1126.0 802.0L1127.8 804.0L1129.3 804.3L1130.1 803.3L1129.8 800.7L1129.3 799.7ZM1136.0 799.3L1135.2 800.7L1135.7 805.3L1136.7 806.7L1137.3 806.6L1138.6 805.3L1140.1 804.0L1140.0 802.0L1138.4 800.0L1137.3 799.4ZM1034.7 799.8L1032.9 801.3L1032.2 803.3L1034.0 805.5L1035.3 806.1L1036.0 805.9L1036.7 804.7L1037.4 800.0L1036.7 799.4ZM1044.0 800.0L1043.2 802.0L1043.2 803.3L1044.0 803.9L1045.3 803.7L1046.3 802.7L1046.5 800.7L1046.0 799.8L1045.3 799.6ZM1055.3 800.0L1054.4 801.3L1054.3 803.3L1055.3 804.5L1057.3 804.4L1058.1 802.7L1058.3 800.7L1057.3 799.8ZM1115.3 799.8L1114.4 801.3L1114.6 803.3L1115.3 804.4L1116.7 804.4L1117.5 803.3L1117.6 801.3L1116.7 800.0ZM1150.0 799.9L1148.9 800.7L1148.9 802.0L1149.3 803.0L1150.7 803.6L1151.7 803.3L1151.8 802.7L1151.2 800.7ZM1021.3 800.5L1020.8 802.0L1021.1 803.3L1022.0 803.8L1022.6 803.3L1022.9 801.3L1022.0 800.3ZM1074.0 805.2L1069.2 808.7L1069.2 809.3L1070.0 810.1L1072.7 810.5L1076.7 810.3L1077.8 809.3L1077.3 807.8L1074.7 805.4ZM1026.7 805.7L1023.6 808.0L1023.0 808.7L1023.0 809.3L1024.0 810.2L1027.3 810.4L1030.0 810.3L1031.1 809.3L1031.2 808.7L1030.2 807.3L1028.0 805.7ZM1050.0 805.6L1046.2 808.7L1046.3 809.3L1047.3 810.2L1050.0 810.4L1052.7 810.0L1053.4 809.3L1053.4 808.7L1051.3 805.7ZM1097.3 805.9L1094.7 808.3L1094.3 809.3L1095.3 810.2L1100.0 810.4L1102.7 810.0L1103.3 809.3L1103.3 808.7L1100.0 806.0L1098.7 805.7ZM1144.0 806.0L1141.9 808.0L1141.4 809.3L1142.7 810.3L1146.7 810.4L1148.7 810.0L1149.2 808.7L1148.7 807.9L1145.3 805.7ZM1121.3 806.5L1119.6 808.0L1119.3 809.4L1120.7 810.3L1124.0 810.4L1126.0 809.8L1126.3 808.7L1124.7 807.0L1123.3 806.3ZM1022.7 835.3L1022.4 836.7L1022.8 838.0L1026.7 840.9L1028.7 841.5L1030.0 841.1L1030.9 838.0L1030.7 836.3L1030.0 835.1L1028.7 834.7ZM1038.7 835.1L1037.1 836.0L1036.4 837.3L1036.4 840.7L1038.0 841.3L1040.0 840.7L1041.3 839.7L1044.4 838.0L1045.3 835.1L1044.7 834.7ZM1061.3 835.0L1060.1 836.0L1059.4 838.0L1057.8 848.7L1056.8 860.7L1055.2 866.0L1053.7 879.3L1052.6 884.7L1051.5 896.7L1049.8 905.3L1048.9 913.3L1047.2 918.7L1046.1 927.3L1044.9 931.3L1043.5 942.0L1041.9 948.0L1040.9 954.0L1039.2 958.0L1037.8 965.3L1038.0 966.5L1038.7 967.4L1040.7 968.1L1111.3 968.0L1133.3 968.1L1134.5 967.3L1134.9 966.0L1134.8 964.7L1133.1 960.7L1132.3 955.3L1130.7 949.3L1129.5 941.3L1128.0 935.6L1127.5 930.0L1125.1 922.0L1121.5 895.3L1120.6 892.0L1119.5 881.3L1118.8 877.3L1117.7 874.0L1113.3 837.3L1112.0 835.5L1110.0 834.8ZM1127.3 834.7L1126.7 835.3L1127.3 835.9L1128.0 838.0L1133.3 841.1L1135.3 841.3L1136.4 840.7L1136.5 839.3L1136.1 837.3L1134.7 835.1L1133.3 834.7ZM1142.0 835.0L1141.2 837.3L1142.1 840.7L1143.3 841.4L1144.7 841.5L1147.3 839.6L1150.0 837.3L1150.0 835.1L1148.7 834.8ZM1014.0 836.5L1012.8 838.0L1012.2 842.7L1011.1 846.0L1009.7 853.3L1008.5 856.0L1008.2 858.0L1008.7 858.6L1009.3 858.7L1016.7 854.4L1020.0 852.0L1026.2 848.7L1027.0 848.0L1027.1 847.3L1025.7 844.7L1016.0 837.3ZM1156.7 836.5L1155.3 838.3L1146.8 844.7L1145.7 847.3L1145.8 848.0L1146.7 848.9L1152.6 852.0L1154.7 853.8L1156.5 854.7L1162.7 858.2L1163.3 858.0L1163.8 856.0L1159.6 838.0L1158.7 836.3L1158.0 836.1ZM1051.3 838.6L1050.0 839.0L1047.8 840.7L1042.7 843.5L1040.0 844.6L1036.8 847.3L1036.5 848.0L1036.8 848.7L1043.3 854.3L1048.0 857.9L1050.0 859.0L1050.7 859.0L1051.6 858.0L1052.6 846.0L1053.6 840.0L1053.2 838.7ZM1120.0 838.5L1119.4 839.3L1119.3 840.7L1120.5 852.7L1121.8 858.0L1122.7 858.5L1124.0 858.5L1130.0 853.7L1135.1 849.3L1135.9 848.0L1135.7 847.3L1133.3 845.8L1132.0 844.4L1125.3 840.9L1122.0 838.7ZM1034.7 852.4L1033.8 853.3L1031.7 860.0L1032.0 862.0L1033.3 862.8L1042.0 862.9L1044.7 862.4L1045.2 861.3L1045.0 860.7L1038.2 855.3L1035.7 852.7ZM1026.7 853.8L1024.0 854.6L1021.0 856.7L1014.0 860.1L1013.4 861.3L1014.0 862.4L1014.7 862.7L1024.0 863.0L1025.3 862.4L1026.6 860.7L1027.7 856.7L1027.7 854.7L1027.3 853.9ZM1136.0 854.0L1128.0 860.0L1127.6 860.7L1128.0 862.4L1129.3 862.9L1132.0 862.9L1138.7 862.9L1140.1 862.0L1140.4 860.0L1139.2 854.7L1138.0 853.5L1136.7 853.5ZM1146.0 854.3L1145.3 856.0L1145.9 860.7L1146.7 862.0L1148.0 862.6L1150.0 862.9L1158.0 862.8L1158.7 862.5L1159.3 861.3L1158.7 860.0L1156.7 859.4L1148.0 854.4ZM1011.3 867.0L1010.4 868.0L1010.4 869.3L1017.3 875.7L1018.8 878.0L1021.3 879.7L1022.0 879.7L1022.7 878.7L1023.7 872.7L1025.1 869.3L1024.7 867.6L1022.0 866.9ZM1032.0 867.0L1030.3 868.7L1028.5 876.0L1028.7 877.3L1029.3 878.1L1030.7 878.1L1032.7 877.1L1034.0 875.6L1036.0 874.4L1043.3 869.6L1043.9 868.7L1043.8 868.0L1043.3 867.3L1042.0 866.9ZM1129.3 867.2L1128.7 868.0L1128.9 869.3L1138.7 875.6L1141.3 878.0L1142.7 878.2L1143.8 877.3L1143.9 876.0L1142.8 869.3L1141.3 867.5L1138.7 866.9ZM1149.3 867.0L1147.9 868.0L1147.6 869.3L1149.2 878.0L1149.9 879.3L1151.3 879.6L1152.7 879.2L1156.1 875.3L1162.3 869.3L1162.6 868.7L1162.0 867.5L1160.0 866.9ZM1047.3 871.0L1034.7 880.4L1029.3 883.6L1028.5 884.7L1028.0 886.7L1028.6 888.0L1032.6 891.3L1036.7 895.7L1042.7 901.8L1044.0 901.6L1044.9 900.7L1046.2 894.0L1047.2 884.7L1048.3 881.3L1049.4 874.7L1049.0 871.3L1048.0 870.8ZM1005.3 871.8L1003.1 877.3L1001.6 884.0L1000.0 887.3L997.1 899.3L997.8 900.7L998.7 900.7L1000.0 899.3L1006.5 895.3L1011.6 891.3L1017.9 887.3L1020.0 884.7L1019.9 884.0L1015.3 880.0L1009.0 873.3L1006.7 871.6ZM1123.3 871.9L1123.2 874.7L1124.7 882.7L1125.2 889.3L1128.0 901.5L1128.7 902.2L1129.9 902.0L1132.8 898.7L1137.1 894.7L1140.7 890.8L1144.5 887.3L1144.7 886.7L1144.1 884.7L1142.9 883.3L1140.7 882.3L1135.8 878.7L1133.3 877.3L1132.0 875.8L1127.3 872.7L1124.0 871.4ZM1165.3 871.8L1153.5 883.3L1152.9 884.7L1154.0 886.7L1155.3 887.8L1157.3 888.8L1161.0 891.3L1162.2 892.7L1168.0 896.4L1173.3 900.6L1175.3 900.8L1176.0 900.0L1175.2 898.0L1174.1 892.7L1172.4 889.3L1168.4 872.7L1167.3 871.7ZM212.0 879.2L209.6 882.0L209.6 884.0L208.3 890.0L208.2 920.7L208.4 926.0L209.0 927.3L210.0 928.3L212.7 928.2L214.7 927.6L215.4 926.7L215.7 925.3L216.0 892.7L215.7 888.7L214.6 884.7L214.4 881.3L213.3 879.6ZM222.7 879.1L221.3 879.9L220.4 881.3L219.1 888.7L219.0 920.7L219.2 926.0L219.8 927.3L220.7 928.1L223.3 928.2L224.7 928.0L226.3 926.7L226.9 922.0L227.0 892.7L226.9 890.0L225.0 885.3L224.8 882.0L223.9 880.0ZM232.7 878.8L231.3 880.0L230.1 882.0L229.3 890.0L229.2 920.7L229.7 926.7L231.3 928.1L234.0 928.1L236.4 926.7L237.5 920.7L237.5 892.7L237.2 890.0L235.6 885.3L234.9 880.7L234.0 879.2L233.3 878.8ZM243.3 879.2L241.3 880.3L240.4 881.3L239.0 893.3L239.0 920.7L239.8 926.7L240.7 928.0L242.7 928.4L244.7 927.9L246.2 926.7L247.2 920.0L247.1 890.7L245.8 886.7L245.3 881.3L244.7 879.8ZM263.3 879.3L262.0 880.0L261.0 882.0L260.3 890.0L260.3 925.3L260.6 926.7L262.0 928.1L264.0 928.3L265.3 927.9L268.3 923.3L269.2 920.7L269.2 892.7L269.0 890.7L267.0 888.0L266.5 886.7L266.0 880.9L264.7 879.1ZM252.7 879.8L251.3 880.9L250.9 882.0L250.1 890.7L250.1 923.3L250.4 926.7L251.3 928.1L254.0 928.3L255.3 927.2L257.7 923.3L258.0 920.7L257.9 890.7L255.9 886.7L255.7 882.0L254.9 880.0L254.0 879.5ZM272.7 879.7L272.0 880.2L271.1 882.0L270.9 886.7L269.7 890.7L269.5 920.0L270.8 926.7L272.0 928.1L274.0 928.3L276.0 927.4L276.9 925.3L276.9 890.0L276.0 880.7L274.7 879.5ZM283.3 879.7L281.9 881.3L281.6 886.7L280.3 890.7L280.3 920.0L280.5 923.3L281.4 926.7L282.5 928.0L284.0 928.4L286.0 927.9L286.9 926.0L287.2 923.3L287.2 890.7L286.4 881.3L285.3 879.9ZM293.3 879.6L291.9 882.0L291.6 886.7L290.7 890.7L290.7 920.7L291.6 926.7L293.3 928.2L295.3 928.4L296.4 928.0L297.4 926.7L297.8 923.3L297.9 890.0L297.0 881.3L296.0 879.9ZM1018.7 891.9L1007.3 899.3L1002.0 903.4L999.4 904.7L999.0 905.3L1000.7 906.4L1013.3 906.6L1016.7 905.7L1017.5 904.7L1018.4 898.7L1020.1 892.7L1019.3 891.7ZM1026.7 891.6L1025.7 892.7L1023.7 897.3L1022.2 905.3L1023.3 906.3L1025.3 906.6L1036.0 906.6L1040.0 906.0L1040.4 905.3L1040.1 904.7L1038.2 903.3L1031.3 896.4L1027.9 892.0L1027.3 891.5ZM1144.7 892.6L1137.2 900.7L1132.5 904.7L1132.2 905.3L1133.3 906.4L1137.3 906.6L1147.3 906.6L1150.0 906.1L1150.5 905.3L1150.3 904.0L1149.1 902.0L1147.6 893.3L1146.7 892.4ZM1154.0 892.6L1153.5 894.7L1154.4 900.7L1155.4 904.7L1156.7 906.3L1158.7 906.7L1170.0 906.6L1173.1 906.0L1173.6 905.3L1173.2 904.7L1170.7 903.5L1166.0 899.8L1155.3 892.6ZM118.7 901.3L117.5 902.0L117.1 903.3L117.1 923.3L118.0 925.0L119.3 924.8L119.9 922.7L119.9 903.3L119.6 902.0ZM154.7 901.1L153.8 902.0L153.6 903.3L153.6 923.3L153.9 924.7L154.5 925.3L155.8 925.3L157.0 923.3L157.0 903.3L156.1 901.3ZM350.7 901.0L349.7 902.0L349.4 903.3L349.4 922.7L350.0 925.0L350.7 925.6L351.6 925.3L352.9 923.3L353.0 903.3L352.0 901.4ZM127.3 901.9L126.3 902.7L126.1 903.3L126.1 922.7L126.7 924.1L128.7 924.7L129.7 923.3L129.7 903.3L129.3 902.2L128.7 901.7ZM164.7 901.7L163.7 903.3L163.8 922.7L164.0 924.0L165.3 925.0L166.4 924.0L166.6 922.7L166.6 903.3L166.0 901.8ZM341.3 901.8L340.4 902.7L340.3 903.3L340.3 923.3L340.7 924.1L342.0 925.0L343.3 924.7L344.1 922.7L344.1 903.3L343.3 901.7L342.7 901.4ZM378.7 901.9L377.7 903.3L377.7 922.7L378.1 924.0L379.3 924.7L380.0 924.3L380.4 923.3L380.4 903.3L380.0 902.1L379.3 901.7ZM387.3 901.5L386.7 902.1L386.2 903.3L386.2 923.3L387.3 924.9L388.9 924.7L389.7 924.0L390.1 922.7L390.1 903.3L389.3 902.0ZM1000.0 911.3L998.7 912.7L999.3 914.0L1010.7 924.1L1012.0 924.3L1012.7 923.5L1013.8 917.3L1015.0 914.0L1014.5 912.0L1012.7 911.2ZM1022.7 911.3L1021.3 912.0L1020.4 913.3L1019.5 918.0L1018.6 920.0L1018.7 922.0L1019.3 922.7L1020.0 922.6L1027.2 918.7L1032.0 915.2L1035.3 913.4L1035.6 912.7L1035.2 912.0L1034.7 911.5L1032.7 911.1ZM1138.7 911.3L1137.2 912.0L1136.9 912.7L1137.3 913.6L1145.4 918.7L1151.3 922.0L1152.7 922.4L1153.9 921.3L1154.0 920.0L1152.7 914.0L1151.3 912.0L1149.3 911.1ZM1160.0 911.2L1158.0 911.9L1157.5 913.3L1158.7 916.0L1159.3 920.2L1160.3 923.3L1161.3 923.7L1162.7 923.5L1167.5 919.3L1174.0 913.3L1173.8 912.0L1172.7 911.3L1171.3 911.2ZM993.3 914.0L992.7 914.2L991.9 915.3L986.2 934.7L984.4 938.0L983.5 942.0L982.6 944.0L982.8 944.7L983.3 944.9L985.3 944.5L993.3 940.0L995.3 938.2L1005.9 932.0L1008.8 929.3L1008.9 928.7L994.6 914.7ZM1040.7 914.5L1039.3 915.1L1038.0 916.7L1028.0 922.5L1026.0 924.2L1018.4 928.7L1018.1 930.0L1018.5 932.0L1027.3 939.7L1029.3 942.0L1034.7 946.3L1036.0 946.3L1036.7 945.3L1038.2 939.3L1039.2 932.7L1040.9 928.0L1042.9 916.0L1042.0 914.8ZM1131.3 914.6L1130.7 914.8L1130.0 916.0L1130.5 920.7L1132.4 930.0L1133.2 936.7L1134.8 940.7L1136.0 946.2L1136.7 947.0L1137.3 946.9L1145.9 939.3L1154.1 932.0L1154.6 930.0L1154.2 928.7L1146.7 924.2L1145.0 922.7L1134.2 916.7L1132.7 915.1ZM1178.0 914.5L1176.4 916.7L1172.0 920.3L1168.6 924.0L1164.5 927.3L1163.7 928.7L1163.9 929.3L1166.9 932.0L1177.3 938.2L1180.7 940.7L1188.7 945.6L1190.0 945.1L1190.3 944.0L1187.8 939.3L1184.2 926.7L1183.1 924.0L1182.3 920.0L1179.8 915.3L1178.7 914.4ZM1006.7 936.0L989.3 946.7L988.3 948.0L986.4 949.3L986.3 950.0L987.5 950.7L989.3 950.8L1002.7 950.6L1004.3 950.0L1004.9 949.3L1006.9 944.0L1007.9 938.7L1008.7 936.7L1008.0 936.0ZM1015.3 935.8L1014.0 937.4L1013.3 940.0L1011.4 948.7L1011.9 950.0L1014.7 950.7L1026.0 950.7L1030.0 950.5L1030.6 950.0L1030.3 948.7L1027.6 945.3L1023.5 942.0L1017.6 936.0L1016.7 935.6ZM1156.0 935.8L1152.1 938.7L1150.5 940.7L1144.2 946.0L1143.0 948.0L1141.6 949.3L1141.5 950.0L1142.7 950.8L1147.3 950.7L1159.3 950.6L1160.7 950.1L1161.3 949.3L1161.2 946.7L1159.2 940.7L1158.7 936.8L1157.3 935.5ZM1164.7 935.9L1163.9 937.3L1164.5 941.3L1166.4 945.3L1167.2 948.7L1168.0 949.9L1171.3 950.7L1184.5 950.7L1186.0 950.2L1186.2 949.3L1183.3 946.6L1172.0 940.0L1166.5 936.0ZM985.3 955.2L985.3 956.7L986.0 958.0L990.9 961.3L992.7 963.4L994.7 964.4L996.7 966.2L998.7 966.9L1000.2 964.7L1001.7 962.0L1002.7 958.0L1002.6 956.7L1001.9 955.3L1000.0 954.9ZM1010.7 955.2L1009.1 956.0L1008.0 957.5L1005.8 964.7L1006.0 966.0L1007.3 966.5L1009.3 966.2L1014.7 963.4L1016.7 961.6L1024.7 958.2L1026.2 955.3L1023.3 955.0L1012.0 954.9ZM1146.7 955.3L1147.1 957.3L1148.0 958.2L1155.1 961.3L1158.0 963.5L1161.3 964.9L1164.7 966.9L1166.3 966.7L1166.9 965.3L1166.7 964.2L1164.6 960.0L1164.1 957.3L1162.7 955.6L1159.3 954.9L1148.0 955.0ZM1170.7 955.3L1169.8 956.7L1169.8 958.7L1172.0 965.3L1173.3 967.1L1176.0 966.0L1179.3 963.6L1180.7 961.9L1186.7 958.0L1187.1 955.3L1185.3 954.9L1172.0 955.0ZM978.0 958.4L976.5 960.0L974.7 965.3L975.3 967.3L978.0 968.1L986.7 968.1L989.3 967.6L989.6 966.7L989.3 965.3L980.7 958.6ZM1031.3 958.5L1027.3 960.9L1024.0 962.3L1022.7 963.5L1019.1 965.3L1018.4 967.3L1019.3 968.0L1020.7 968.1L1029.3 968.1L1030.7 967.5L1032.9 964.7L1033.8 960.7L1033.2 958.7ZM1192.7 958.5L1190.7 959.5L1183.3 965.3L1183.1 967.3L1183.8 968.0L1188.7 968.0L1196.7 968.1L1197.9 966.7L1197.8 964.7L1196.0 962.0L1194.9 958.7L1194.0 958.2ZM1139.3 958.9L1138.6 960.7L1139.1 962.7L1140.7 966.6L1142.0 968.0L1152.8 968.0L1154.2 967.3L1153.5 965.3L1152.7 964.7L1149.3 963.3L1147.3 961.7L1145.3 960.9L1142.7 959.2L1140.7 958.8ZM252.0 965.3L246.7 968.9L243.3 967.0L240.7 967.0L238.9 968.7L237.2 972.0L236.0 972.9L233.3 973.3L231.3 972.9L230.0 973.5L229.2 974.7L227.5 980.7L222.7 982.2L221.5 983.3L221.2 984.7L222.1 988.7L221.8 990.0L220.7 991.5L217.0 994.0L216.7 996.0L217.2 997.3L220.7 1001.0L223.3 1000.9L230.8 999.3L231.7 998.0L231.5 996.0L229.0 994.7L226.2 992.0L226.0 991.3L228.0 990.6L232.7 992.0L233.3 992.0L234.3 991.3L234.9 990.0L234.9 988.7L232.5 986.7L231.0 983.3L231.3 982.9L232.7 982.7L236.7 984.9L238.0 985.2L239.3 984.7L239.9 983.3L238.2 978.0L238.2 976.7L238.7 976.1L241.9 978.0L243.7 980.7L246.0 981.4L247.0 980.7L247.6 974.0L248.0 972.7L248.7 972.3L249.3 972.5L250.0 973.5L251.4 978.7L253.3 979.8L254.9 979.3L256.3 975.3L259.3 973.3L259.5 978.7L260.7 981.3L262.0 981.7L262.5 981.3L267.3 976.6L268.0 976.9L268.5 978.0L268.3 979.3L266.5 983.3L267.2 984.7L270.0 984.9L273.3 983.1L275.3 982.7L275.9 983.3L275.8 984.0L274.0 986.7L271.7 988.7L272.0 991.0L272.7 991.6L274.0 991.8L279.3 990.7L281.3 991.3L280.9 992.0L279.3 992.8L277.9 994.7L274.9 996.7L275.3 998.7L276.1 999.3L283.3 1000.9L286.0 1001.0L289.4 997.3L289.7 996.0L289.5 994.0L288.7 992.9L285.6 991.3L284.7 990.0L284.5 988.7L285.4 984.7L285.1 983.3L284.4 982.7L278.9 980.0L278.1 976.0L277.0 974.0L276.0 973.2L274.7 972.7L270.0 973.3L269.3 972.6L267.5 968.0L266.0 967.0L264.7 966.7L263.3 967.1L259.3 969.5L257.5 967.3L254.7 965.1L253.3 964.9ZM255.3 983.9L250.7 986.4L246.7 985.2L244.7 985.9L243.0 988.0L242.0 991.9L238.0 993.5L236.5 996.0L236.5 997.3L237.2 999.3L238.7 1000.9L240.7 1001.0L246.0 1000.3L247.2 999.3L247.3 998.7L245.9 996.7L245.9 995.3L248.7 996.4L250.0 995.9L251.1 994.0L251.3 990.1L252.0 990.3L252.3 994.0L253.3 995.1L254.7 995.1L256.7 993.4L258.7 992.8L258.9 993.3L258.2 996.0L258.5 997.3L259.3 998.2L261.9 998.7L262.0 999.3L259.3 1001.2L259.0 1002.0L260.0 1003.3L262.0 1003.9L262.7 1004.7L262.0 1005.4L259.3 1005.5L258.4 1006.7L258.3 1008.0L259.4 1010.0L259.3 1011.5L258.0 1010.2L254.0 1008.0L252.7 1009.3L252.0 1012.8L251.3 1013.0L251.0 1011.3L250.5 1008.0L249.4 1006.7L248.0 1006.8L246.7 1008.1L245.3 1008.0L245.6 1006.7L247.5 1005.3L247.3 1004.2L246.7 1003.6L241.3 1002.9L238.7 1003.0L237.3 1004.0L236.6 1005.3L236.4 1007.3L238.0 1009.5L242.0 1012.0L243.3 1016.1L246.0 1017.4L251.3 1016.3L253.5 1018.7L256.7 1019.5L258.0 1018.7L259.4 1016.7L262.0 1014.4L264.7 1014.1L267.3 1013.1L267.9 1011.3L267.7 1006.7L270.0 1004.5L271.1 1002.0L270.4 999.3L267.3 996.7L268.0 992.7L267.3 990.5L266.0 989.7L262.0 988.8L260.7 987.9L257.3 983.9ZM120.7 998.0L117.9 1000.0L115.0 1004.0L113.9 1008.7L113.7 1043.3L114.3 1044.7L116.0 1045.8L126.0 1045.7L131.3 1045.7L132.4 1044.7L132.8 1043.3L132.6 1010.7L132.0 1007.4L130.4 1004.7L129.6 1002.0L128.0 1000.0L126.6 998.7L124.7 997.7L122.7 997.5ZM158.0 997.9L154.0 1000.9L151.7 1005.3L151.2 1007.3L151.0 1043.3L151.5 1044.7L152.7 1045.5L162.7 1045.7L168.0 1045.7L169.0 1044.7L169.4 1043.3L169.4 1012.7L169.0 1008.0L166.8 1002.0L164.7 999.3L162.0 997.7ZM344.0 998.0L342.0 999.1L339.3 1002.7L337.2 1010.0L337.1 1043.3L337.6 1044.7L339.3 1045.5L348.7 1045.7L353.3 1045.7L354.9 1044.7L355.5 1043.3L355.4 1009.3L354.3 1004.0L352.8 1001.3L351.3 999.6L350.0 998.5L348.0 997.7ZM381.3 998.0L378.6 1000.0L376.5 1003.3L374.5 1010.0L374.3 1043.3L374.9 1044.7L377.3 1045.8L386.0 1045.7L391.3 1045.4L392.7 1044.8L393.3 1043.3L393.2 1010.0L392.8 1007.3L390.3 1001.3L387.3 998.6L386.0 997.9L383.3 997.6ZM252.7 999.1L251.3 1000.0L250.5 1002.0L251.3 1003.4L253.3 1004.2L254.0 1004.2L255.1 1003.3L255.7 1001.3L254.7 999.2L254.0 998.8ZM284.7 1002.6L276.7 1003.7L275.1 1004.7L275.2 1007.3L278.7 1009.2L279.4 1010.7L281.2 1012.0L281.1 1012.7L280.0 1012.9L273.3 1011.2L272.5 1011.3L271.7 1012.0L271.9 1014.7L274.0 1016.7L276.0 1019.9L275.9 1020.7L274.7 1020.8L270.0 1018.4L267.3 1018.2L266.4 1020.0L268.4 1024.7L268.4 1026.0L268.0 1026.7L267.3 1027.0L266.7 1026.6L262.7 1022.3L261.3 1021.9L259.8 1023.3L259.3 1028.7L258.7 1029.6L256.5 1028.7L255.8 1027.3L255.0 1024.0L254.0 1023.2L253.3 1023.2L252.0 1024.0L251.3 1025.0L250.1 1029.3L249.3 1030.5L248.7 1030.8L247.8 1030.0L247.2 1028.0L247.2 1023.3L247.0 1022.7L246.0 1022.0L243.4 1022.7L242.0 1024.7L238.7 1027.3L237.9 1026.0L239.8 1020.7L239.7 1019.3L239.1 1018.0L238.0 1017.7L232.0 1020.6L230.9 1020.7L230.7 1020.3L232.4 1016.7L234.6 1014.7L234.9 1012.7L234.5 1012.0L232.7 1011.2L225.3 1012.8L225.0 1012.7L225.2 1012.0L226.7 1011.1L228.0 1008.9L231.2 1007.3L231.7 1005.3L231.3 1004.1L230.0 1003.6L220.7 1002.8L217.1 1006.0L216.6 1006.7L216.6 1008.0L218.0 1009.9L222.0 1012.7L222.0 1014.7L221.0 1018.0L222.0 1020.5L223.3 1021.4L227.9 1022.7L228.3 1023.3L228.9 1028.0L230.0 1029.9L231.3 1030.3L233.3 1029.9L236.0 1030.2L237.3 1031.5L239.8 1036.0L240.7 1036.6L243.3 1036.3L246.7 1034.3L251.3 1037.6L254.0 1038.3L257.5 1036.0L259.3 1033.7L263.3 1036.3L265.3 1036.7L267.3 1035.6L269.2 1031.3L270.0 1030.3L275.3 1030.3L277.3 1029.0L278.1 1027.3L278.4 1023.3L282.7 1021.6L284.9 1020.0L285.5 1018.0L284.6 1015.3L284.5 1013.3L286.0 1011.8L288.7 1010.6L289.5 1009.3L289.7 1007.3L288.8 1005.3L287.3 1003.8L286.0 1002.9ZM664.0 1003.7L663.3 1004.7L664.0 1005.8L664.7 1005.7L665.0 1004.7L664.7 1003.9ZM671.3 1019.3L671.0 1020.0L671.2 1021.3L672.0 1022.2L672.7 1022.3L673.1 1021.3L672.9 1020.0L672.0 1019.3ZM674.7 1023.9L674.0 1024.2L673.9 1025.3L674.7 1027.1L675.4 1026.0ZM951.3 1024.6L950.3 1025.3L950.3 1026.0L951.3 1026.5L952.5 1026.0L952.5 1025.3ZM980.0 1024.6L978.9 1025.3L979.0 1026.0L980.0 1026.5L981.2 1026.0L981.2 1025.3ZM993.3 1024.5L992.3 1025.3L992.3 1026.0L993.3 1026.5L994.7 1026.3L995.5 1026.0L995.6 1025.3L994.7 1024.7ZM1008.0 1024.5L1007.0 1025.3L1007.1 1026.0L1008.7 1026.7L1010.0 1026.0L1010.0 1025.3L1009.3 1024.6ZM1022.0 1024.6L1021.0 1025.3L1021.0 1026.0L1022.7 1026.3L1023.5 1026.0L1023.6 1025.3ZM1050.7 1024.5L1049.5 1025.3L1049.6 1026.0L1051.3 1026.3L1052.0 1026.0L1052.1 1025.3ZM1064.0 1024.6L1063.1 1025.3L1063.3 1026.0L1065.3 1026.4L1066.6 1026.0L1066.6 1025.3L1065.3 1024.6ZM1078.7 1024.5L1077.7 1025.3L1077.8 1026.0L1078.7 1026.5L1080.0 1026.6L1080.8 1026.0L1080.8 1025.3L1080.0 1024.5ZM1093.3 1024.6L1091.9 1025.3L1092.0 1026.1L1093.3 1026.3L1095.1 1026.0L1095.3 1025.3L1094.7 1024.8ZM1107.3 1024.5L1106.3 1025.3L1106.4 1026.0L1108.0 1026.4L1109.0 1026.0L1109.0 1025.3L1108.5 1024.7ZM1121.3 1024.6L1120.3 1025.3L1120.4 1026.0L1122.0 1026.3L1122.7 1026.0L1122.9 1025.3ZM1135.3 1024.6L1134.0 1025.4L1134.2 1026.0L1136.0 1026.4L1137.3 1026.2L1137.6 1025.3L1136.7 1024.7ZM1149.3 1024.5L1148.5 1025.3L1148.5 1026.0L1149.3 1026.6L1150.7 1026.5L1151.5 1026.0L1151.6 1025.3L1150.7 1024.5ZM1164.0 1024.6L1162.7 1025.3L1162.8 1026.0L1165.3 1026.3L1166.1 1026.0L1166.0 1025.1L1165.3 1024.6ZM1178.0 1024.7L1177.3 1025.3L1177.3 1026.0L1178.7 1026.4L1179.7 1026.0L1179.8 1025.3L1178.7 1024.5ZM1192.0 1024.6L1191.1 1025.3L1191.2 1026.0L1192.7 1026.3L1193.6 1026.0L1193.9 1025.3ZM1220.0 1024.5L1219.2 1025.3L1219.2 1026.0L1220.8 1026.7L1222.5 1026.0L1222.6 1025.3L1221.3 1024.5ZM964.7 1025.1L964.4 1025.3L964.7 1026.0L966.7 1026.0L966.7 1025.1ZM1036.0 1025.1L1036.0 1026.0L1038.0 1026.2L1038.2 1025.3L1037.3 1024.7ZM1206.0 1025.1L1205.7 1025.3L1206.0 1026.1L1208.0 1026.2L1208.0 1025.0L1207.3 1024.7ZM998.0 1027.1L997.2 1028.0L997.2 1030.7L997.6 1031.3L998.7 1031.4L999.3 1030.4L999.5 1028.7L998.8 1027.3ZM1032.0 1027.2L1031.0 1028.0L1031.0 1030.0L1031.3 1030.7L1032.7 1031.1L1033.4 1030.7L1033.6 1028.0L1033.1 1027.3ZM1102.0 1027.3L1101.5 1028.7L1101.7 1030.7L1102.7 1031.4L1103.7 1031.3L1104.3 1030.7L1104.4 1028.0L1103.3 1026.9ZM1125.3 1027.1L1124.9 1028.0L1125.0 1030.7L1125.4 1031.3L1126.8 1031.3L1127.6 1030.7L1127.7 1028.0L1126.7 1027.0ZM1160.7 1027.3L1159.6 1028.0L1159.5 1028.7L1159.9 1030.7L1160.7 1031.1L1161.4 1030.7L1161.5 1028.7L1161.3 1027.7ZM1196.7 1027.1L1195.7 1028.0L1195.8 1030.0L1196.0 1030.8L1197.3 1031.1L1198.1 1030.7L1198.6 1028.7L1198.0 1027.5ZM956.0 1027.9L955.7 1029.3L955.9 1030.7L956.7 1031.1L958.0 1030.7L958.5 1029.3L958.0 1028.0L956.7 1027.6ZM960.7 1027.9L960.1 1028.7L960.2 1030.0L960.8 1030.7L962.0 1030.9L962.5 1030.0L962.3 1028.0L961.3 1027.6ZM969.3 1027.5L968.7 1028.7L969.1 1030.7L970.0 1031.0L971.1 1030.7L971.7 1030.0L971.8 1028.7L970.7 1027.5ZM974.0 1027.7L973.0 1029.3L973.8 1030.7L974.7 1030.8L975.5 1030.0L975.6 1028.7L975.3 1027.9ZM1003.3 1027.7L1002.9 1028.7L1003.0 1030.0L1003.4 1030.7L1004.3 1030.7L1004.6 1028.0L1004.0 1027.5ZM1027.3 1027.9L1026.6 1028.7L1026.7 1029.6L1027.3 1030.4L1028.0 1029.3ZM1040.0 1027.8L1039.8 1029.3L1040.7 1030.0L1041.3 1028.7L1040.7 1027.8ZM1044.7 1027.9L1044.2 1028.7L1044.4 1030.0L1045.3 1030.6L1046.0 1030.2L1046.2 1028.0L1045.3 1027.7ZM1054.7 1027.9L1054.4 1029.3L1054.8 1030.7L1056.0 1031.1L1056.7 1030.8L1057.1 1029.3L1056.9 1028.0L1056.0 1027.4ZM1068.7 1027.6L1068.0 1028.3L1068.1 1030.0L1068.7 1030.9L1069.3 1030.9L1070.0 1030.0L1070.1 1028.7L1069.3 1027.6ZM1074.0 1027.9L1073.4 1028.7L1073.4 1029.3L1074.0 1030.1L1074.3 1030.0L1074.8 1028.7L1074.7 1028.1ZM1090.0 1027.7L1089.3 1028.7L1089.9 1030.0L1090.5 1028.7ZM1097.3 1028.0L1097.2 1029.3L1098.0 1030.1L1098.4 1028.7L1098.0 1027.9ZM1172.7 1027.7L1172.1 1028.7L1172.5 1030.7L1173.3 1031.1L1174.5 1030.7L1174.8 1028.0L1174.0 1027.4ZM1183.3 1027.7L1182.8 1029.3L1183.3 1030.5L1184.1 1030.7L1184.9 1030.0L1185.1 1028.7L1184.7 1027.9ZM1188.7 1027.8L1187.9 1028.7L1188.7 1030.1L1189.3 1029.7L1189.6 1028.7L1189.3 1027.9ZM1201.3 1027.7L1200.8 1028.7L1200.8 1030.0L1201.3 1030.8L1202.6 1030.7L1202.8 1028.0L1202.0 1027.5ZM1015.3 1028.7L1015.1 1029.3L1015.3 1029.8L1017.0 1030.0L1017.8 1029.3L1017.9 1028.7L1016.7 1028.2ZM1211.3 1028.6L1211.3 1029.3L1211.8 1030.0L1212.7 1030.1L1213.0 1029.3L1212.7 1028.2L1212.0 1028.1ZM676.7 1029.8L676.4 1031.3L676.7 1033.3L678.3 1034.7L679.3 1038.3L681.3 1039.3L680.9 1035.3L680.0 1034.4L678.7 1034.0L677.4 1030.0ZM950.7 1031.8L949.5 1032.7L947.6 1036.0L948.2 1037.3L950.0 1039.2L951.3 1039.7L952.5 1039.3L955.3 1037.1L955.7 1035.3L953.3 1032.5L952.0 1031.8ZM964.7 1032.0L963.5 1032.7L961.3 1036.0L964.0 1039.1L966.7 1039.4L968.0 1038.9L970.3 1036.0L967.3 1032.4ZM979.3 1031.9L977.3 1032.9L975.7 1036.0L978.0 1038.7L980.0 1039.7L982.0 1038.9L983.5 1037.3L984.0 1036.0L983.5 1034.7L981.3 1032.2L980.7 1031.8ZM992.7 1031.7L992.0 1032.1L989.8 1036.0L992.2 1039.3L993.3 1039.7L995.3 1039.5L996.7 1039.2L997.1 1038.7L998.1 1036.7L998.1 1035.3L996.0 1032.3ZM1007.3 1031.9L1005.9 1032.7L1004.3 1036.0L1006.1 1038.7L1007.3 1039.5L1009.3 1039.8L1010.4 1039.3L1012.4 1036.7L1012.5 1035.3L1009.9 1032.0L1008.7 1031.7ZM1021.3 1031.8L1020.3 1032.7L1018.4 1036.0L1020.9 1039.3L1022.0 1039.7L1023.4 1039.3L1024.9 1038.7L1027.0 1036.0L1024.6 1032.7L1022.7 1031.8ZM1036.0 1031.9L1034.4 1032.7L1032.5 1036.0L1034.7 1038.7L1037.3 1039.5L1038.7 1039.1L1041.2 1036.0L1041.1 1035.3L1039.3 1033.9L1038.0 1032.1ZM1050.0 1031.8L1046.7 1035.2L1046.5 1036.0L1049.6 1039.3L1051.3 1039.8L1053.3 1038.6L1054.9 1036.0L1054.7 1035.1L1052.0 1032.1ZM1063.3 1032.0L1062.7 1032.4L1061.0 1035.3L1061.1 1036.7L1063.3 1039.2L1067.3 1039.5L1069.1 1036.7L1069.2 1035.3L1066.7 1032.2ZM1078.0 1031.8L1075.2 1035.3L1075.3 1036.7L1076.7 1038.7L1078.0 1039.8L1079.3 1040.2L1080.3 1040.0L1083.1 1036.7L1083.3 1035.3L1080.7 1031.8L1079.3 1031.3ZM1092.0 1031.8L1091.3 1032.2L1089.2 1036.0L1091.3 1039.7L1094.7 1039.5L1096.2 1038.7L1097.6 1036.7L1097.7 1035.3L1095.3 1032.3ZM1107.3 1031.8L1105.3 1033.0L1103.6 1036.0L1105.3 1039.0L1106.7 1039.6L1108.7 1039.7L1111.4 1037.3L1112.1 1036.0L1112.0 1035.3L1108.8 1032.0ZM1120.7 1031.9L1117.6 1035.3L1117.4 1036.0L1120.1 1039.3L1121.3 1039.8L1122.7 1039.5L1124.4 1038.7L1125.5 1036.7L1125.6 1035.3L1123.3 1032.4L1122.0 1031.8ZM1135.3 1031.9L1133.5 1032.7L1131.4 1036.0L1133.3 1038.9L1136.7 1039.8L1138.0 1039.7L1138.3 1039.3L1140.1 1036.7L1140.2 1035.3L1137.3 1031.8ZM1148.7 1031.8L1145.9 1036.0L1146.5 1037.3L1148.7 1039.9L1149.3 1040.2L1150.7 1040.0L1152.7 1038.7L1154.0 1036.7L1154.1 1035.3L1152.7 1033.1L1151.3 1031.8L1150.0 1031.3ZM1163.3 1031.9L1162.0 1032.6L1159.9 1036.0L1162.0 1039.6L1165.3 1039.7L1166.7 1039.3L1168.7 1036.0L1166.7 1032.4L1165.3 1031.8ZM1178.0 1031.8L1175.3 1034.3L1174.4 1036.0L1174.9 1037.3L1176.7 1039.1L1178.0 1039.7L1179.3 1039.5L1182.8 1036.0L1182.7 1035.3L1180.0 1032.3ZM1192.0 1031.9L1190.7 1032.6L1190.0 1033.9L1188.2 1035.3L1188.0 1036.0L1190.0 1038.0L1190.7 1039.3L1192.7 1039.5L1194.7 1038.8L1196.8 1036.0L1194.7 1032.3ZM1206.7 1031.8L1204.7 1032.7L1202.4 1036.0L1204.4 1038.7L1206.7 1039.6L1208.4 1039.3L1210.9 1036.0L1208.7 1032.2L1208.0 1031.8ZM1219.3 1031.9L1216.7 1036.0L1219.3 1039.7L1222.2 1039.3L1224.3 1037.3L1224.8 1035.3L1224.0 1033.6L1222.7 1032.1L1220.7 1031.7ZM682.0 1039.1L681.4 1039.3L681.7 1042.0L682.7 1043.1L683.3 1042.7L683.4 1040.7ZM970.0 1040.0L968.7 1040.5L968.2 1043.3L968.7 1044.7L970.0 1045.2L971.1 1044.7L972.0 1042.7L971.3 1040.7ZM984.7 1039.8L983.6 1040.7L982.4 1043.3L982.7 1044.2L985.3 1045.3L986.6 1044.0L987.0 1042.0L986.0 1040.1ZM997.3 1039.8L996.7 1043.3L997.1 1044.7L998.0 1045.3L999.3 1044.7L999.6 1043.3L999.3 1040.8L998.7 1039.9ZM1102.7 1039.7L1101.6 1040.7L1101.4 1043.3L1102.0 1045.0L1102.7 1045.5L1103.5 1045.3L1104.7 1044.4L1105.0 1043.3L1104.1 1040.0ZM1125.3 1039.8L1124.4 1044.0L1125.3 1045.2L1126.7 1045.4L1127.7 1044.0L1127.7 1040.7L1126.7 1039.8ZM1160.7 1039.9L1159.7 1040.7L1159.2 1042.0L1159.3 1044.0L1160.0 1044.9L1161.3 1044.9L1161.8 1044.0L1161.5 1040.0ZM945.3 1040.5L944.7 1042.0L944.9 1044.0L946.0 1045.0L947.6 1044.7L948.5 1044.0L948.7 1043.3L947.4 1040.7L946.7 1040.1ZM956.7 1040.4L956.0 1040.9L954.8 1043.3L955.3 1044.4L956.7 1045.0L958.2 1044.0L958.5 1042.0L958.0 1040.9ZM961.3 1040.5L960.1 1041.3L959.7 1042.7L960.1 1044.0L961.3 1044.9L962.7 1044.6L963.2 1043.3L962.2 1040.7ZM974.0 1040.6L973.3 1041.3L973.1 1042.7L973.6 1044.0L974.9 1044.7L976.0 1044.2L976.4 1043.3L975.3 1040.8ZM1003.3 1040.6L1002.7 1042.0L1002.7 1043.3L1003.3 1044.7L1004.0 1044.9L1005.0 1044.0L1005.1 1042.7L1004.3 1040.7ZM1026.7 1040.3L1025.8 1042.7L1025.8 1044.0L1026.7 1044.9L1028.0 1044.7L1028.8 1043.3L1028.7 1041.3L1028.0 1040.4ZM1031.3 1040.3L1030.7 1041.3L1030.7 1043.3L1031.3 1044.5L1032.7 1044.9L1033.7 1044.0L1033.5 1040.7L1032.7 1040.0ZM1040.0 1040.5L1039.2 1042.0L1039.0 1044.0L1039.4 1044.7L1040.7 1044.9L1041.7 1044.0L1041.9 1042.7L1041.3 1041.0ZM1045.3 1040.5L1044.1 1041.3L1044.2 1043.3L1045.3 1044.5L1046.7 1044.5L1048.0 1044.0L1048.2 1043.3L1046.0 1040.7ZM1054.7 1040.6L1053.4 1043.3L1053.5 1044.0L1054.7 1044.9L1056.0 1045.2L1056.9 1044.0L1057.2 1041.3L1056.0 1040.0ZM1068.0 1040.3L1067.5 1044.0L1068.0 1044.8L1068.7 1045.1L1069.8 1044.7L1070.4 1043.3L1070.2 1041.3L1069.3 1040.2ZM1090.0 1040.6L1089.2 1041.3L1088.9 1043.3L1089.3 1044.5L1090.0 1044.8L1090.7 1044.6L1091.1 1043.3L1090.7 1041.0ZM1139.3 1040.6L1138.6 1042.7L1138.7 1043.6L1139.3 1044.2L1140.1 1044.0L1140.5 1042.7L1140.0 1040.9ZM1172.7 1040.3L1171.9 1041.3L1172.3 1044.0L1173.3 1045.0L1174.7 1044.8L1175.8 1044.0L1176.0 1043.3L1174.7 1040.6L1174.0 1040.1ZM1183.3 1040.6L1181.2 1043.3L1181.3 1044.0L1183.2 1044.7L1184.0 1044.6L1184.7 1044.0L1185.3 1042.0L1184.7 1040.7ZM1188.7 1040.5L1187.7 1041.3L1187.4 1043.3L1188.0 1044.6L1189.3 1044.9L1190.3 1044.0L1190.3 1042.7L1189.6 1040.7ZM1196.0 1040.3L1195.3 1042.7L1195.4 1044.0L1196.0 1044.9L1197.3 1045.1L1198.3 1044.0L1198.4 1041.3L1197.3 1040.1ZM1202.0 1040.5L1201.1 1041.3L1200.9 1042.7L1201.2 1044.0L1202.2 1044.7L1203.3 1044.1L1203.7 1043.3L1202.7 1040.7ZM1225.3 1040.4L1224.7 1041.1L1224.2 1043.3L1224.7 1044.6L1225.3 1044.9L1226.4 1044.0L1226.6 1042.7L1226.4 1041.3ZM1014.7 1041.3L1012.0 1041.5L1011.3 1041.9L1010.7 1043.3L1011.3 1044.6L1012.0 1044.7L1014.7 1043.3L1016.7 1043.6L1018.7 1044.4L1019.7 1044.0L1019.9 1043.3L1018.7 1041.5ZM1060.7 1041.2L1060.0 1042.1L1059.8 1043.3L1060.6 1044.7L1061.3 1044.8L1062.1 1043.3L1061.3 1041.3ZM1074.0 1040.9L1073.2 1042.0L1073.2 1043.3L1074.0 1044.4L1074.7 1044.4L1075.8 1043.3L1074.7 1041.1ZM1097.3 1040.8L1096.5 1042.7L1096.5 1044.0L1097.3 1044.7L1098.0 1044.7L1098.7 1044.0L1098.8 1042.0L1098.0 1040.7ZM1112.7 1041.3L1110.1 1042.7L1109.9 1044.0L1110.7 1044.7L1112.0 1044.5L1114.7 1043.1L1116.0 1043.4L1117.3 1044.5L1118.7 1044.7L1119.4 1044.0L1119.5 1043.3L1118.7 1042.0L1114.7 1041.1ZM1131.3 1040.7L1130.7 1041.6L1130.5 1043.3L1131.3 1044.7L1132.0 1044.7L1132.9 1043.3L1132.0 1040.9ZM1154.7 1040.9L1153.5 1043.3L1153.7 1044.0L1154.7 1044.5L1155.5 1044.0L1155.7 1042.7L1155.5 1041.3ZM1168.0 1041.3L1167.3 1042.7L1167.3 1044.0L1168.0 1044.8L1168.7 1044.7L1169.2 1044.0L1169.4 1042.7L1168.7 1041.3ZM1211.3 1041.3L1210.0 1042.0L1209.3 1043.3L1209.5 1044.0L1210.7 1044.4L1212.1 1044.0L1213.0 1042.7L1212.7 1041.3ZM990.0 1041.7L989.3 1043.3L990.0 1044.5L990.7 1044.7L991.5 1043.3L990.7 1041.7ZM1217.3 1041.6L1216.7 1042.3L1216.4 1043.3L1217.3 1044.6L1218.0 1044.6L1218.7 1043.3L1218.0 1041.8ZM1146.0 1042.6L1145.4 1042.7L1145.2 1043.3L1146.7 1044.1L1147.5 1043.3ZM1230.7 1042.0L1229.8 1043.3L1229.9 1044.7L1230.6 1046.0L1231.3 1046.0L1232.1 1044.0L1231.7 1042.7ZM684.7 1045.2L684.0 1046.0L684.2 1048.7L685.8 1050.7L686.8 1054.0L688.8 1055.3L689.7 1058.7L690.7 1059.6L691.4 1058.7L691.3 1056.4L689.5 1054.0L688.7 1050.9L686.5 1049.3L685.8 1046.7ZM1076.0 1055.1L1074.7 1056.1L1074.2 1057.3L1075.3 1060.9L1077.3 1062.1L1082.0 1062.0L1083.3 1061.0L1084.0 1059.3L1084.1 1057.3L1083.3 1055.6L1081.3 1054.8ZM1089.3 1055.1L1088.6 1056.7L1088.4 1058.0L1089.3 1061.6L1090.7 1062.2L1094.7 1062.1L1097.3 1061.3L1098.2 1060.0L1098.7 1057.3L1097.5 1055.3L1094.7 1054.8L1090.7 1054.7ZM1061.3 1056.0L1060.3 1056.7L1059.9 1058.0L1060.7 1062.2L1062.7 1063.0L1068.7 1062.8L1069.7 1062.0L1070.1 1060.0L1070.0 1057.3L1069.3 1055.9L1068.0 1055.4L1066.0 1055.4ZM1102.7 1055.9L1102.1 1056.7L1101.8 1058.0L1102.0 1061.3L1102.7 1062.4L1110.0 1063.3L1111.6 1062.7L1112.8 1058.0L1112.4 1056.7L1110.0 1055.7L1107.3 1055.4L1104.0 1055.5ZM1051.3 1057.9L1046.8 1058.7L1045.6 1059.3L1045.3 1060.0L1045.4 1062.0L1047.1 1065.3L1048.0 1066.0L1050.0 1065.8L1055.3 1064.4L1056.5 1063.3L1056.9 1062.0L1056.3 1060.0L1054.7 1058.3L1053.3 1057.7ZM1118.0 1057.8L1115.9 1061.3L1116.4 1063.3L1118.1 1064.7L1120.7 1065.5L1123.3 1066.1L1124.7 1065.6L1127.3 1062.0L1127.2 1059.3L1125.3 1058.4ZM692.0 1060.4L691.6 1061.3L692.0 1064.2L693.7 1066.7L694.7 1069.6L696.5 1071.3L697.4 1074.7L698.9 1076.7L700.0 1080.7L701.3 1082.5L702.6 1086.0L704.3 1087.3L705.3 1090.7L706.8 1092.7L707.6 1096.0L709.0 1098.0L710.3 1101.3L712.0 1102.8L713.3 1106.6L714.7 1108.0L715.3 1111.3L717.1 1114.0L717.9 1116.7L720.0 1118.5L721.1 1122.0L722.7 1123.6L723.2 1127.3L724.8 1129.3L725.9 1132.7L727.7 1134.0L728.9 1137.3L730.0 1138.4L730.5 1137.3L730.4 1134.7L728.8 1132.7L727.8 1129.3L725.7 1127.3L724.7 1124.0L723.3 1122.6L722.7 1118.9L721.0 1116.7L720.0 1113.6L718.0 1111.9L717.3 1109.3L715.6 1106.7L714.8 1102.7L713.3 1100.7L712.0 1097.3L710.5 1096.0L709.0 1092.0L707.7 1090.7L706.8 1086.7L705.2 1084.7L704.0 1081.3L702.4 1080.0L701.4 1076.7L699.8 1074.7L699.1 1071.3L697.6 1069.3L696.8 1066.7L696.0 1065.4L694.7 1064.6L693.3 1061.1ZM1038.0 1060.6L1033.3 1061.8L1031.3 1062.7L1029.9 1064.0L1029.8 1064.7L1032.0 1068.0L1034.0 1068.9L1036.0 1068.9L1040.0 1068.0L1041.9 1067.3L1042.3 1066.7L1042.5 1064.7L1041.0 1061.3L1040.0 1060.5ZM1134.0 1060.5L1132.0 1061.3L1130.9 1062.7L1130.3 1064.7L1130.7 1067.2L1132.0 1067.9L1136.0 1068.8L1139.3 1068.8L1142.7 1065.2L1142.9 1064.7L1142.7 1063.6L1141.3 1062.5L1139.3 1061.7ZM1024.0 1065.1L1016.9 1068.0L1015.2 1069.3L1015.2 1070.0L1016.0 1071.3L1019.3 1074.6L1024.4 1073.3L1028.1 1070.7L1028.4 1069.3L1027.7 1068.0L1025.1 1065.3ZM1146.7 1065.9L1144.1 1069.3L1144.4 1070.7L1148.7 1073.5L1152.7 1074.7L1154.0 1074.0L1155.3 1073.0L1156.8 1070.7L1157.2 1070.0L1156.7 1068.9L1152.0 1066.4L1148.0 1065.5ZM1072.7 1068.0L1058.0 1069.1L1045.3 1071.5L1042.0 1073.1L1036.7 1074.3L1022.7 1079.1L1020.0 1080.9L1012.0 1084.6L1006.7 1087.8L1003.7 1090.0L1002.8 1091.3L1003.0 1093.3L1004.7 1095.4L1004.9 1097.3L1004.5 1098.7L1002.0 1101.9L999.3 1102.3L994.8 1098.0L992.7 1098.0L984.0 1106.4L976.7 1115.0L966.7 1129.3L961.8 1139.3L961.4 1140.7L962.0 1142.6L964.7 1141.2L970.0 1141.9L972.0 1141.6L973.3 1142.1L973.6 1142.7L973.3 1143.6L972.0 1144.4L970.0 1144.3L964.7 1145.3L963.3 1144.8L962.0 1143.4L959.3 1146.3L957.2 1150.7L962.0 1151.3L963.3 1150.4L964.0 1147.8L965.3 1146.9L966.7 1147.1L967.6 1148.0L966.6 1150.0L967.3 1150.8L970.0 1151.0L972.0 1150.6L974.0 1151.6L975.3 1151.6L977.3 1149.8L978.0 1149.7L979.3 1150.7L980.7 1150.9L981.9 1150.0L981.5 1148.7L982.0 1146.0L981.8 1145.3L980.0 1144.4L977.3 1145.0L975.7 1143.3L975.9 1142.0L977.3 1141.2L980.7 1141.5L984.7 1141.2L987.3 1141.6L990.4 1142.7L990.2 1143.3L988.0 1144.4L984.0 1145.4L983.7 1146.0L985.4 1150.0L990.7 1151.6L996.0 1150.7L998.4 1150.7L998.9 1150.0L998.3 1148.7L998.8 1146.0L998.5 1145.3L991.4 1143.3L990.9 1142.7L998.7 1140.5L1000.4 1137.3L1000.7 1135.8L1003.1 1140.7L1004.0 1141.4L1006.7 1141.7L1007.2 1142.7L1006.7 1144.2L1004.0 1144.7L1003.1 1145.3L1002.7 1146.7L1003.1 1150.0L1004.0 1150.6L1006.0 1150.3L1007.3 1151.5L1008.7 1151.8L1010.7 1151.5L1012.7 1150.3L1015.3 1150.1L1016.7 1150.7L1017.6 1150.0L1015.7 1149.3L1015.5 1148.0L1016.1 1146.0L1015.6 1145.3L1011.3 1144.3L1010.7 1143.7L1010.7 1142.0L1012.0 1141.4L1023.3 1141.4L1025.7 1142.0L1026.2 1142.7L1026.1 1143.3L1025.2 1144.0L1018.4 1146.0L1019.5 1148.0L1019.6 1150.0L1021.3 1150.7L1024.0 1150.6L1026.7 1151.6L1028.0 1151.6L1032.5 1150.0L1033.6 1146.7L1033.6 1145.3L1030.0 1144.5L1028.6 1143.3L1029.2 1142.0L1032.0 1141.2L1037.3 1141.6L1040.0 1141.2L1041.9 1142.0L1042.2 1143.3L1040.7 1145.0L1039.3 1145.1L1038.0 1144.6L1036.4 1145.3L1036.4 1150.0L1038.0 1150.7L1040.0 1150.1L1042.7 1151.6L1049.2 1150.7L1049.9 1150.0L1050.0 1147.9L1050.7 1147.0L1051.3 1146.8L1053.3 1147.3L1053.8 1150.0L1055.3 1151.0L1058.0 1150.8L1061.3 1151.6L1064.0 1149.6L1066.0 1150.9L1067.3 1150.7L1067.7 1150.0L1067.5 1145.3L1066.0 1144.6L1064.0 1145.2L1062.7 1144.6L1061.7 1143.3L1061.7 1142.7L1062.1 1142.0L1063.3 1141.3L1066.7 1141.6L1072.0 1141.2L1075.1 1142.0L1075.7 1143.3L1074.7 1144.5L1071.3 1144.8L1070.3 1145.3L1070.1 1146.0L1071.2 1148.0L1071.7 1150.0L1076.0 1151.6L1077.3 1151.6L1080.0 1150.6L1082.4 1150.7L1083.8 1150.0L1084.2 1148.0L1085.4 1146.0L1084.7 1145.5L1081.3 1144.8L1078.7 1144.1L1077.6 1143.3L1077.7 1142.0L1078.7 1141.5L1092.7 1141.5L1093.5 1142.7L1093.1 1144.0L1088.4 1145.3L1087.8 1146.0L1088.5 1150.0L1095.3 1151.8L1098.0 1150.3L1100.0 1150.6L1101.0 1150.0L1101.1 1149.3L1101.3 1146.7L1100.9 1145.3L1100.0 1144.8L1098.0 1144.6L1097.1 1144.0L1096.7 1142.7L1097.3 1141.7L1102.0 1141.2L1105.3 1141.7L1108.7 1141.5L1110.0 1142.0L1110.6 1142.7L1110.6 1143.3L1108.7 1144.6L1106.0 1144.2L1105.0 1144.7L1104.5 1146.0L1104.9 1148.0L1104.7 1150.2L1105.3 1150.9L1108.0 1150.4L1110.7 1151.4L1113.3 1151.7L1118.9 1150.0L1120.2 1146.0L1119.9 1145.3L1118.7 1144.7L1115.3 1144.2L1113.9 1143.3L1113.8 1142.7L1118.0 1141.2L1123.3 1141.5L1126.0 1141.2L1127.9 1142.0L1128.2 1143.3L1126.7 1145.0L1124.0 1144.4L1122.4 1145.3L1122.5 1148.7L1122.2 1150.0L1122.7 1150.7L1124.0 1150.9L1126.0 1150.1L1128.0 1151.5L1129.3 1151.7L1132.0 1150.6L1136.7 1150.7L1137.4 1150.0L1136.2 1148.7L1136.2 1148.0L1136.7 1147.2L1138.0 1146.9L1139.3 1147.4L1140.3 1150.0L1141.3 1151.1L1142.7 1151.3L1144.7 1150.9L1147.3 1151.5L1150.0 1150.7L1152.0 1150.6L1153.1 1150.0L1153.3 1145.6L1152.7 1145.1L1149.3 1144.6L1148.0 1143.3L1147.9 1142.7L1148.3 1142.0L1150.0 1141.4L1158.0 1141.2L1161.2 1142.0L1161.5 1143.3L1160.7 1144.2L1157.3 1145.3L1156.7 1145.9L1157.0 1148.7L1158.0 1149.8L1160.7 1151.1L1163.3 1151.6L1166.0 1150.6L1168.7 1150.6L1169.5 1150.0L1169.6 1146.0L1168.0 1144.6L1164.7 1144.2L1163.9 1143.3L1164.0 1142.0L1165.3 1141.2L1168.0 1141.6L1171.3 1139.7L1172.7 1139.6L1176.0 1141.4L1178.7 1141.6L1179.4 1142.7L1178.7 1144.2L1175.3 1145.1L1174.1 1146.0L1174.6 1148.0L1174.7 1150.2L1181.3 1151.9L1182.7 1151.5L1184.0 1150.2L1186.7 1150.3L1187.3 1149.3L1187.3 1145.3L1186.0 1144.7L1184.7 1144.9L1183.3 1144.5L1182.7 1143.3L1182.8 1142.0L1183.3 1141.4L1184.7 1141.2L1194.0 1141.5L1196.0 1142.0L1196.8 1142.7L1196.6 1143.3L1194.7 1144.7L1192.0 1144.4L1190.7 1145.1L1190.5 1146.0L1191.0 1148.7L1190.5 1150.0L1190.7 1150.6L1192.0 1150.9L1194.0 1150.1L1196.0 1151.5L1198.0 1151.7L1205.3 1150.4L1205.7 1150.0L1205.7 1148.0L1206.4 1146.0L1206.3 1145.3L1205.3 1144.5L1202.0 1144.7L1198.5 1143.3L1198.1 1142.7L1199.5 1142.0L1203.3 1141.4L1209.3 1141.7L1210.0 1141.4L1210.4 1140.7L1210.5 1138.7L1208.2 1133.3L1205.5 1128.7L1204.0 1127.2L1200.2 1120.7L1190.1 1108.0L1184.1 1102.0L1181.3 1099.7L1178.0 1097.9L1176.0 1098.9L1174.0 1101.8L1172.0 1102.2L1169.3 1101.3L1167.9 1100.0L1167.5 1098.0L1167.7 1096.0L1169.7 1093.3L1169.5 1090.7L1165.3 1087.3L1160.0 1084.3L1152.7 1081.0L1150.0 1079.1L1136.0 1074.3L1132.0 1073.5L1127.3 1071.6L1114.7 1069.1L1097.3 1067.8ZM1009.3 1071.3L1008.0 1071.7L1006.0 1073.5L1001.3 1076.1L1000.2 1077.3L1000.3 1078.0L1002.9 1080.7L1004.7 1081.7L1007.3 1081.6L1013.7 1077.3L1013.7 1075.3L1013.3 1074.5L1011.3 1072.0ZM1162.0 1071.6L1159.2 1074.7L1158.9 1076.7L1159.3 1077.9L1162.7 1079.7L1164.7 1081.4L1167.3 1082.0L1168.7 1081.7L1171.6 1078.7L1171.6 1076.7L1170.0 1075.3L1166.0 1073.2L1164.0 1071.6ZM930.0 1073.9L929.1 1074.7L929.0 1075.3L929.5 1076.0L933.9 1079.3L937.5 1083.3L941.8 1086.7L943.4 1088.7L945.3 1089.5L946.7 1089.4L948.0 1088.8L950.0 1087.2L954.7 1084.9L959.1 1083.3L965.2 1080.0L975.3 1075.7L975.8 1075.3L975.7 1074.7L974.0 1073.9ZM1198.0 1074.0L1196.6 1074.7L1196.7 1075.4L1206.5 1079.3L1208.7 1081.0L1222.7 1087.2L1224.7 1088.9L1226.0 1089.3L1227.3 1089.5L1228.7 1089.2L1230.7 1086.8L1235.2 1082.7L1237.0 1081.3L1238.7 1079.3L1242.9 1076.0L1243.4 1075.3L1243.3 1074.7L1242.0 1073.8L1202.7 1073.7ZM922.7 1076.4L921.9 1077.3L918.0 1085.3L916.6 1087.3L916.3 1090.7L918.0 1091.4L932.0 1091.3L938.0 1091.3L938.5 1090.7L936.7 1087.5L929.6 1081.3L928.1 1079.3L925.3 1076.9ZM1248.7 1076.4L1243.7 1080.0L1240.0 1083.9L1235.1 1088.0L1234.4 1090.0L1234.7 1090.9L1236.7 1091.4L1241.3 1091.3L1254.0 1091.3L1256.2 1090.7L1256.4 1089.3L1255.4 1086.0L1252.5 1080.7L1250.0 1077.1ZM980.0 1077.1L977.3 1078.7L975.3 1079.3L972.0 1081.7L958.7 1087.4L954.8 1090.7L955.9 1091.3L957.3 1091.5L974.0 1091.4L975.3 1090.9L978.2 1087.3L980.9 1082.0L981.7 1078.0L980.7 1077.1ZM1191.3 1076.9L1190.5 1078.0L1190.9 1080.0L1192.8 1083.3L1193.3 1085.3L1196.7 1090.9L1200.0 1091.3L1216.3 1091.3L1217.7 1090.7L1214.0 1087.4L1200.0 1081.4L1197.3 1079.4L1194.7 1078.4L1192.7 1077.0ZM995.3 1080.4L992.2 1082.0L988.7 1084.6L986.3 1087.3L986.3 1088.7L990.7 1091.5L993.3 1091.2L999.7 1086.0L999.9 1084.7L999.2 1082.7L996.7 1080.7ZM1175.3 1081.1L1173.3 1082.6L1172.4 1084.0L1172.1 1085.3L1172.4 1086.0L1180.0 1091.5L1181.3 1091.9L1182.7 1091.2L1186.3 1088.7L1186.5 1088.0L1186.0 1086.7L1184.0 1084.6L1180.0 1081.8L1177.3 1080.8ZM982.7 1091.7L981.3 1092.7L979.6 1095.3L978.2 1098.7L976.4 1100.7L976.7 1101.9L977.3 1102.4L979.3 1102.8L980.7 1102.4L985.0 1098.0L987.5 1096.0L987.0 1094.0L986.0 1092.9ZM1188.0 1091.9L1186.0 1093.3L1185.1 1096.0L1190.8 1101.3L1193.0 1102.7L1194.0 1102.9L1195.3 1102.1L1195.6 1101.3L1195.4 1100.0L1191.5 1092.7L1190.0 1091.7ZM915.3 1094.6L912.7 1095.1L911.7 1096.0L906.1 1106.7L906.7 1107.5L908.0 1107.5L912.7 1105.2L914.7 1104.7L917.3 1102.7L918.7 1102.2L931.3 1096.8L932.0 1095.7L931.3 1095.0L929.3 1094.6ZM954.0 1094.6L951.5 1095.3L951.2 1096.0L951.7 1096.7L956.7 1100.6L960.0 1104.2L962.0 1105.5L964.0 1107.6L965.3 1108.0L966.7 1107.8L967.4 1107.3L968.4 1105.3L970.7 1101.9L973.4 1096.7L973.1 1095.3L972.0 1094.9L969.3 1094.7ZM1217.3 1094.6L1202.7 1094.7L1199.6 1095.3L1199.2 1096.0L1199.4 1096.7L1204.7 1106.7L1206.7 1108.3L1208.0 1108.1L1210.7 1105.5L1212.7 1104.2L1214.5 1102.0L1218.9 1098.0L1221.0 1096.7L1221.5 1096.0L1220.7 1094.9ZM1244.0 1094.6L1240.7 1095.3L1240.4 1096.0L1241.0 1096.7L1250.7 1100.6L1255.3 1102.8L1257.3 1104.4L1263.3 1107.0L1264.7 1107.5L1265.3 1107.3L1265.7 1106.7L1265.7 1105.3L1262.8 1099.3L1260.0 1094.9L1258.7 1094.6ZM942.7 1095.0L940.0 1096.9L926.0 1103.0L923.3 1104.9L910.0 1110.4L908.7 1111.3L909.3 1112.4L911.3 1112.9L928.7 1112.9L960.7 1113.0L962.0 1112.8L962.8 1112.0L962.4 1110.7L960.0 1109.3L948.0 1098.0L944.0 1095.0ZM1227.3 1095.2L1221.3 1101.4L1219.3 1102.8L1213.4 1108.7L1210.4 1110.7L1209.8 1111.3L1210.0 1112.1L1212.7 1113.0L1246.0 1112.9L1262.0 1112.9L1263.7 1112.0L1263.8 1111.3L1263.3 1110.8L1254.7 1107.4L1248.7 1104.7L1246.7 1103.0L1233.3 1097.2L1230.0 1095.1L1228.7 1094.8ZM1000.0 1105.6L999.6 1106.7L1000.0 1108.5L1000.7 1110.4L1001.3 1110.4L1001.4 1110.0L1002.0 1107.3L1001.9 1106.0L1001.3 1105.4ZM1266.7 1116.6L1218.7 1116.8L1217.6 1117.3L1218.8 1120.0L1228.5 1124.0L1234.0 1126.4L1236.0 1128.0L1239.3 1129.1L1241.3 1130.4L1245.3 1131.8L1248.7 1133.5L1251.3 1133.7L1252.7 1133.2L1257.5 1128.7L1259.0 1126.7L1266.7 1120.0L1267.5 1117.3ZM906.0 1117.0L905.1 1118.0L905.6 1120.0L912.0 1125.5L914.0 1127.9L919.4 1132.7L921.3 1133.7L924.0 1133.5L933.3 1129.1L936.0 1128.2L938.7 1126.3L944.0 1124.0L953.6 1120.0L954.8 1117.3L954.0 1116.9ZM898.7 1120.3L897.3 1122.0L892.7 1130.7L891.9 1132.7L892.2 1133.3L893.3 1134.1L894.7 1134.3L906.7 1134.2L912.0 1134.1L913.1 1133.3L913.2 1132.0L902.0 1121.8L900.0 1120.4ZM955.3 1123.3L950.7 1125.5L948.0 1126.4L945.3 1128.3L935.8 1132.0L935.5 1132.7L936.0 1133.5L938.7 1134.1L950.7 1134.3L954.0 1133.4L954.9 1132.7L958.5 1124.7L958.0 1123.1ZM1214.7 1122.8L1214.1 1124.0L1214.5 1126.0L1215.6 1127.3L1217.8 1132.7L1219.3 1133.8L1221.3 1134.3L1232.7 1134.2L1236.0 1133.7L1237.2 1132.7L1236.7 1132.0L1227.3 1128.4L1225.1 1126.7L1218.7 1123.8ZM892.0 1139.3L890.0 1139.8L888.7 1140.7L887.8 1143.3L885.7 1145.3L884.5 1148.0L883.3 1149.3L883.1 1150.7L884.0 1151.1L886.0 1149.3L894.0 1146.2L894.6 1145.3L894.1 1144.7L891.3 1144.6L890.2 1144.0L889.8 1143.3L889.7 1142.0L890.7 1141.3L898.7 1141.4L901.3 1141.8L904.0 1141.0L906.7 1140.9L908.1 1140.0L906.7 1139.2ZM930.0 1139.3L929.0 1140.0L930.0 1140.7L934.0 1141.6L938.0 1141.1L939.8 1142.0L939.9 1143.3L939.3 1144.1L936.6 1144.7L935.7 1145.3L936.6 1147.3L939.0 1148.7L940.1 1151.3L941.3 1151.7L942.8 1151.3L944.8 1148.7L946.2 1147.3L946.4 1145.3L943.3 1144.1L942.7 1143.3L942.7 1142.4L944.0 1141.5L948.7 1140.9L949.2 1140.0L948.7 1139.4ZM1226.0 1139.3L1224.0 1139.4L1223.2 1140.0L1223.6 1140.7L1226.7 1141.4L1228.3 1142.7L1228.5 1143.3L1228.0 1144.7L1226.3 1145.3L1226.1 1146.0L1227.7 1150.0L1228.7 1150.9L1230.7 1151.2L1232.7 1150.7L1233.8 1148.7L1236.0 1148.2L1236.6 1147.3L1236.9 1146.0L1236.7 1145.0L1233.3 1143.7L1230.7 1143.8L1229.1 1143.3L1229.2 1142.7L1230.0 1142.0L1243.3 1140.8L1244.2 1140.0L1243.8 1139.3ZM731.3 1139.6L731.0 1141.3L731.2 1143.3L732.7 1144.8L734.0 1148.4L736.0 1149.3L736.3 1148.7L735.6 1145.3L733.8 1144.0L732.7 1140.5ZM1050.7 1141.3L1049.3 1141.7L1048.0 1142.8L1046.0 1141.5L1044.7 1141.6L1043.9 1142.0L1043.7 1143.3L1045.3 1144.5L1048.0 1144.3L1049.3 1145.0L1053.3 1145.2L1054.7 1145.1L1056.0 1144.3L1058.0 1144.6L1059.3 1144.2L1060.2 1143.3L1059.9 1142.0L1058.0 1141.4L1056.0 1142.8L1054.0 1141.4ZM1136.7 1141.3L1134.0 1141.9L1132.0 1141.6L1130.7 1142.0L1130.4 1143.3L1130.9 1144.0L1132.0 1144.5L1134.0 1144.4L1138.7 1145.3L1140.0 1145.2L1141.3 1144.5L1142.0 1143.7L1144.0 1144.3L1145.7 1144.0L1146.5 1143.3L1146.6 1142.7L1146.0 1141.8L1144.0 1141.5L1142.0 1142.8L1141.5 1142.0L1140.0 1141.3ZM922.0 1142.3L920.0 1144.7L917.0 1144.7L916.4 1145.3L916.3 1146.7L916.9 1150.0L918.0 1150.3L919.3 1150.1L921.3 1151.5L923.3 1151.8L926.0 1150.9L929.0 1150.7L929.7 1150.0L924.0 1142.8L922.7 1142.2ZM1248.7 1142.9L1245.7 1146.0L1244.5 1148.0L1244.5 1149.3L1245.9 1150.7L1248.0 1151.6L1250.0 1151.6L1251.2 1150.7L1252.0 1150.1L1254.0 1150.8L1255.3 1150.3L1255.4 1146.0L1254.0 1144.3L1252.0 1144.6L1250.7 1144.0L1250.0 1143.0L1249.3 1142.7ZM1259.3 1143.9L1258.4 1144.7L1258.1 1146.0L1259.2 1148.0L1258.9 1150.0L1259.3 1150.6L1262.7 1150.8L1266.0 1151.6L1268.0 1151.7L1269.5 1150.7L1269.2 1149.3L1268.0 1148.0L1264.7 1147.5ZM912.0 1144.7L910.4 1145.3L908.0 1147.4L904.7 1148.0L902.0 1149.9L899.5 1150.7L902.7 1151.4L907.3 1151.5L910.0 1150.4L912.0 1150.9L913.0 1150.7L913.4 1150.0L913.0 1148.0L913.6 1146.0L912.7 1144.7ZM1210.0 1144.5L1209.3 1144.8L1208.5 1146.0L1208.6 1150.0L1210.0 1150.8L1212.7 1150.1L1214.0 1151.1L1215.4 1151.3L1215.9 1150.7L1215.6 1149.3L1213.6 1148.0L1212.7 1144.9L1211.3 1144.4ZM736.7 1149.1L736.0 1149.3L736.5 1152.0L737.3 1153.1L738.0 1152.9L738.2 1150.7L737.3 1149.3ZM739.3 1156.3L739.2 1158.7L740.0 1159.4L740.6 1158.7L740.6 1158.0L740.0 1156.2ZM742.0 1160.5L741.4 1161.3L741.6 1163.3L742.0 1164.2L743.3 1164.4L743.7 1164.0L743.5 1162.0L742.7 1160.7ZM744.7 1165.4L744.5 1167.3L745.3 1168.4L745.9 1166.7L745.3 1165.6ZM910.0 1167.3L897.3 1168.4L894.0 1169.3L892.7 1170.3L892.3 1171.3L893.0 1172.7L896.0 1175.6L899.3 1177.2L904.0 1175.1L906.7 1173.3L916.6 1169.3L916.7 1168.3L915.3 1167.6ZM1083.3 1167.3L1070.0 1168.3L1056.7 1170.9L1049.3 1173.2L1046.0 1175.0L1042.9 1176.0L1031.3 1181.1L1029.3 1182.7L1022.0 1186.5L1017.6 1189.3L1014.9 1192.0L1014.2 1194.7L1012.4 1198.0L1013.7 1224.0L1014.6 1228.7L1015.3 1229.4L1017.3 1230.0L1089.3 1230.0L1154.0 1230.0L1157.3 1229.6L1158.3 1228.7L1158.9 1226.7L1159.2 1213.3L1160.5 1198.7L1160.1 1197.3L1159.1 1196.0L1158.4 1192.7L1154.7 1189.0L1144.0 1183.0L1142.0 1181.2L1136.0 1178.5L1126.7 1175.1L1124.0 1173.3L1114.7 1170.6L1102.7 1168.4L1089.3 1167.3ZM927.3 1168.5L916.1 1173.3L914.0 1175.1L910.7 1176.7L910.7 1177.4L912.7 1178.2L917.3 1178.1L930.0 1178.1L931.4 1177.3L934.3 1172.7L934.2 1170.0L933.3 1168.9L932.0 1168.4ZM1240.0 1168.6L1238.4 1169.3L1237.9 1171.3L1240.5 1176.7L1241.3 1177.4L1244.7 1178.1L1259.3 1178.3L1261.3 1177.8L1261.9 1177.3L1261.8 1176.7L1258.7 1175.2L1256.5 1173.3L1244.7 1168.3L1243.3 1168.1ZM882.0 1171.9L876.9 1173.3L871.1 1176.7L871.3 1177.5L873.3 1178.3L880.0 1178.1L888.7 1178.2L890.9 1177.3L890.9 1176.7L889.3 1174.6L886.6 1172.0L884.7 1171.5ZM950.0 1173.2L948.3 1174.7L946.9 1182.0L945.2 1187.3L942.7 1204.8L942.4 1210.7L944.7 1212.8L945.1 1214.0L945.3 1226.0L945.7 1228.7L946.7 1229.6L949.3 1230.0L981.3 1230.0L985.3 1230.0L986.4 1228.7L986.9 1226.7L987.3 1214.0L988.0 1210.0L988.8 1198.7L988.4 1197.3L987.0 1195.3L986.7 1192.7L983.3 1189.3L972.0 1182.9L970.0 1181.1L958.0 1176.0L954.7 1175.1L952.0 1173.3ZM1221.3 1173.3L1202.0 1181.7L1200.7 1182.8L1189.4 1189.3L1186.1 1192.7L1185.7 1195.3L1184.4 1198.7L1185.8 1227.3L1186.2 1228.7L1187.3 1229.6L1189.3 1230.0L1192.7 1230.0L1222.7 1230.0L1225.3 1229.7L1226.4 1228.7L1227.0 1213.3L1229.7 1211.3L1230.2 1210.0L1229.5 1200.7L1228.7 1196.0L1227.2 1191.3L1226.7 1186.0L1224.4 1174.7L1223.3 1173.3ZM236.7 1177.3L235.3 1178.2L232.7 1181.6L232.3 1182.7L232.6 1228.0L233.3 1229.3L234.0 1229.7L244.7 1230.0L246.0 1230.0L247.9 1229.3L248.7 1228.5L249.0 1226.7L248.7 1218.7L249.0 1190.7L248.5 1187.3L249.1 1182.7L247.3 1178.9L246.0 1177.5L242.7 1176.9ZM261.3 1177.3L259.1 1179.3L257.9 1181.3L257.6 1182.7L258.1 1188.0L257.6 1193.3L257.7 1214.7L258.1 1218.7L257.8 1228.0L258.4 1229.3L260.0 1230.1L269.3 1230.0L272.0 1230.1L273.3 1229.4L274.1 1226.7L274.1 1182.7L273.4 1180.7L270.0 1177.1L262.7 1176.9ZM1266.0 1182.0L1246.0 1182.2L1245.1 1183.3L1245.2 1185.3L1248.5 1192.7L1249.8 1194.7L1250.9 1197.3L1252.0 1197.9L1255.3 1195.6L1267.0 1184.7L1267.6 1182.7L1267.0 1182.0ZM877.3 1182.2L876.8 1182.7L877.0 1184.0L878.0 1185.6L880.7 1185.9L882.7 1185.0L883.8 1182.7L883.3 1182.2ZM906.0 1182.3L905.3 1183.3L906.0 1185.2L908.0 1186.6L914.0 1192.9L919.3 1197.5L920.7 1197.5L923.3 1194.0L927.6 1184.7L927.5 1183.3L926.7 1182.4L924.7 1182.0L908.0 1182.0ZM896.0 1183.1L883.3 1188.5L882.2 1189.3L882.1 1190.0L882.7 1191.1L886.7 1194.6L890.3 1198.7L892.7 1200.3L894.7 1201.1L901.3 1200.9L914.0 1201.0L914.9 1200.7L914.9 1200.0L912.8 1196.7L906.0 1190.9L899.3 1183.9L897.3 1183.2ZM124.7 1184.0L122.7 1184.8L122.1 1188.0L122.3 1228.7L122.7 1229.3L124.0 1230.1L134.0 1230.0L136.7 1229.6L137.6 1228.0L137.6 1186.0L136.9 1184.7L136.0 1184.2ZM146.7 1184.3L145.6 1185.3L145.1 1188.0L145.3 1228.0L146.1 1229.3L147.3 1230.0L157.3 1230.0L158.7 1229.6L159.7 1228.7L160.2 1226.0L160.0 1186.7L159.3 1185.0L157.3 1184.1ZM348.0 1184.4L347.0 1185.3L346.5 1188.0L346.7 1217.3L347.3 1218.7L348.7 1218.8L354.7 1213.7L360.3 1208.7L361.7 1206.0L361.6 1186.0L360.8 1184.7L358.7 1184.1ZM370.7 1184.4L369.7 1185.3L369.1 1187.3L369.0 1196.7L369.3 1198.0L371.3 1198.4L377.3 1193.2L379.7 1191.3L381.2 1189.3L383.8 1187.3L384.0 1185.4L383.5 1184.7L381.3 1184.0L372.0 1184.1ZM898.0 1204.6L897.1 1205.3L897.3 1206.4L901.3 1209.4L904.0 1209.0L907.3 1207.3L909.3 1206.9L910.9 1206.0L910.7 1205.1L909.3 1204.4ZM1259.3 1209.3L1258.4 1210.0L1258.6 1211.3L1259.3 1211.7L1261.3 1211.7L1262.5 1210.7L1261.3 1209.8ZM911.3 1209.8L909.9 1210.7L910.2 1211.3L912.0 1211.7L913.3 1211.3L913.7 1210.0L912.7 1209.5Z"/>
-                <clipPath id="clip-a"><rect x="24" y="0" width="1256" height="1343"/></clipPath>
-                <clipPath id="clip-b"><rect x="1280" y="0" width="60" height="1343"/></clipPath>
-            </defs>
+        <!-- La caisse -->
+        <section class="caisse">
+            <img class="pos respire" src="images/coq-caisse.png" alt="Le coq à la caisse"
+                style="--x:246; --y:3727; --l:542">
+            <div class="pos contre" aria-hidden="true" style="--y:3846"></div>
+            <img class="pos bord-g" src="images/caisse-g.png" alt="" style="--x:0; --y:3846; --l:130">
+            <img class="pos" src="images/caisse-m.png" alt="" style="--x:130; --y:3846; --l:710">
+            <img class="pos bord-d" src="images/caisse-d.png" alt="" style="--x:840; --y:3846; --l:440">
+            <div class="pos bulle anim" style="--x:567; --y:3668; --l:524; --mx:455">
+                <svg viewBox="567 3668 524 268">
+                    <path
+                        d="M571 3881L584 3843C585 3781 638 3665 838 3702C1089 3750 935 3931 765 3931C698 3931 610 3881 610 3881Z" />
+                    <path class="contour"
+                        d="M 571 3881 L 569 3880 L 568 3883 L 571 3883 L 571 3881 Z M 584 3843 L 586 3844 L 586 3844 L 586 3843 L 584 3843 Z M 838 3702 L 838 3705 L 838 3702 Z M 610 3881 L 611 3879 L 610 3878 L 610 3878 L 610 3881 Z M 571 3881 L 573 3882 L 586 3844 L 584 3843 L 581 3843 L 569 3880 L 571 3881 Z M 584 3843 L 586 3843 C 587 3813 600 3769 638 3737 C 676 3706 738 3686 838 3705 L 838 3702 L 839 3700 C 738 3681 674 3700 635 3733 C 596 3766 582 3811 581 3843 L 584 3843 Z M 838 3702 L 838 3705 C 900 3717 937 3737 954 3760 C 972 3782 971 3808 957 3833 C 943 3858 916 3882 882 3899 C 848 3917 807 3928 765 3928 L 765 3931 L 765 3933 C 808 3933 849 3922 884 3904 C 919 3886 947 3862 961 3836 C 976 3809 977 3781 958 3757 C 940 3732 902 3712 839 3700 L 838 3702 Z M 765 3931 L 765 3928 C 732 3928 694 3916 663 3903 C 648 3897 635 3891 626 3886 C 621 3884 617 3882 615 3881 C 614 3880 613 3880 612 3879 C 612 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 610 3881 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 610 3884 C 610 3884 611 3884 612 3885 C 615 3887 619 3888 623 3891 C 633 3896 646 3902 661 3908 C 692 3921 731 3933 765 3933 L 765 3931 Z M 610 3881 L 610 3878 L 571 3878 L 571 3881 L 571 3883 L 610 3883 L 610 3881 Z" />
+                </svg>
+                <p style="--cx:40.3%; --cy:54.5%; --f:31">Je suis plutôt à 2<br>pattes du paiement<br>refusé ?!</p>
+            </div>
+        </section>
+
+        <!-- Scène station essence -->
+        <section class="station scene" id="carburant">
+            <div class="case">
+                <img class="fond" src="images/station.jpg" alt="Le coq s'est trompé de carburant" width="2440"
+                    height="1664">
+                <img class="fumee anim-fumee" src="images/fumee.png" alt="" style="--px:41.2%; --py:-1.8%; --pl:52.1%">
+                <div class="bulle anim" style="--px:64.4%; --py:25.9%; --pl:25.5%">
+                    <svg viewBox="852 4450 376 266">
+                        <path
+                            d="M856 4663L868 4626C869 4564 916 4450 1098 4487C1324 4534 1184 4712 1031 4712C971 4712 891 4663 891 4663Z" />
+                        <path class="contour"
+                            d="M 856 4663 L 854 4662 L 853 4665 L 856 4665 L 856 4663 Z M 868 4626 L 870 4627 L 870 4626 L 870 4626 L 868 4626 Z M 1098 4487 L 1097 4490 L 1098 4487 Z M 891 4663 L 892 4661 L 892 4660 L 891 4660 L 891 4663 Z M 856 4663 L 858 4664 L 870 4627 L 868 4626 L 865 4625 L 854 4662 L 856 4663 Z M 868 4626 L 870 4626 C 871 4596 883 4552 917 4521 C 951 4490 1007 4471 1097 4490 L 1098 4487 L 1098 4485 C 1007 4466 949 4485 913 4518 C 878 4550 866 4595 865 4626 L 868 4626 Z M 1098 4487 L 1097 4490 C 1153 4501 1186 4521 1202 4544 C 1218 4566 1217 4591 1204 4616 C 1192 4641 1168 4664 1137 4681 C 1106 4699 1069 4710 1031 4710 L 1031 4712 L 1031 4715 C 1070 4715 1108 4703 1139 4686 C 1171 4668 1196 4644 1209 4618 C 1222 4593 1223 4565 1206 4541 C 1189 4517 1155 4497 1098 4485 L 1098 4487 Z M 1031 4712 L 1031 4710 C 1002 4710 967 4697 940 4685 C 926 4679 914 4673 906 4668 C 901 4666 898 4664 896 4663 C 895 4662 894 4662 893 4661 C 893 4661 893 4661 893 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 891 4663 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 891 4666 C 891 4666 892 4666 893 4667 C 896 4669 899 4670 903 4673 C 912 4677 924 4684 937 4690 C 965 4702 1000 4715 1031 4715 L 1031 4712 Z M 891 4663 L 891 4660 L 856 4660 L 856 4663 L 856 4665 L 891 4665 L 891 4663 Z" />
+                    </svg>
+                    <p style="--cx:51.9%; --cy:57.1%; --f:19.3">Pas cher, pas cher… j’ai<br>versé l’E85 à
+                        l’aveugle<br>pour économiser, adieu<br>mon moteuuur !</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- La route -->
+        <section class="route">
+            <svg class="vague" viewBox="0 5055 1280 1990" preserveAspectRatio="none">
+                <path fill="#ffd800"
+                    d="M 0 5098 C 0 5098 210 5052 627 5052 C 1062 5052 1280 5113 1280 5113 L 1280 6960 L 0 6960 Z" />
+                <path class="trait" d="M 0 5098 C 0 5098 210 5052 627 5052 C 1062 5052 1280 5113 1280 5113" />
+            </svg>
+            <img class="pos" src="images/route.png" alt="" style="--x:292; --y:5046; --l:938">
+
+            <!-- les traces de pattes apparaissent une par une -->
+            <div id="pattes">
+                <img class="pos patte" src="images/patte-1.png" alt="" style="--x:569; --y:5054; --l:18">
+                <img class="pos patte" src="images/patte-2.png" alt="" style="--x:540; --y:5075; --l:18">
+                <img class="pos patte" src="images/patte-3.png" alt="" style="--x:540; --y:5108; --l:18">
+                <img class="pos patte" src="images/patte-4.png" alt="" style="--x:514; --y:5124; --l:18">
+                <img class="pos patte" src="images/patte-5.png" alt="" style="--x:482; --y:5155; --l:23">
+                <img class="pos patte" src="images/patte-6.png" alt="" style="--x:447; --y:5186; --l:23">
+                <img class="pos patte" src="images/patte-7.png" alt="" style="--x:450; --y:5229; --l:23">
+                <img class="pos patte" src="images/patte-8.png" alt="" style="--x:418; --y:5252; --l:23">
+                <img class="pos patte" src="images/patte-9.png" alt="" style="--x:379; --y:5315; --l:25">
+                <img class="pos patte" src="images/patte-10.png" alt="" style="--x:339; --y:5348; --l:26">
+                <img class="pos patte" src="images/patte-11.png" alt="" style="--x:341; --y:5395; --l:26">
+                <img class="pos patte" src="images/patte-12.png" alt="" style="--x:305; --y:5419; --l:26">
+                <img class="pos patte" src="images/patte-13.png" alt="" style="--x:281; --y:5532; --l:38">
+                <img class="pos patte" src="images/patte-14.png" alt="" style="--x:284; --y:5610; --l:39">
+                <img class="pos patte" src="images/patte-15.png" alt="" style="--x:344; --y:5650; --l:38">
+                <img class="pos patte" src="images/patte-16.png" alt="" style="--x:341; --y:5716; --l:39">
+                <img class="pos patte" src="images/patte-17.png" alt="" style="--x:373; --y:5778; --l:42">
+                <img class="pos patte" src="images/patte-18.png" alt="" style="--x:377; --y:5863; --l:42">
+                <img class="pos patte" src="images/patte-19.png" alt="" style="--x:442; --y:5907; --l:42">
+                <img class="pos patte" src="images/patte-20.png" alt="" style="--x:439; --y:5978; --l:42">
+                <img class="pos patte" src="images/patte-21.png" alt="" style="--x:435; --y:5820; --l:34">
+                <img class="pos patte" src="images/patte-22.png" alt="" style="--x:447; --y:6141; --l:52">
+                <img class="pos patte" src="images/patte-23.png" alt="" style="--x:518; --y:6198; --l:52">
+                <img class="pos patte" src="images/patte-24.png" alt="" style="--x:543; --y:6290; --l:48">
+                <img class="pos patte" src="images/patte-25.png" alt="" style="--x:577; --y:6374; --l:48">
+                <img class="pos patte" src="images/patte-26.png" alt="" style="--x:646; --y:6334; --l:47">
+                <img class="pos patte" src="images/patte-27.png" alt="" style="--x:666; --y:6422; --l:47">
+                <img class="pos patte" src="images/patte-28.png" alt="" style="--x:743; --y:6456; --l:46">
+                <img class="pos patte" src="images/patte-29.png" alt="" style="--x:752; --y:6531; --l:47">
+                <img class="pos patte" src="images/patte-30.png" alt="" style="--x:886; --y:6632; --l:47">
+                <img class="pos patte" src="images/patte-31.png" alt="" style="--x:906; --y:6720; --l:47">
+                <img class="pos patte" src="images/patte-32.png" alt="" style="--x:983; --y:6754; --l:46">
+                <img class="pos patte" src="images/patte-33.png" alt="" style="--x:992; --y:6829; --l:47">
+            </div>
+
+            <img class="pos bord-g anim glisse-gauche image-cliquable" tabindex="0" src="images/panneau-2016.png"
+                alt="Prix en 2016 : SP95 1,28 €, SP98 1,36 €, E85 0,69 €, gazole 1,12 €"
+                style="--x:0; --y:5020; --l:445">
+            <img class="pos bord-d anim glisse image-cliquable" tabindex="0" src="images/panneau-2021.png"
+                alt="Prix en 2021 : SP95 1,55 €, SP98 1,61 €, E85 0,68 €, gazole 1,43 €"
+                style="--x:722; --y:5448; --l:558">
+            <img class="pos bord-g anim glisse-gauche image-cliquable" tabindex="0" src="images/panneau-2026.png"
+                alt="Prix en 2026 : SP95 1,97 €, SP98 2,01 €, E85 0,88 €, gazole 2,00 €"
+                style="--x:19; --y:6045; --l:559">
+
+            <img class="pos bord-d pompe" src="images/pompe.png" alt="" style="--x:819; --y:4992; --l:461">
+            <!-- les gouttes qui ouvrent le graphique des carburants -->
+            <button class="pos goutte" data-carburant="gazole" style="--x:795; --y:5165; --l:214"><img
+                    src="images/goutte-gazole.png" alt="Gazole : +79 %. Voir le graphique"></button>
+            <button class="pos goutte" data-carburant="sp95" style="--x:731; --y:5301; --l:175"><img
+                    src="images/goutte-sp95.png" alt="SP95 : +54 %. Voir le graphique"></button>
+            <p class="pos clique" style="--x:690; --y:5520; --l:240">clique sur une goutte !</p>
+
+            <p class="pos chanson chanson1 cadre" style="--x:990; --y:5399; --l:250; --h2:169">2 kilomètres à<br>pattes
+                ça use ça<br>useeeuhh …</p>
+            <img class="pos note" src="images/notes-1.png" alt="" style="--x:1230; --y:5474; --l:28">
+            <p class="pos chanson chanson2 cadre" style="--x:55; --y:5846; --l:260; --h2:151">10 kilomètres à<br>pattes
+                ça use les<br>souliers …</p>
+            <img class="pos note" src="images/notes-2.png" alt="" style="--x:35; --y:5915; --l:97">
+
+            <img class="pos" id="velo" src="images/coq-velo.png" alt="Le coq épuisé sur un petit vélo"
+                style="--x:870; --y:6556; --l:410">
+            <div class="pos bulle anim" style="--x:591; --y:6418; --l:404; --mx:420">
+                <svg viewBox="591 6418 404 290">
+                    <path
+                        d="M993 6648L980 6605C979 6534 927 6401 729 6444C481 6499 634 6705 802 6705C867 6705 955 6648 955 6648Z" />
+                    <path class="contour"
+                        d="M 993 6648 L 995 6647 L 996 6651 L 993 6651 L 993 6648 Z M 980 6605 L 978 6606 L 978 6606 L 978 6605 L 980 6605 Z M 729 6444 L 730 6447 L 729 6444 Z M 955 6648 L 953 6646 L 954 6646 L 955 6646 L 955 6648 Z M 993 6648 L 991 6649 L 978 6606 L 980 6605 L 983 6605 L 995 6647 L 993 6648 Z M 980 6605 L 978 6605 C 977 6570 964 6520 927 6484 C 890 6448 828 6425 730 6447 L 729 6444 L 728 6442 C 828 6420 892 6443 930 6480 C 969 6517 982 6569 983 6605 L 980 6605 Z M 729 6444 L 730 6447 C 668 6460 632 6483 614 6509 C 597 6535 598 6565 612 6594 C 640 6651 719 6703 802 6703 L 802 6705 L 802 6708 C 717 6708 636 6655 607 6596 C 593 6566 592 6535 610 6507 C 629 6479 666 6456 728 6442 L 729 6444 Z M 802 6705 L 802 6703 C 834 6703 872 6688 902 6674 C 917 6667 930 6660 939 6655 C 943 6652 947 6650 950 6648 C 951 6648 952 6647 952 6647 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 955 6648 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 955 6651 955 6651 C 954 6651 953 6652 952 6653 C 950 6654 946 6656 941 6659 C 932 6664 919 6672 904 6679 C 874 6693 835 6708 802 6708 L 802 6705 Z M 955 6648 L 955 6646 L 993 6646 L 993 6648 L 993 6651 L 955 6651 L 955 6648 Z" />
+                </svg>
+                <p style="--cx:49.8%; --cy:48.6%; --f:27">Nom d’un bec !<br>Un vélo ! Après deux<br>heures à pattes,
+                    j’ai<br>les plumes en feu !</p>
+            </div>
+            <div class="pos damier" aria-hidden="true" style="--y:6901"></div>
+        </section>
+
+        <!-- Le métro -->
+        <section class="metro scene" id="transport">
+            <div class="case">
+                <div class="photo encadre">
+                    <img class="fond" src="images/metro.jpg" alt="Le coq dans un métro rempli de poules" width="2383"
+                        height="1728">
+                </div>
+                <div class="bulle anim" style="--px:49.5%; --py:29.1%; --pl:21.4%">
+                    <svg viewBox="634 7140 302 225">
+                        <path
+                            d="M638 7318L647 7285C648 7230 686 7129 832 7162C1013 7204 901 7361 778 7361C730 7361 666 7318 666 7318Z" />
+                        <path class="contour"
+                            d="M 638 7318 L 636 7317 L 635 7320 L 638 7320 L 638 7318 Z M 647 7285 L 650 7286 L 650 7285 L 650 7285 L 647 7285 Z M 832 7162 L 831 7165 L 832 7162 Z M 666 7318 L 667 7316 L 667 7315 L 666 7315 L 666 7318 Z M 638 7318 L 640 7318 L 650 7286 L 647 7285 L 645 7284 L 636 7317 L 638 7318 Z M 647 7285 L 650 7285 C 650 7258 660 7220 687 7193 C 714 7165 759 7149 831 7165 L 832 7162 L 832 7160 C 759 7143 712 7160 684 7189 C 655 7218 645 7257 645 7285 L 647 7285 Z M 832 7162 L 831 7165 C 876 7175 902 7192 915 7212 C 928 7232 927 7254 917 7276 C 897 7320 839 7359 778 7359 L 778 7361 L 778 7364 C 841 7364 900 7324 921 7278 C 932 7255 933 7231 919 7210 C 906 7188 878 7170 832 7160 L 832 7162 Z M 778 7361 L 778 7359 C 755 7359 727 7348 705 7337 C 694 7332 685 7326 678 7322 C 675 7320 672 7319 670 7317 C 669 7317 669 7316 668 7316 C 668 7316 668 7316 668 7316 C 668 7316 668 7316 668 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 666 7318 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 666 7321 667 7321 668 7322 C 669 7323 672 7324 676 7327 C 682 7331 692 7336 703 7342 C 725 7352 754 7364 778 7364 L 778 7361 Z M 666 7318 L 666 7315 L 638 7315 L 638 7318 L 638 7320 L 666 7320 L 666 7318 Z" />
+                    </svg>
+                    <p style="--cx:52.0%; --cy:55.1%; --f:17.6">Même le train me picore<br>le moral… encore
+                        un<br>retard, j’suis bon pour<br>la brochette !</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fond de Paris et Navigo -->
+        <section class="paris">
+            <svg class="vague" viewBox="0 7830 1280 1710" preserveAspectRatio="none">
+                <path fill="#4baf50"
+                    d="M 0 7835 C 293 7797 615 7785 615 7785 C 1032 7785 1282 7835 1282 7835 L 1282 9540 L 0 9540 Z" />
+                <path class="trait" d="M 0 7835 C 293 7797 615 7785 615 7785 C 1032 7785 1282 7835 1282 7835" />
+            </svg>
+            <svg class="pos paris-fond" viewBox="0 0 3840 1343" aria-hidden="true" style="--x:-1280; --y:7865; --l:3840" preserveAspectRatio="xMidYMax slice">
             <g fill="#287127">
-                <g clip-path="url(#clip-a)"><use href="#ville"/></g>
-                <g clip-path="url(#clip-b)"><use href="#ville" transform="translate(2174 0) scale(-1 1)"/></g>
-                <path fill-rule="evenodd" d="M-1300 1225H24V1343H-1300ZM-1300 1236V1103H-1224V1236ZM-1302 1103L-1290 1079H-1234L-1222 1103ZM-1283 1079h9v-26h-9ZM-1250 1079h9v-32h-9ZM-1286 1117h11v18h-11ZM-1262 1117h11v18h-11ZM-1286 1151h11v18h-11ZM-1262 1151h11v18h-11ZM-1286 1185h11v18h-11ZM-1262 1185h11v18h-11ZM-1224 1236V1088H-1102V1236ZM-1226 1088L-1214 1064H-1112L-1100 1088ZM-1197 1064h9v-26h-9ZM-1143 1064h9v-32h-9ZM-1210 1102h11v18h-11ZM-1186 1102h11v18h-11ZM-1162 1102h11v18h-11ZM-1138 1102h11v18h-11ZM-1210 1136h11v18h-11ZM-1186 1136h11v18h-11ZM-1162 1136h11v18h-11ZM-1138 1136h11v18h-11ZM-1210 1170h11v18h-11ZM-1186 1170h11v18h-11ZM-1162 1170h11v18h-11ZM-1138 1170h11v18h-11ZM-1102 1236V1091H-997V1236ZM-1104 1091L-1092 1067H-1007L-995 1091ZM-1079 1067h9v-26h-9ZM-1033 1067h9v-32h-9ZM-1088 1105h11v18h-11ZM-1064 1105h11v18h-11ZM-1040 1105h11v18h-11ZM-1088 1139h11v18h-11ZM-1064 1139h11v18h-11ZM-1040 1139h11v18h-11ZM-1088 1173h11v18h-11ZM-1064 1173h11v18h-11ZM-1040 1173h11v18h-11ZM-997 1236V1119H-912V1236ZM-999 1119L-987 1095H-922L-910 1119ZM-978 1095h9v-26h-9ZM-941 1095h9v-32h-9ZM-983 1133h11v18h-11ZM-959 1133h11v18h-11ZM-983 1167h11v18h-11ZM-959 1167h11v18h-11ZM-912 1236V1078H-799V1236ZM-914 1078L-902 1054H-809L-797 1078ZM-887 1054h9v-26h-9ZM-837 1054h9v-32h-9ZM-898 1092h11v18h-11ZM-874 1092h11v18h-11ZM-850 1092h11v18h-11ZM-826 1092h11v18h-11ZM-898 1126h11v18h-11ZM-874 1126h11v18h-11ZM-850 1126h11v18h-11ZM-826 1126h11v18h-11ZM-898 1160h11v18h-11ZM-874 1160h11v18h-11ZM-850 1160h11v18h-11ZM-826 1160h11v18h-11ZM-898 1194h11v18h-11ZM-874 1194h11v18h-11ZM-850 1194h11v18h-11ZM-826 1194h11v18h-11ZM-799 1236V1110H-704V1236ZM-801 1110L-789 1086H-714L-702 1110ZM-778 1086h9v-26h-9ZM-736 1086h9v-32h-9ZM-785 1124h11v18h-11ZM-761 1124h11v18h-11ZM-737 1124h11v18h-11ZM-785 1158h11v18h-11ZM-761 1158h11v18h-11ZM-737 1158h11v18h-11ZM-785 1192h11v18h-11ZM-761 1192h11v18h-11ZM-737 1192h11v18h-11ZM-704 1236V1095H-585V1236ZM-706 1095L-694 1071H-595L-583 1095ZM-678 1071h9v-26h-9ZM-626 1071h9v-32h-9ZM-690 1109h11v18h-11ZM-666 1109h11v18h-11ZM-642 1109h11v18h-11ZM-618 1109h11v18h-11ZM-690 1143h11v18h-11ZM-666 1143h11v18h-11ZM-642 1143h11v18h-11ZM-618 1143h11v18h-11ZM-690 1177h11v18h-11ZM-666 1177h11v18h-11ZM-642 1177h11v18h-11ZM-618 1177h11v18h-11ZM-585 1236V1104H-480V1236ZM-587 1104L-575 1080H-490L-478 1104ZM-562 1080h9v-26h-9ZM-516 1080h9v-32h-9ZM-571 1118h11v18h-11ZM-547 1118h11v18h-11ZM-523 1118h11v18h-11ZM-571 1152h11v18h-11ZM-547 1152h11v18h-11ZM-523 1152h11v18h-11ZM-571 1186h11v18h-11ZM-547 1186h11v18h-11ZM-523 1186h11v18h-11ZM-480 1236V1112H-445V1236ZM-482 1112L-470 1088H-455L-443 1112ZM-472 1088h9v-26h-9ZM-457 1088h9v-32h-9ZM-432 1230V1190H-92V1230ZM-412 1190V1085H-112V1190ZM-340 1085C-340 940 -296 865 -262 795C-228 865 -184 940 -184 1085ZM-271 798V762H-253V798ZM-264 762V730H-260V762ZM-426 1085C-426 1020 -402 980 -380 948C-358 980 -334 1020 -334 1085ZM-386 950V928H-374V950ZM-190 1085C-190 1020 -166 980 -144 948C-122 980 -98 1020 -98 1085ZM-150 950V928H-138V950ZM-90 1190V1010H-20V1190ZM-90 1010C-90 960 -55 935 -55 935C-55 935 -20 960 -20 1010ZM-386 1185V1130A14 14 0 0 1 -358 1130V1185ZM-316 1185V1130A14 14 0 0 1 -288 1130V1185ZM-236 1185V1130A14 14 0 0 1 -208 1130V1185ZM-166 1185V1130A14 14 0 0 1 -138 1130V1185ZM-20 1236V1110H24V1236ZM-22 1110L-10 1086H14L26 1110ZM-10 1086h9v-26h-9ZM9 1086h9v-32h-9ZM-6 1124h11v18h-11ZM-6 1158h11v18h-11ZM-6 1192h11v18h-11Z"/>
-                <path fill-rule="evenodd" d="M1330 1225H2600V1343H1330ZM24 1330H1330V1343H24ZM1330 1236V1120H1337V1236ZM1328 1120L1340 1096H1327L1339 1120ZM1332 1096h9v-26h-9ZM1335 1096h9v-32h-9ZM1340 1230V1010H1560V1230ZM1328 1010V984H1572V1010ZM1338 984V942H1562V984ZM1330 942V926H1570V942ZM1412 1230V1100A38 38 0 0 1 1488 1100V1230ZM1361 1070V1050H1379V1070ZM1521 1070V1050H1539V1070ZM1572 1236V1075H1645V1236ZM1570 1075L1582 1051H1635L1647 1075ZM1588 1051h9v-26h-9ZM1620 1051h9v-32h-9ZM1586 1089h11v18h-11ZM1610 1089h11v18h-11ZM1586 1123h11v18h-11ZM1610 1123h11v18h-11ZM1586 1157h11v18h-11ZM1610 1157h11v18h-11ZM1586 1191h11v18h-11ZM1610 1191h11v18h-11ZM1645 1236V1096H1751V1236ZM1643 1096L1655 1072H1741L1753 1096ZM1668 1072h9v-26h-9ZM1715 1072h9v-32h-9ZM1659 1110h11v18h-11ZM1683 1110h11v18h-11ZM1707 1110h11v18h-11ZM1659 1144h11v18h-11ZM1683 1144h11v18h-11ZM1707 1144h11v18h-11ZM1659 1178h11v18h-11ZM1683 1178h11v18h-11ZM1707 1178h11v18h-11ZM1751 1236V1095H1871V1236ZM1749 1095L1761 1071H1861L1873 1095ZM1778 1071h9v-26h-9ZM1830 1071h9v-32h-9ZM1765 1109h11v18h-11ZM1789 1109h11v18h-11ZM1813 1109h11v18h-11ZM1837 1109h11v18h-11ZM1765 1143h11v18h-11ZM1789 1143h11v18h-11ZM1813 1143h11v18h-11ZM1837 1143h11v18h-11ZM1765 1177h11v18h-11ZM1789 1177h11v18h-11ZM1813 1177h11v18h-11ZM1837 1177h11v18h-11ZM1871 1236V1093H1981V1236ZM1869 1093L1881 1069H1971L1983 1093ZM1895 1069h9v-26h-9ZM1943 1069h9v-32h-9ZM1885 1107h11v18h-11ZM1909 1107h11v18h-11ZM1933 1107h11v18h-11ZM1957 1107h11v18h-11ZM1885 1141h11v18h-11ZM1909 1141h11v18h-11ZM1933 1141h11v18h-11ZM1957 1141h11v18h-11ZM1885 1175h11v18h-11ZM1909 1175h11v18h-11ZM1933 1175h11v18h-11ZM1957 1175h11v18h-11ZM1981 1236V1104H2091V1236ZM1979 1104L1991 1080H2081L2093 1104ZM2005 1080h9v-26h-9ZM2053 1080h9v-32h-9ZM1995 1118h11v18h-11ZM2019 1118h11v18h-11ZM2043 1118h11v18h-11ZM2067 1118h11v18h-11ZM1995 1152h11v18h-11ZM2019 1152h11v18h-11ZM2043 1152h11v18h-11ZM2067 1152h11v18h-11ZM1995 1186h11v18h-11ZM2019 1186h11v18h-11ZM2043 1186h11v18h-11ZM2067 1186h11v18h-11ZM2091 1236V1070H2193V1236ZM2089 1070L2101 1046H2183L2195 1070ZM2113 1046h9v-26h-9ZM2158 1046h9v-32h-9ZM2105 1084h11v18h-11ZM2129 1084h11v18h-11ZM2153 1084h11v18h-11ZM2105 1118h11v18h-11ZM2129 1118h11v18h-11ZM2153 1118h11v18h-11ZM2105 1152h11v18h-11ZM2129 1152h11v18h-11ZM2153 1152h11v18h-11ZM2105 1186h11v18h-11ZM2129 1186h11v18h-11ZM2153 1186h11v18h-11ZM2193 1236V1108H2293V1236ZM2191 1108L2203 1084H2283L2295 1108ZM2215 1084h9v-26h-9ZM2259 1084h9v-32h-9ZM2207 1122h11v18h-11ZM2231 1122h11v18h-11ZM2255 1122h11v18h-11ZM2207 1156h11v18h-11ZM2231 1156h11v18h-11ZM2255 1156h11v18h-11ZM2207 1190h11v18h-11ZM2231 1190h11v18h-11ZM2255 1190h11v18h-11ZM2293 1236V1088H2405V1236ZM2291 1088L2303 1064H2395L2407 1088ZM2318 1064h9v-26h-9ZM2367 1064h9v-32h-9ZM2307 1102h11v18h-11ZM2331 1102h11v18h-11ZM2355 1102h11v18h-11ZM2379 1102h11v18h-11ZM2307 1136h11v18h-11ZM2331 1136h11v18h-11ZM2355 1136h11v18h-11ZM2379 1136h11v18h-11ZM2307 1170h11v18h-11ZM2331 1170h11v18h-11ZM2355 1170h11v18h-11ZM2379 1170h11v18h-11ZM2405 1236V1081H2480V1236ZM2403 1081L2415 1057H2470L2482 1081ZM2422 1057h9v-26h-9ZM2455 1057h9v-32h-9ZM2419 1095h11v18h-11ZM2443 1095h11v18h-11ZM2419 1129h11v18h-11ZM2443 1129h11v18h-11ZM2419 1163h11v18h-11ZM2443 1163h11v18h-11ZM2419 1197h11v18h-11ZM2443 1197h11v18h-11ZM2480 1236V1116H2588V1236ZM2478 1116L2490 1092H2578L2590 1116ZM2504 1092h9v-26h-9ZM2551 1092h9v-32h-9ZM2494 1130h11v18h-11ZM2518 1130h11v18h-11ZM2542 1130h11v18h-11ZM2494 1164h11v18h-11ZM2518 1164h11v18h-11ZM2542 1164h11v18h-11ZM2494 1198h11v18h-11ZM2518 1198h11v18h-11ZM2542 1198h11v18h-11ZM2588 1236V1081H2600V1236ZM2586 1081L2598 1057H2590L2602 1081ZM2590 1057h9v-26h-9ZM2596 1057h9v-32h-9Z"/>
+                <rect x="0" y="1150" width="3840" height="200"/>
+                <path d="M 0,1250 L 0,1050 H 50 L 50,1030 H 120 L 120,1050 H 160 L 160,1020 H 220 L 220,1050 H 280 L 280,1000 H 320 L 320,1050 H 380 L 380,1020 H 420 L 420,1050 H 470 L 470,950 H 490 L 490,920 H 510 L 510,950 H 530 L 530,1050 H 600 L 600,1050 L 600,750 H 780 L 780,720 H 980 L 980,750 L 980,1050 H 940 L 940,840 Q 890,840 890,890 L 890,1050 H 640 L 640,890 Q 640,840 690,840 L 690,1050 H 1050 L 1050,1020 H 1100 L 1100,990 H 1150 L 1150,1020 H 1200 L 1200,1050 L 1320,1050 L 1360,950 L 1400,950 L 1420,700 L 1440,700 L 1460,400 L 1480,400 L 1495,120 L 1505,120 L 1520,400 L 1540,400 L 1560,700 L 1580,700 L 1600,950 L 1640,950 L 1680,1050 H 1580 L 1540,970 Q 1490,920 1440,970 L 1400,1050 H 1750 L 1750,1050 L 1750,750 H 1820 L 1820,620 H 1880 L 1880,750 H 1910 L 1910,580 L 1915,580 L 1915,750 H 1950 L 1950,620 H 2010 L 2010,750 L 2010,1050 H 2100 Q 2150,1000 2200,950 L 2200,820 H 2240 L 2240,780 H 2270 L 2270,720 H 2300 Q 2340,650 2340,550 Q 2340,450 2380,450 Q 2420,450 2420,550 Q 2420,650 2460,720 H 2490 L 2490,780 H 2520 L 2520,820 L 2520,950 Q 2580,1020 2650,1050 H 2750 L 2750,960 Q 2850,880 2950,880 Q 3050,880 3150,960 L 3150,1050 H 3220 L 3220,1010 H 3280 L 3280,980 H 3340 L 3340,1010 H 3400 L 3400,1030 H 3460 L 3460,1010 H 3550 L 3550,1030 H 3650 L 3650,1000 H 3750 L 3750,1040 H 3840 L 3840,1250 Z"/>
             </g>
         </svg>
-        <img class="pos bord-d soleil" src="images/soleil.png" alt="" style="--x:1029; --y:8470; --l:251">
-        <img class="pos bord-d" src="images/nuage-metro.png" alt="" style="--x:971; --y:7955; --l:309">
-        <img class="pos bord-g" src="images/nuage-metro-2.png" alt="" style="--x:0; --y:8414; --l:204">
-        <img class="pos bord-g image-cliquable" tabindex="0" src="images/ecran.png" alt="Navigo toutes zones : 73 € en 2016, 75,20 € en 2021, 90,80 € actuellement" style="--x:0; --y:7865; --l:1029">
-        <img class="pos bord-g" id="train" src="images/train.png" alt="" style="--x:0; --y:8734; --l:1239">
-        <img class="pos" src="images/rails-large.png" alt="" style="--x:-640; --y:9007; --l:2560">
-        <img class="pos coq-navigo" src="images/coq-navigo.png" alt="Le coq avec son pass Navigo cassé" style="--x:0; --y:8922; --l:588">
-        <div class="pos bulle anim" style="--x:383; --y:9188; --l:405; --mx:560">
-            <svg viewBox="383 9188 405 250"><path d="M387 9389L400 9355C401 9297 454 9191 654 9226C905 9269 751 9435 581 9435C514 9435 426 9389 426 9389Z"/><path class="contour" d="M 387 9389 L 385 9388 L 383 9392 L 387 9392 L 387 9389 Z M 400 9355 L 402 9356 L 402 9355 L 402 9355 L 400 9355 Z M 654 9226 L 654 9228 L 654 9226 Z M 426 9389 L 427 9387 L 426 9387 L 426 9387 L 426 9389 Z M 387 9389 L 389 9390 L 402 9356 L 400 9355 L 397 9354 L 385 9388 L 387 9389 Z M 400 9355 L 402 9355 C 403 9327 416 9287 454 9258 C 492 9229 554 9211 654 9228 L 654 9226 L 655 9223 C 554 9206 490 9224 451 9254 C 412 9284 398 9326 397 9355 L 400 9355 Z M 654 9226 L 654 9228 C 716 9239 753 9257 771 9278 C 779 9289 783 9300 783 9311 C 784 9322 780 9334 773 9345 C 759 9368 732 9390 698 9406 C 664 9422 623 9433 581 9433 L 581 9435 L 581 9438 C 624 9438 665 9427 700 9411 C 735 9394 763 9372 777 9348 C 785 9336 789 9323 788 9311 C 788 9299 784 9286 774 9275 C 756 9253 718 9234 655 9223 L 654 9226 Z M 581 9435 L 581 9433 C 548 9433 510 9421 479 9410 C 464 9404 451 9398 442 9394 C 437 9392 433 9390 431 9389 C 430 9388 429 9388 428 9388 C 428 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 426 9389 C 425 9391 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 426 9392 C 426 9392 427 9393 429 9393 C 431 9395 435 9397 440 9399 C 449 9403 462 9409 477 9414 C 508 9426 547 9438 581 9438 L 581 9435 Z M 426 9389 L 426 9387 L 387 9387 L 387 9389 L 387 9392 L 426 9392 L 426 9389 Z"/></svg>
-            <p style="--cx:49.9%; --cy:51.2%; --f:26">Comment je vais<br>faire pour rentrer<br>voir ma poulette ?!</p>
-        </div>
-    </section>
-
-    <!-- Graphique 3 : la ligne de métro des prix -->
-    <section class="navigo">
-        <svg class="vague" viewBox="0 9540 1280 1010" preserveAspectRatio="none">
-            <rect x="0" y="9540" width="1280" height="1010" fill="#4baf50"/>
-            <path fill="#004804" d="M 0 9630 C 149 9718 656 9630 656 9630 C 1162 9541 1280 9678 1280 9678 L 1280 10406 C 1134 10345 656 10406 656 10406 C 177 10467 0 10406 0 10406 Z"/>
-        </svg>
-        <img class="pos bord-d carte-navigo" src="images/carte-navigo.png" alt="" style="--x:998; --y:9480; --l:282">
-        <div class="pos carte carte-ligne" style="--x:294; --y:9680; --l:690">
-            <h2>La ligne « Prix du Navigo »</h2>
-            <p class="legende"><span class="bleu"></span> Toutes zones (dézonage depuis 2015) <span class="rouge"></span> Zones 1-2</p>
-            <svg id="ligne-navigo" viewBox="0 0 660 470" role="group" aria-label="Prix du forfait Navigo mensuel de 2009 à 2026"></svg>
-            <p class="info" id="info-navigo" aria-live="polite"></p>
-        </div>
-    </section>
-
-    <!-- La bougie -->
-    <section class="bougie scene" id="electricite">
-        <div class="case">
-            <div class="photo">
-            <img class="fond" src="images/bougie.jpg" alt="Le coq dîne à la bougie, sa facture est impayée" width="2365" height="1760">
-            <div class="lueur" aria-hidden="true"></div>
+            <img class="pos bord-d soleil" src="images/soleil.png" alt="" style="--x:1029; --y:8470; --l:251">
+            <img class="pos bord-d" src="images/nuage-metro.png" alt="" style="--x:971; --y:7955; --l:309">
+            <img class="pos bord-g" src="images/nuage-metro-2.png" alt="" style="--x:0; --y:8414; --l:204">
+            <img class="pos bord-g image-cliquable" tabindex="0" src="images/ecran.png"
+                alt="Navigo toutes zones : 73 € en 2016, 75,20 € en 2021, 90,80 € actuellement"
+                style="--x:0; --y:7865; --l:1029">
+            <img class="pos bord-g" id="train" src="images/train.png" alt="" style="--x:0; --y:8734; --l:1239">
+            <img class="pos" src="images/rails-large.png" alt="" style="--x:-640; --y:9007; --l:2560">
+            <img class="pos coq-navigo" src="images/coq-navigo.png" alt="Le coq avec son pass Navigo cassé"
+                style="--x:0; --y:8922; --l:588">
+            <div class="pos bulle anim" style="--x:383; --y:9188; --l:405; --mx:560">
+                <svg viewBox="383 9188 405 250">
+                    <path
+                        d="M387 9389L400 9355C401 9297 454 9191 654 9226C905 9269 751 9435 581 9435C514 9435 426 9389 426 9389Z" />
+                    <path class="contour"
+                        d="M 387 9389 L 385 9388 L 383 9392 L 387 9392 L 387 9389 Z M 400 9355 L 402 9356 L 402 9355 L 402 9355 L 400 9355 Z M 654 9226 L 654 9228 L 654 9226 Z M 426 9389 L 427 9387 L 426 9387 L 426 9387 L 426 9389 Z M 387 9389 L 389 9390 L 402 9356 L 400 9355 L 397 9354 L 385 9388 L 387 9389 Z M 400 9355 L 402 9355 C 403 9327 416 9287 454 9258 C 492 9229 554 9211 654 9228 L 654 9226 L 655 9223 C 554 9206 490 9224 451 9254 C 412 9284 398 9326 397 9355 L 400 9355 Z M 654 9226 L 654 9228 C 716 9239 753 9257 771 9278 C 779 9289 783 9300 783 9311 C 784 9322 780 9334 773 9345 C 759 9368 732 9390 698 9406 C 664 9422 623 9433 581 9433 L 581 9435 L 581 9438 C 624 9438 665 9427 700 9411 C 735 9394 763 9372 777 9348 C 785 9336 789 9323 788 9311 C 788 9299 784 9286 774 9275 C 756 9253 718 9234 655 9223 L 654 9226 Z M 581 9435 L 581 9433 C 548 9433 510 9421 479 9410 C 464 9404 451 9398 442 9394 C 437 9392 433 9390 431 9389 C 430 9388 429 9388 428 9388 C 428 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 426 9389 C 425 9391 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 426 9392 C 426 9392 427 9393 429 9393 C 431 9395 435 9397 440 9399 C 449 9403 462 9409 477 9414 C 508 9426 547 9438 581 9438 L 581 9435 Z M 426 9389 L 426 9387 L 387 9387 L 387 9389 L 387 9392 L 426 9392 L 426 9389 Z" />
+                </svg>
+                <p style="--cx:49.9%; --cy:51.2%; --f:26">Comment je vais<br>faire pour rentrer<br>voir ma poulette ?!
+                </p>
             </div>
-        <div class="bulle anim" style="--px:69.9%; --py:26.4%; --pl:25.5%">
-            <svg viewBox="919 10755 360 205"><path d="M923 10930L932 10900C930 10851 969 10757 1147 10773C1369 10793 1245 10944 1096 10955C1038 10960 957 10927 957 10927Z"/><path class="contour" d="M 923 10930 L 921 10929 L 920 10932 L 924 10932 L 923 10930 Z M 932 10900 L 935 10900 L 935 10900 L 935 10899 L 932 10900 Z M 1147 10773 L 1147 10775 L 1147 10773 Z M 957 10927 L 958 10925 L 958 10924 L 957 10925 L 957 10927 Z M 923 10930 L 926 10930 L 935 10900 L 932 10900 L 930 10899 L 921 10929 L 923 10930 Z M 932 10900 L 935 10899 C 934 10876 942 10841 974 10814 C 1005 10787 1058 10767 1147 10775 L 1147 10773 L 1147 10770 C 1058 10762 1003 10782 970 10810 C 938 10838 929 10875 930 10900 L 932 10900 Z M 1147 10773 L 1147 10775 C 1202 10780 1235 10794 1252 10810 C 1260 10818 1264 10827 1265 10837 C 1266 10846 1264 10856 1258 10866 C 1248 10887 1225 10907 1197 10923 C 1168 10939 1132 10950 1096 10953 L 1096 10955 L 1096 10958 C 1134 10955 1170 10943 1199 10927 C 1228 10911 1251 10890 1263 10869 C 1268 10858 1271 10847 1270 10836 C 1269 10826 1264 10816 1255 10807 C 1237 10789 1203 10776 1147 10770 L 1147 10773 Z M 1096 10955 L 1096 10953 C 1067 10955 1033 10948 1005 10941 C 992 10937 980 10933 972 10930 C 967 10928 964 10927 962 10926 C 961 10926 960 10925 959 10925 C 959 10925 959 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 957 10927 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 957 10929 957 10929 C 957 10929 957 10930 957 10930 C 958 10930 959 10930 960 10931 C 962 10932 966 10933 970 10934 C 978 10937 990 10941 1004 10945 C 1032 10953 1067 10960 1096 10958 L 1096 10955 Z M 957 10927 L 957 10925 L 923 10927 L 923 10930 L 924 10932 L 958 10929 L 957 10927 Z"/></svg>
-            <p style="--cx:49.4%; --cy:52.7%; --f:18.5">Poulette a levé l’aile, le<br>compteur a sauté… je fonds<br>plus vite que cette bougie.<br>cocoriii-KO ! snifff</p>
-        </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Le noir -->
-    <section class="coupure">
-        <svg class="vague" viewBox="0 11340 1280 3403" preserveAspectRatio="none">
-            <path fill="#111111" d="M 0 11387 C 318 11353 642 11340 642 11340 C 966 11353 1284 11387 1284 11387 L 1284 14743 L 0 14743 Z"/>
-        </svg>
-        <svg class="pos lumieres" viewBox="-1300 11340 3880 3403" aria-hidden="true" style="--x:-1300; --y:11340; --l:3880">
-            <defs>
-                <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="0">
-                    <stop offset="0" stop-color="#fde61f" stop-opacity="0.93"/>
-                    <stop offset="1" stop-color="#fde61f" stop-opacity="0.25"/>
-                </linearGradient>
-            </defs>
-            <path fill="url(#beam)" d="M -760 12586 L 2580 13939 L 2580 15380 Z"/>
-            <g class="halos">
-                <path d="M -614 11433 L 438 12163 C 342 12143 132 12144 58 12306 Z"/>
-                <path d="M 875 12686 L 1889 11956 L 1212 12836 C 1150 12700 961 12679 875 12686 Z"/>
-            </g>
-        </svg>
-
-        <img class="pos ampoule" src="images/ampoule.png" alt="Une ampoule grillée" style="--x:378; --y:11297; --l:507">
-        <p class="pos clac anim" style="--x:725; --y:11668; --l:172">PFFFF ….<br>CLAC</p>
-        <img class="pos bord-d anim pop boum" src="images/boum-aie.png" alt="Aïe !" style="--x:906; --y:11960; --l:374">
-
-        <div class="pos rond anim" style="--x:38; --y:12148; --l:594">
-            <p>Les prix à la consommation<br>de l’électricité ont augmenté<br>entre décembre 2020 et<br>octobre 2021, de l’ordre<br>de 3 %</p>
-        </div>
-        <div class="pos rond anim" style="--x:633; --y:12682; --l:594">
-            <p class="long">L’évolution du prix de<br>l’électricité en France suit une<br>trajectoire ascendante depuis<br>plus de quinze ans. Entre 2007<br>et 2026, le prix du kWh a bondi<br>de près de 83 %, passant de<br>0,1061 € à 0,1940 € TTC.</p>
-        </div>
-        <p class="pos trve cadre" style="--x:605; --y:13362; --l:560; --h2:246">Le niveau moyen des TRVE est<br>relevé de +5,98 € TTC/<br>mégawattheure. Cela représente<br>une augmentation moyenne<br>nette de la facture d’électricité<br>d’environ 26€ TTC par an</p>
-
-        <img class="pos bord-g anim pop boum" src="images/boum-ouie.png" alt="Ouïeeee !" style="--x:0; --y:13636; --l:542">
-        <img class="pos coq-lampe" src="images/coq-lampe.png" alt="Le coq avec sa lampe torche" style="--x:813; --y:13769; --l:467">
-        <div class="pos bulle anim" style="--x:436; --y:13752; --l:404; --mx:420">
-            <svg viewBox="436 13752 404 290"><path d="M838 13982L825 13939C824 13868 772 13735 574 13778C326 13833 479 14039 646 14039C712 14039 799 13982 799 13982Z"/><path class="contour" d="M 838 13982 L 840 13981 L 841 13985 L 838 13985 L 838 13982 Z M 825 13939 L 823 13940 L 822 13940 L 822 13939 L 825 13939 Z M 574 13778 L 574 13781 L 574 13778 Z M 799 13982 L 798 13980 L 799 13980 L 799 13980 L 799 13982 Z M 838 13982 L 835 13983 L 823 13940 L 825 13939 L 827 13939 L 840 13981 L 838 13982 Z M 825 13939 L 822 13939 C 822 13904 809 13854 771 13818 C 734 13782 673 13759 574 13781 L 574 13778 L 573 13776 C 673 13754 736 13777 775 13814 C 813 13851 827 13903 827 13939 L 825 13939 Z M 574 13778 L 574 13781 C 512 13794 476 13817 459 13843 C 442 13869 443 13899 456 13928 C 484 13985 563 14037 646 14037 L 646 14039 L 646 14042 C 562 14042 481 13989 452 13930 C 438 13900 436 13868 455 13841 C 473 13813 511 13790 573 13776 L 574 13778 Z M 646 14039 L 646 14037 C 678 14037 716 14022 746 14008 C 761 14001 774 13994 783 13989 C 788 13986 792 13984 794 13982 C 795 13982 796 13981 797 13981 C 797 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 799 13982 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 800 13984 800 13984 C 800 13984 800 13985 800 13985 C 799 13985 798 13986 797 13987 C 794 13988 790 13990 786 13993 C 777 13998 764 14006 748 14013 C 718 14027 680 14042 646 14042 L 646 14039 Z M 799 13982 L 799 13980 L 838 13980 L 838 13982 L 838 13985 L 799 13985 L 799 13982 Z"/></svg>
-            <p style="--cx:50.5%; --cy:48.6%; --f:24">J’ai plus une plume et ils<br>veulent que je paye<br>l’électricité ?! Manquerait<br>plus que je couve un œuf</p>
-        </div>
-
-        <!-- Graphique 4 : les bougies -->
-        <div class="pos carte carte-bougies" style="--x:120; --y:14059; --l:694">
-            <h2>Évolution du prix moyen de l’électricité<br>pour un particulier en France de 2019 à 2024</h2>
-            <svg id="bougies" viewBox="0 0 640 340" role="group" aria-label="Prix moyen du kWh de 2019 à 2024"></svg>
-            <p class="info" id="info-bougies" aria-live="polite"></p>
-            <p class="source">Source : Hello Watt, d’après la CRE</p>
-        </div>
-    </section>
-
-    <!-- Ce qu'il faut retenir -->
-    <section class="bilan">
-        <h2>Ce qu’il faut retenir</h2>
-        <ul>
-            <li><b>Alimentation : +34 %</b> entre 2016 et 2025 (Insee).</li>
-            <li><b>Gazole : +87 %</b> et SP95 : +52 % entre 2016 et 2026 (Insee).</li>
-            <li><b>Navigo : +24 %</b>, de 73 € en 2016 à 90,80 € en 2026.</li>
-            <li><b>Électricité : environ +60 %</b> entre 2019 et 2024 (Hello Watt).</li>
-        </ul>
-    </section>
-
-    <footer>
-        <div class="pied">
-            <div>
-                <img src="images/logo.png" alt="MOD2VIE">
-                <p>L’inflation vue du poulailler.</p>
+        <!-- Graphique 3 : la ligne de métro des prix -->
+        <section class="navigo">
+            <svg class="vague" viewBox="0 9540 1280 1010" preserveAspectRatio="none">
+                <rect x="0" y="9540" width="1280" height="1010" fill="#4baf50" />
+                <path fill="#004804"
+                    d="M 0 9630 C 149 9718 656 9630 656 9630 C 1162 9541 1280 9678 1280 9678 L 1280 10406 C 1134 10345 656 10406 656 10406 C 177 10467 0 10406 0 10406 Z" />
+            </svg>
+            <img class="pos bord-d carte-navigo" src="images/carte-navigo.png" alt=""
+                style="--x:998; --y:9480; --l:282">
+            <div class="pos carte carte-ligne" style="--x:294; --y:9680; --l:690">
+                <h2>La ligne « Prix du Navigo »</h2>
+                <p class="legende"><span class="bleu"></span> Toutes zones (dézonage depuis 2015) <span
+                        class="rouge"></span> Zones 1-2</p>
+                <svg id="ligne-navigo" viewBox="0 0 660 470" role="group"
+                    aria-label="Prix du forfait Navigo mensuel de 2009 à 2026"></svg>
+                <p class="info" id="info-navigo" aria-live="polite"></p>
             </div>
-            <div>
-                <h3>Rubriques</h3>
-                <a href="#aliments">Alimentation</a>
-                <a href="#carburant">Carburant</a>
-                <a href="#transport">Transport</a>
-                <a href="#electricite">Électricité</a>
-            </div>
-            <div>
-                <h3>Informations</h3>
-                <a href="mentions-legales.html">Mentions légales</a>
-                <a href="mentions-legales.html#donnees">Données personnelles</a>
-                <a href="mentions-legales.html#sources">Sources et crédits</a>
-            </div>
-        </div>
-        <p class="sources">© MOD2VIE · Personnages fictifs · Sources : Insee, FCD, CRE, Île-de-France Mobilités</p>
-    </footer>
-</div>
+        </section>
 
-<!-- Fenêtre modale du graphique des carburants -->
-<div class="popup popup-invisible" id="fenetre-carburant">
-    <div class="popup-boite" role="dialog" aria-modal="true" aria-label="Graphique des carburants">
-        <button class="cache-fenetre" aria-label="Fermer">×</button>
-        <h2>Le plein de Mr D. Plumé (50 litres)</h2>
-        <div class="choix">
-            <button data-carburant="sp95">SP95</button>
-            <button data-carburant="sp98">SP98</button>
-            <button data-carburant="gazole">Gazole</button>
-        </div>
-        <div id="gouttes"></div>
-        <p class="info" id="info-carburant" aria-live="polite"></p>
-        <p class="source">Source : Insee, prix moyens annuels (2026 : janvier à novembre)</p>
+        <!-- La bougie -->
+        <section class="bougie scene" id="electricite">
+            <div class="case">
+                <div class="photo">
+                    <img class="fond" src="images/bougie.jpg" alt="Le coq dîne à la bougie, sa facture est impayée"
+                        width="2365" height="1760">
+                    <div class="lueur" aria-hidden="true"></div>
+                </div>
+                <div class="bulle anim" style="--px:69.9%; --py:26.4%; --pl:25.5%">
+                    <svg viewBox="919 10755 360 205">
+                        <path
+                            d="M923 10930L932 10900C930 10851 969 10757 1147 10773C1369 10793 1245 10944 1096 10955C1038 10960 957 10927 957 10927Z" />
+                        <path class="contour"
+                            d="M 923 10930 L 921 10929 L 920 10932 L 924 10932 L 923 10930 Z M 932 10900 L 935 10900 L 935 10900 L 935 10899 L 932 10900 Z M 1147 10773 L 1147 10775 L 1147 10773 Z M 957 10927 L 958 10925 L 958 10924 L 957 10925 L 957 10927 Z M 923 10930 L 926 10930 L 935 10900 L 932 10900 L 930 10899 L 921 10929 L 923 10930 Z M 932 10900 L 935 10899 C 934 10876 942 10841 974 10814 C 1005 10787 1058 10767 1147 10775 L 1147 10773 L 1147 10770 C 1058 10762 1003 10782 970 10810 C 938 10838 929 10875 930 10900 L 932 10900 Z M 1147 10773 L 1147 10775 C 1202 10780 1235 10794 1252 10810 C 1260 10818 1264 10827 1265 10837 C 1266 10846 1264 10856 1258 10866 C 1248 10887 1225 10907 1197 10923 C 1168 10939 1132 10950 1096 10953 L 1096 10955 L 1096 10958 C 1134 10955 1170 10943 1199 10927 C 1228 10911 1251 10890 1263 10869 C 1268 10858 1271 10847 1270 10836 C 1269 10826 1264 10816 1255 10807 C 1237 10789 1203 10776 1147 10770 L 1147 10773 Z M 1096 10955 L 1096 10953 C 1067 10955 1033 10948 1005 10941 C 992 10937 980 10933 972 10930 C 967 10928 964 10927 962 10926 C 961 10926 960 10925 959 10925 C 959 10925 959 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 957 10927 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 957 10929 957 10929 C 957 10929 957 10930 957 10930 C 958 10930 959 10930 960 10931 C 962 10932 966 10933 970 10934 C 978 10937 990 10941 1004 10945 C 1032 10953 1067 10960 1096 10958 L 1096 10955 Z M 957 10927 L 957 10925 L 923 10927 L 923 10930 L 924 10932 L 958 10929 L 957 10927 Z" />
+                    </svg>
+                    <p style="--cx:49.4%; --cy:52.7%; --f:18.5">Poulette a levé l’aile, le<br>compteur a sauté… je
+                        fonds<br>plus vite que cette bougie.<br>cocoriii-KO ! snifff</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Le noir -->
+        <section class="coupure">
+            <svg class="vague" viewBox="0 11340 1280 3403" preserveAspectRatio="none">
+                <path fill="#111111"
+                    d="M 0 11387 C 318 11353 642 11340 642 11340 C 966 11353 1284 11387 1284 11387 L 1284 14743 L 0 14743 Z" />
+            </svg>
+            <svg class="pos lumieres" viewBox="-1300 11340 3880 3403" aria-hidden="true"
+                style="--x:-1300; --y:11340; --l:3880">
+                <defs>
+                    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="0">
+                        <stop offset="0" stop-color="#fde61f" stop-opacity="0.93" />
+                        <stop offset="1" stop-color="#fde61f" stop-opacity="0.25" />
+                    </linearGradient>
+                </defs>
+                <path fill="url(#beam)" d="M -760 12586 L 2580 13939 L 2580 15380 Z" />
+                <g class="halos">
+                    <path d="M -614 11433 L 438 12163 C 342 12143 132 12144 58 12306 Z" />
+                    <path d="M 875 12686 L 1889 11956 L 1212 12836 C 1150 12700 961 12679 875 12686 Z" />
+                </g>
+            </svg>
+
+            <img class="pos ampoule" src="images/ampoule.png" alt="Une ampoule grillée"
+                style="--x:378; --y:11297; --l:507">
+            <p class="pos clac anim" style="--x:725; --y:11668; --l:172">PFFFF ….<br>CLAC</p>
+            <img class="pos bord-d anim pop boum" src="images/boum-aie.png" alt="Aïe !"
+                style="--x:906; --y:11960; --l:374">
+
+            <div class="pos rond anim" style="--x:38; --y:12148; --l:594">
+                <p>Les prix à la consommation<br>de l’électricité ont augmenté<br>entre décembre 2020 et<br>octobre
+                    2021, de l’ordre<br>de 3 %</p>
+            </div>
+            <div class="pos rond anim" style="--x:633; --y:12682; --l:594">
+                <p class="long">L’évolution du prix de<br>l’électricité en France suit une<br>trajectoire ascendante
+                    depuis<br>plus de quinze ans. Entre 2007<br>et 2026, le prix du kWh a bondi<br>de près de 83 %,
+                    passant de<br>0,1061 € à 0,1940 € TTC.</p>
+            </div>
+            <p class="pos trve cadre" style="--x:605; --y:13362; --l:560; --h2:246">Le niveau moyen des TRVE
+                est<br>relevé de +5,98 € TTC/<br>mégawattheure. Cela représente<br>une augmentation moyenne<br>nette de
+                la facture d’électricité<br>d’environ 26€ TTC par an</p>
+
+            <img class="pos bord-g anim pop boum" src="images/boum-ouie.png" alt="Ouïeeee !"
+                style="--x:0; --y:13636; --l:542">
+            <img class="pos coq-lampe" src="images/coq-lampe.png" alt="Le coq avec sa lampe torche"
+                style="--x:813; --y:13769; --l:467">
+            <div class="pos bulle anim" style="--x:436; --y:13752; --l:404; --mx:420">
+                <svg viewBox="436 13752 404 290">
+                    <path
+                        d="M838 13982L825 13939C824 13868 772 13735 574 13778C326 13833 479 14039 646 14039C712 14039 799 13982 799 13982Z" />
+                    <path class="contour"
+                        d="M 838 13982 L 840 13981 L 841 13985 L 838 13985 L 838 13982 Z M 825 13939 L 823 13940 L 822 13940 L 822 13939 L 825 13939 Z M 574 13778 L 574 13781 L 574 13778 Z M 799 13982 L 798 13980 L 799 13980 L 799 13980 L 799 13982 Z M 838 13982 L 835 13983 L 823 13940 L 825 13939 L 827 13939 L 840 13981 L 838 13982 Z M 825 13939 L 822 13939 C 822 13904 809 13854 771 13818 C 734 13782 673 13759 574 13781 L 574 13778 L 573 13776 C 673 13754 736 13777 775 13814 C 813 13851 827 13903 827 13939 L 825 13939 Z M 574 13778 L 574 13781 C 512 13794 476 13817 459 13843 C 442 13869 443 13899 456 13928 C 484 13985 563 14037 646 14037 L 646 14039 L 646 14042 C 562 14042 481 13989 452 13930 C 438 13900 436 13868 455 13841 C 473 13813 511 13790 573 13776 L 574 13778 Z M 646 14039 L 646 14037 C 678 14037 716 14022 746 14008 C 761 14001 774 13994 783 13989 C 788 13986 792 13984 794 13982 C 795 13982 796 13981 797 13981 C 797 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 799 13982 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 800 13984 800 13984 C 800 13984 800 13985 800 13985 C 799 13985 798 13986 797 13987 C 794 13988 790 13990 786 13993 C 777 13998 764 14006 748 14013 C 718 14027 680 14042 646 14042 L 646 14039 Z M 799 13982 L 799 13980 L 838 13980 L 838 13982 L 838 13985 L 799 13985 L 799 13982 Z" />
+                </svg>
+                <p style="--cx:50.5%; --cy:48.6%; --f:24">J’ai plus une plume et ils<br>veulent que je
+                    paye<br>l’électricité ?! Manquerait<br>plus que je couve un œuf</p>
+            </div>
+
+            <!-- Graphique électricité -->
+            <div class="pos carte carte-bougies" style="--x:120; --y:14059; --l:694">
+                <h2>Évolution du prix moyen de l’électricité<br>pour un particulier en France de 2019 à 2024</h2>
+                <svg id="bougies" viewBox="0 0 640 340" role="group"
+                    aria-label="Prix moyen du kWh de 2019 à 2024"></svg>
+                <p class="info" id="info-bougies" aria-live="polite"></p>
+                <p class="source">Source : Hello Watt, d’après la CRE</p>
+            </div>
+        </section>
+
+        <!-- Ce qu'il faut retenir -->
+        <section class="bilan">
+            <h2>Ce qu’il faut retenir</h2>
+            <ul>
+                <li><b>Alimentation : +34 %</b> entre 2016 et 2025 (Insee).</li>
+                <li><b>Gazole : +87 %</b> et SP95 : +52 % entre 2016 et 2026 (Insee).</li>
+                <li><b>Navigo : +24 %</b>, de 73 € en 2016 à 90,80 € en 2026.</li>
+                <li><b>Électricité : environ +60 %</b> entre 2019 et 2024 (Hello Watt).</li>
+            </ul>
+        </section>
+
+        <footer>
+            <div class="pied">
+                <div>
+                    <img src="images/logo.png" alt="MOD2VIE">
+                    <p>L’inflation vue du poulailler.</p>
+                </div>
+                <div>
+                    <h3>Rubriques</h3>
+                    <a href="#aliments">Alimentation</a>
+                    <a href="#carburant">Carburant</a>
+                    <a href="#transport">Transport</a>
+                    <a href="#electricite">Électricité</a>
+                </div>
+                <div>
+                    <h3>Informations</h3>
+                    <a href="mentions-legales.html">Mentions légales</a>
+                    <a href="mentions-legales.html#donnees">Données personnelles</a>
+                    <a href="mentions-legales.html#sources">Sources et crédits</a>
+                </div>
+            </div>
+            <p class="sources">© MOD2VIE · Personnages fictifs · Sources : Insee, FCD, CRE, Île-de-France Mobilités</p>
+        </footer>
     </div>
-</div>
 
-<!-- Fenêtre modale pour agrandir une image -->
-<div class="popup popup-invisible" id="fenetre-image">
-    <div class="popup-boite" role="dialog" aria-modal="true" aria-label="Image agrandie">
-        <button class="cache-fenetre" aria-label="Fermer">×</button>
-        <div class="zoom">
-            <button id="dezoomer" aria-label="Dézoomer">−</button>
-            <label>Zoom <input type="number" id="valeur-zoom" min="1" max="3" step="0.5" value="1"></label>
-            <button id="zoomer" aria-label="Zoomer">+</button>
+    <!-- Graphique des carburants -->
+    <div class="popup popup-invisible" id="fenetre-carburant">
+        <div class="popup-boite" role="dialog" aria-modal="true" aria-label="Graphique des carburants">
+            <button class="cache-fenetre" aria-label="Fermer">×</button>
+            <h2>Le plein de Mr D. Plumé (50 litres)</h2>
+            <div class="choix">
+                <button data-carburant="sp95">SP95</button>
+                <button data-carburant="sp98">SP98</button>
+                <button data-carburant="gazole">Gazole</button>
+            </div>
+            <div id="gouttes"></div>
+            <p class="info" id="info-carburant" aria-live="polite"></p>
+            <p class="source">Source : Insee, prix moyens annuels (2026 : janvier à novembre)</p>
         </div>
-        <div class="zone-image"><img id="image-grande" src="" alt=""></div>
     </div>
-</div>
 
-<!-- Librairie de datavisualisation (TP 06) -->
-<script src="https://d3js.org/d3.v7.min.js"></script>
-<script src="js/charger.js"></script>
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/charger.js"></script>
 </body>
+
 </html>

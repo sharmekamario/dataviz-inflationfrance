@@ -1,4 +1,4 @@
-// ---------- Apparitions au scroll ----------
+//  Apparitions au scroll 
 
 const observateur = new IntersectionObserver(function (entrees) {
     entrees.forEach(function (entree) {
@@ -12,7 +12,7 @@ const observateur = new IntersectionObserver(function (entrees) {
 document.querySelectorAll(".anim").forEach(el => observateur.observe(el));
 
 
-// ---------- Traces de pattes, vélo et train ----------
+//  Traces de pattes, vélo et train 
 
 const pattes = document.querySelectorAll(".patte");
 const route = document.querySelector(".route");
@@ -43,7 +43,7 @@ window.addEventListener("scroll", auScroll);
 auScroll();
 
 
-// ---------- L'ampoule qui grille ----------
+//  L'ampoule qui grille 
 
 const coupure = document.querySelector(".coupure");
 
@@ -55,8 +55,7 @@ new IntersectionObserver(function (entrees, obs) {
 }).observe(document.querySelector(".ampoule"));
 
 
-// ---------- Fenêtres modales (TP 05) ----------
-
+//  Fenêtres modales 
 let dernierClic = null;
 
 function ouvrir(popup) {
@@ -83,33 +82,6 @@ document.addEventListener("keydown", function (e) {
     if (e.key === "Escape") document.querySelectorAll(".popup-visible").forEach(fermer);
 });
 
-// agrandir une image et zoomer
-const imageGrande = document.querySelector("#image-grande");
-const champZoom = document.querySelector("#valeur-zoom");
-const ZOOM_MAX = 3;
-
-function zoomer(valeur) {
-    const zoom = Math.min(ZOOM_MAX, Math.max(1, Number(valeur) || 1));
-    champZoom.value = zoom;
-    imageGrande.style.height = zoom * 100 + "%";
-}
-
-document.querySelectorAll(".image-cliquable").forEach(function (image) {
-    function agrandir() {
-        imageGrande.src = image.src;
-        imageGrande.alt = image.alt;
-        zoomer(1);
-        ouvrir(document.querySelector("#fenetre-image"));
-    }
-    image.addEventListener("click", agrandir);
-    image.addEventListener("keydown", function (e) {
-        if (e.key === "Enter") agrandir();
-    });
-});
-
-document.querySelector("#zoomer").addEventListener("click", () => zoomer(Number(champZoom.value) + 0.5));
-document.querySelector("#dezoomer").addEventListener("click", () => zoomer(Number(champZoom.value) - 0.5));
-champZoom.addEventListener("change", () => zoomer(champZoom.value));
 
 
 // Crée un élément SVG avec ses attributs
@@ -137,7 +109,7 @@ function choisir(element, groupe, action) {
 }
 
 
-// ---------- Graphique 1 : les piles d'aliments ----------
+//  Graphique 1 : les piles d'aliments 
 
 const produits = [
     ["Pain", "panier-pain"],
@@ -190,7 +162,7 @@ curseur.addEventListener("input", majPanier);
 majPanier();
 
 
-// ---------- Graphique des carburants : les gouttes ----------
+//  Graphique des carburants : les gouttes 
 
 const fenetre = document.querySelector("#fenetre-carburant");
 const zoneGouttes = document.querySelector("#gouttes");
@@ -244,7 +216,7 @@ document.querySelectorAll(".choix button").forEach(function (b) {
 });
 
 
-// ---------- Graphique 3 : la ligne de métro du Navigo, avec D3 ----------
+//  Graphique 3 : la ligne de métro du Navigo
 
 const CONFIG = {
     marge: 45,          // place des prix à gauche
@@ -327,7 +299,7 @@ if (window.d3) {
 }
 
 
-// ---------- Graphique 4 : les bougies ----------
+//  Graphique 4 : les bougies 
 
 const bougies = document.querySelector("#bougies");
 const infoBougies = document.querySelector("#info-bougies");

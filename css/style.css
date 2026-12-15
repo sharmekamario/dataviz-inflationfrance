@@ -12,21 +12,20 @@ body {
     background: #00a8f2;
 }
 
-/* la page sert de référence : 100cqw = sa largeur */
+
 .page {
     container-type: inline-size;
     position: relative;
     overflow: clip;
 }
 
-/* --u = 1 pixel de la maquette */
 :root {
     /* les fonds vont jusqu'aux bords, mais le dessin ne grandit pas plus que
-       l'écran ne le permet (sinon tout paraît zoomé) */
+       l'écran le permet (sinon tout paraît zoomé) */
     --u: calc(min(100cqw, max(700px, 135vh)) / 1280);
 }
 
-/* Chaque section : --haut = où elle commence sur la maquette, --h = sa hauteur */
+
 section {
     position: relative;
     height: calc(var(--h) * var(--u));
@@ -39,17 +38,33 @@ section {
     width: calc(var(--l) * var(--u));
 }
 
-/* dessins coupés sur un côté : collés au bord de l'écran */
+/* Colle les dessins coupés sur un côté */
 .bord-g { left: calc(var(--x) * var(--u)); }
 .bord-d { left: calc(100% - (1280 - var(--x)) * var(--u)); }
 
 .vague {
     position: absolute;
-    top: 0;
+    top: -1px; 
     left: 0;
-    width: 100%;
-    height: 100%;
+    width: 100.2%; 
+    height: calc(100% + 2px);
     pointer-events: none;
+    transform: translateY(-0.5px);
+}
+
+.vague .trait {
+    fill: none;
+    stroke: #111111;
+    stroke-width: 10px; 
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+}
+
+/* la transition entre .roi et .magasin */
+.roi {
+    background: #00a8f2; 
+    overflow: hidden;
 }
 
 .accueil  { --haut: 0;     --h: 950;  z-index: 1; }
@@ -57,7 +72,7 @@ section {
 .magasin  { --haut: 1590;  --h: 660;  z-index: 1; }
 .tickets  { --haut: 2250;  --h: 800;  z-index: 3; }
 .panier   { --haut: 3050;  --h: 650;  z-index: 2; }
-.caisse   { --haut: 3700;  --h: 610;  z-index: 3; }
+.caisse   { --haut: 3675;  --h: 610;  z-index: 3; }
 .station  { --haut: 4310;  --h: 745;  z-index: 2; }
 .route    { --haut: 5055;  --h: 1990; z-index: 3; }
 .metro    { --haut: 7045;  --h: 785;  z-index: 2; }
@@ -66,23 +81,15 @@ section {
 .bougie   { --haut: 10545; --h: 815;  z-index: 2; }
 .coupure  { --haut: 11340; --h: 3403; z-index: 3; }
 
-/* la couleur derrière une vague = celle de la section du dessus */
+/* la couleur derrière une vague est celle de la section du dessus */
 .accueil  { background: #00a8f2; }
 .roi      { background: linear-gradient(#00a8f2 50%, #fd7003 50%); }
 .magasin { background: #fd7003; }
 .station, .metro, .paris { background: #10183a; }
 .bougie, .coupure { background: #0b0a10; }
 
-/* trait noir posé exactement sur le bord de la vague */
-.vague .trait {
-    fill: none;
-    stroke: black;
-    stroke-width: 9px;
-    vector-effect: non-scaling-stroke;
-}
 
-
-/* ---------- Cases de BD ---------- */
+/* Cases de BD */
 
 .scene {
     height: auto;
@@ -141,7 +148,7 @@ section {
     width: var(--pl);
 }
 
-/* la lueur est posée sur la flamme de la bougie et vacille */
+/* la lueur est posée sur la flamme de la bougie et illumine */
 .lueur {
     position: absolute;
     left: 46.2%;
@@ -166,7 +173,7 @@ section {
 }
 
 
-/* ---------- Menu ---------- */
+/* Menu */
 
 header {
     position: absolute;
@@ -209,7 +216,7 @@ header {
 }
 
 
-/* ---------- Textes ---------- */
+/* Textes */
 
 .parole {
     color: white;
@@ -231,7 +238,7 @@ header {
 
 
 
-/* ---------- Bulles ---------- */
+/* Bulles */
 
 .bulle { z-index: 5; }
 
@@ -258,7 +265,7 @@ header {
 }
 
 
-/* ---------- Tickets de caisse ---------- */
+/* Tickets de caisse */
 
 .ticket {
     aspect-ratio: 482 / 790;
@@ -321,7 +328,7 @@ header {
 }
 
 
-/* ---------- Cartes des graphiques ---------- */
+/* Cartes des graphiques */
 
 .carte {
     background: white;
@@ -501,7 +508,7 @@ header {
 }
 
 
-/* ---------- Carburants ---------- */
+/* Carburants */
 
 .pompe { z-index: 2; }
 
@@ -597,7 +604,7 @@ header {
 }
 
 
-/* ---------- Électricité ---------- */
+/* Électricité */
 
 .halos path { fill: #ffd800; opacity: 0.3; }
 
@@ -640,7 +647,7 @@ header {
 .coq-lampe { z-index: 2; }
 
 
-/* ---------- Pied de page ---------- */
+/* Pied de page */
 
 footer {
     position: relative;
@@ -682,7 +689,7 @@ footer {
 }
 
 
-/* ---------- Formes et cadres de texte ---------- */
+/* Formes et cadres de texte */
 
 
 .cadre {
@@ -693,7 +700,7 @@ footer {
 
 
 
-/* ---------- Fenêtre modale (TP 05) ---------- */
+/* Fenêtre */
 
 .popup {
     position: fixed;
@@ -760,7 +767,7 @@ footer {
 .image-cliquable { cursor: zoom-in; }
 
 
-/* ---------- Bilan ---------- */
+/* Bilan */
 
 .bilan {
     height: auto;
@@ -776,7 +783,7 @@ footer {
 .bilan ul { list-style: none; line-height: 1.7; }
 
 
-/* ---------- Animations ---------- */
+/* Animations */
 
 @keyframes flotte   { 50% { translate: 0 -12px; rotate: 5deg; } }
 @keyframes vacille  { 0%, 100% { opacity: 0.9; scale: 1; } 30% { opacity: 0.5; scale: 0.9; } 55% { opacity: 1; scale: 1.12; } 80% { opacity: 0.65; scale: 0.96; } }
@@ -840,7 +847,7 @@ footer {
 }
 
 
-/* ---------- Téléphone ---------- */
+/* Téléphone */
 
 @media (max-width: 700px) {
 
@@ -855,7 +862,7 @@ footer {
     .chanson { font-size: calc(36 * var(--u)); }
     .centre  { font-size: calc(54 * var(--u)); }
 
-    /* menu : logo en haut, 4 gros boutons faciles à toucher, il reste visible */
+    /*logo en haut, 4 gros boutons faciles à toucher, il reste visible */
     header {
         position: sticky;
         left: 0;
@@ -1065,7 +1072,7 @@ footer {
 }
 
 
-/* ---------- Raccords entre les sections ---------- */
+/* Raccords entre les sections */
 
 .tickets .vague, .paris .vague { overflow: visible; }
 
@@ -1086,11 +1093,11 @@ footer {
     .couverture .droite { left: 66%; top: 24%; width: 32%; font-size: 3.6vw; }
 }
 
-/* plus de liseré bleu entre les sections */
+
 .tickets { background: #fd7003; }
 .route { background: linear-gradient(#10183a 50%, #ffd800 50%); }
 
-/* comptoir : bande unie entre les cartons et le milieu, sans étirer d'image */
+/* bande unie entre les cartons et le milieu, sans étirer d'image */
 .contre {
     left: 0;
     width: 100%;
@@ -1104,7 +1111,7 @@ footer {
 .coupure { clip-path: inset(-120px 0 0 0); }
 .paris-fond { height: calc(1343 * var(--u)); }
 
-/* trait noir net entre le comptoir et la station */
+/* trait noir entre le comptoir et la station */
 .caisse::after {
     content: "";
     position: absolute;
