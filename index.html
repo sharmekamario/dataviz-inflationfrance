@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <title>MOD2VIE - L'inflation vue du poulailler</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Patrick+Hand&family=Permanent+Marker&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    
+    <div class="page">
+
+        <!-- Navbar -->
+        <header>
+            <nav class="menu">
+                <a class="orange" href="#aliments">Aliments</a>
+                <a class="jaune" href="#carburant">Carburant</a>
+                <a class="logo" href="#accueil"><img src="images/logo.png" alt="MOD2VIE"></a>
+                <a class="vert" href="#transport">Transport</a>
+                <a class="noir" href="#electricite">Électricité</a>
+            </nav>
+        </header>
+
+        <!-- Page d'accueil -->
+        <section class="accueil scene" id="accueil">
+            <img class="pos bord-g" src="images/nuage-gauche.png" alt="" style="--x:0; --y:2; --l:283">
+            <img class="pos" src="images/nuage-milieu.png" alt="" style="--x:364; --y:0; --l:524">
+            <img class="pos bord-d" src="images/nuage-droite.png" alt="" style="--x:912; --y:26; --l:368">
+            <div class="case">
+                <div class="photo encadre">
+                    <div class="couverture">
+                        <img class="eclats" src="images/fond-eclats.jpg" alt="">
+                        <img class="coq-lit" src="images/coq-lit.png" alt="Mr D. Plumé pleure dans son lit">
+                        <p class="parole gauche">Salut, sniiff moi c’est Mr D. Plumé<br>Laissez-moi vous raconter
+                            sniff<br>comment l’inflation m’a mis sur la<br>paille …</p>
+                        <p class="parole droite">apprenez de mes<br>erreurs …</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mascotte version roi du poulailler -->
+        <section class="roi">
+            <svg class="vague" viewBox="0 950 1280 700" preserveAspectRatio="none">
+                <path fill="#fd7003"
+                    d="M 0 950 C 525 1000 705 1006 1285 950 L 1285 1594 C 666 1609 499 1604 0 1586 Z" />
+            </svg>
+            <svg class="pos" viewBox="80 1062 1134 385" style="--x:80; --y:1062; --l:1134" aria-hidden="true">
+                <path fill="#ffb881"
+                    d="M 80 1065 C 80 1063 82 1062 83 1062 C 525 1097 773 1096 1211 1062 C 1212 1062 1214 1063 1214 1065 L 1214 1444 C 1214 1446 1212 1447 1211 1447 C 777 1418 530 1417 83 1447 C 82 1447 80 1446 80 1444 Z" />
+            </svg>
+            <p class="pos parole centre cadre" style="--x:247; --y:1139; --l:800; --h2:256">Pousse-toi de là, v’là le
+                roi du<br>poulailler ! <b>GWAHAHA</b> !<br>Sauf que j’avais zéro idée que<br>l’inflation rôdait dans le
+                coin pour me<br>plumer jusqu’à l’os…</p>
+            <img class="pos bord-d anim glisse sautille" src="images/coq-roi.png" alt="Le coq couronné avec ses pièces"
+                style="--x:895; --y:1233; --l:385">
+        </section>
+
+        <!-- Scene au supermarché -->
+        <section class="magasin scene" id="aliments">
+            <div class="case">
+                <div class="photo encadre">
+                    <img class="fond" src="images/supermarche.jpg" alt="Le coq au supermarché avec son panier"
+                        width="2720" height="1530">
+                </div>
+                <div class="bulle anim" style="--px:23.7%; --py:19.5%; --pl:34.3%">
+                    <svg viewBox="276 1664 476 205">
+                        <path
+                            d="M280 1825L292 1795C293 1745 340 1652 522 1682C748 1720 608 1865 455 1865C395 1865 315 1825 315 1825Z" />
+                        <path class="contour"
+                            d="M 280 1825 L 278 1824 L 276 1827 L 280 1827 L 280 1825 Z M 292 1795 L 294 1796 L 294 1795 L 294 1795 L 292 1795 Z M 522 1682 L 521 1684 L 522 1682 Z M 315 1825 L 316 1823 L 316 1822 L 315 1822 L 315 1825 Z M 280 1825 L 282 1826 L 294 1796 L 292 1795 L 289 1794 L 278 1824 L 280 1825 Z M 292 1795 L 294 1795 C 295 1771 306 1735 340 1710 C 374 1685 431 1669 521 1684 L 522 1682 L 522 1680 C 431 1664 373 1680 337 1706 C 302 1732 290 1769 289 1795 L 292 1795 Z M 522 1682 L 521 1684 C 578 1694 611 1710 626 1728 C 634 1737 638 1747 638 1757 C 638 1766 635 1776 629 1786 C 616 1806 592 1825 561 1839 C 530 1853 493 1862 455 1862 L 455 1865 L 455 1867 C 494 1867 532 1858 563 1844 C 594 1830 620 1810 633 1789 C 639 1778 643 1767 643 1757 C 643 1746 639 1735 630 1725 C 613 1705 579 1689 522 1680 L 522 1682 Z M 455 1865 L 455 1862 C 425 1862 391 1853 363 1843 C 350 1838 338 1833 329 1829 C 325 1827 322 1826 320 1824 C 318 1824 318 1823 317 1823 C 317 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 316 1823 C 316 1823 316 1823 315 1825 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 314 1827 314 1827 C 314 1827 315 1828 315 1828 C 315 1828 316 1828 317 1829 C 320 1830 323 1832 327 1834 C 336 1837 348 1842 362 1847 C 389 1857 425 1867 455 1867 L 455 1865 Z M 315 1825 L 315 1822 L 280 1822 L 280 1825 L 280 1827 L 315 1827 L 315 1825 Z" />
+                    </svg>
+                    <p style="--cx:41.1%; --cy:52.2%; --f:23.3">COT-COT-QUOI ?!<br>8 BALLES LE PAQUET<br>DE GRAINES ?!
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Les tckets de caisse -->
+        <section class="tickets">
+            <svg class="vague" viewBox="0 2250 1280 800" preserveAspectRatio="none">
+                <path fill="#fd7003" d="M -8 2290 C 497 2222 782 2227 1294 2299 L 1318 3050 L -28 3050 Z" />
+
+            </svg>
+
+            <svg class="pos fond-clair" viewBox="0 2936 1287 1384" preserveAspectRatio="none" style="--y:2936"
+                aria-hidden="true">
+                <rect fill="#fd7003" x="0" y="3050" width="1287" height="1270" />
+                <path fill="#ffa35b"
+                    d="M 0 3025 C 0 3025 148 3113 645 3025 C 1142 2936 1287 3073 1287 3073 L 1287 3801 C 1287 3801 1114 3740 645 3801 C 175 3862 0 3801 0 3801 Z" />
+            </svg>
+
+            <div class="pos ticket anim tombe t2016" style="--x:8; --y:2245; --l:440">
+                <div class="contenu">
+                    <h3>Supermarché A2 Pattes</h3>
+                    <p>123 Rue Principale<br>Date : 24/09/2016<br>Heure : 14h45</p>
+                    <ul>
+                        <li><span>1 × Lait (1L)</span><i></i><span>0,83 €</span></li>
+                        <li><span>1 × Baguette</span><i></i><span>0,88 €</span></li>
+                        <li><span>1 × Œufs (x12)</span><i></i><span>2,75 €</span></li>
+                        <li><span>1 × Emmental (1kg)</span><i></i><span>7,86 €</span></li>
+                        <li><span>1 × Poulet (1kg)</span><i></i><span>6,11 €</span></li>
+                        <li><span>1 × Riz (1kg)</span><i></i><span>1,74 €</span></li>
+                        <li><span>1 × Pâtes (1kg)</span><i></i><span>1,53 €</span></li>
+                        <li><span>1 × Jus d’orange (1L)</span><i></i><span>1,88 €</span></li>
+                        <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>3,42 €</span></li>
+                        <li><span>Sous-total :</span><i></i><span>27,00 €</span></li>
+                        <li><span>Total :</span><i></i><span>27,00 €</span></li>
+                    </ul>
+                    <p class="merci">Merci pour votre visite !</p>
+                </div>
+            </div>
+
+            <div class="pos ticket anim tombe t2021" style="--x:852; --y:2272; --l:430">
+                <div class="contenu">
+                    <h3>Supermarché A2 Pattes</h3>
+                    <p>123 Rue Principale<br>Date : 18/03/2021<br>Heure : 14:37</p>
+                    <ul>
+                        <li><span>1 × Lait (1L)</span><i></i><span>0,89 €</span></li>
+                        <li><span>1 × Baguette</span><i></i><span>0,92 €</span></li>
+                        <li><span>1 × Œufs (x12)</span><i></i><span>2,89 €</span></li>
+                        <li><span>1 × Emmental (1kg)</span><i></i><span>8,27 €</span></li>
+                        <li><span>1 × Poulet (1kg)</span><i></i><span>6,56 €</span></li>
+                        <li><span>1 × Riz (1kg)</span><i></i><span>1,73 €</span></li>
+                        <li><span>1 × Pâtes (1kg)</span><i></i><span>1,50 €</span></li>
+                        <li><span>1 × Jus d’orange (1L)</span><i></i><span>1,95 €</span></li>
+                        <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>3,49 €</span></li>
+                        <li><span>Sous-total :</span><i></i><span>28,20 €</span></li>
+                        <li><span>Total :</span><i></i><span>28,20 €</span></li>
+                    </ul>
+                    <p class="merci">Merci pour votre visite !</p>
+                </div>
+            </div>
+
+            <div class="pos ticket anim tombe tactuel" style="--x:397; --y:2182; --l:482">
+                <div class="contenu">
+                    <h3>Supermarché A2 Pattes</h3>
+                    <p>123 Rue Principale<br>Date : aujourd’hui<br>Heure : à l’instant</p>
+                    <ul>
+                        <li><span>1 × Lait (1L)</span><i></i><span>1,15 €</span></li>
+                        <li><span>1 × Baguette</span><i></i><span>1,10 €</span></li>
+                        <li><span>1 × Œufs (x12)</span><i></i><span>3,60 €</span></li>
+                        <li><span>1 × Emmental (1kg)</span><i></i><span>10,50 €</span></li>
+                        <li><span>1 × Poulet (1kg)</span><i></i><span>7,85 €</span></li>
+                        <li><span>1 × Riz (1kg)</span><i></i><span>2,20 €</span></li>
+                        <li><span>1 × Pâtes (1kg)</span><i></i><span>1,90 €</span></li>
+                        <li><span>1 × Jus d’orange (1L)</span><i></i><span>2,60 €</span></li>
+                        <li><span>1 × Pack d’eau Evian (6×1,5L)</span><i></i><span>4,00 €</span></li>
+                        <li><span>Sous-total :</span><i></i><span>34,90 €</span></li>
+                        <li><span>Total :</span><i></i><span>34,90 €</span></li>
+                    </ul>
+                    <p class="merci">Merci pour votre visite !</p>
+                </div>
+            </div>
+
+            <img class="pos aliment" src="images/oeuf.png" alt="" style="--x:287; --y:2205; --l:217">
+            <img class="pos bord-d aliment" src="images/baguette.png" alt="" style="--x:985; --y:2068; --l:295">
+            <img class="pos bord-d aliment" src="images/poulet.png" alt="" style="--x:1071; --y:2809; --l:209">
+            <img class="pos bord-g aliment" src="images/fromage.png" alt="" style="--x:0; --y:2913; --l:132">
+        </section>
+
+        <!-- Graphique aliments -->
+        <section class="panier">
+            <div class="pos carte carte-panier" style="--x:75; --y:3079; --l:1151">
+                <h2>Évolution du prix des aliments au fil des années</h2>
+                <label class="curseur">
+                    2016
+                    <input type="range" id="annee-panier" min="2016" max="2025" value="2025">
+                    2025
+                </label>
+                <div id="colonnes"></div>
+                <p class="info" id="info-panier" aria-live="polite"></p>
+            </div>
+            <img class="pos bord-g aliment pates" src="images/pates.png" alt="" style="--x:0; --y:3460; --l:131">
+        </section>
+
+        <!-- La caisse -->
+        <section class="caisse">
+            <img class="pos respire" src="images/coq-caisse.png" alt="Le coq à la caisse"
+                style="--x:246; --y:3727; --l:542">
+            <div class="pos contre" aria-hidden="true" style="--y:3846"></div>
+            <img class="pos bord-g" src="images/caisse-g.png" alt="" style="--x:0; --y:3846; --l:130">
+            <img class="pos" src="images/caisse-m.png" alt="" style="--x:130; --y:3846; --l:710">
+            <img class="pos bord-d" src="images/caisse-d.png" alt="" style="--x:840; --y:3846; --l:440">
+            <div class="pos bulle anim" style="--x:567; --y:3668; --l:524; --mx:455">
+                <svg viewBox="567 3668 524 268">
+                    <path
+                        d="M571 3881L584 3843C585 3781 638 3665 838 3702C1089 3750 935 3931 765 3931C698 3931 610 3881 610 3881Z" />
+                    <path class="contour"
+                        d="M 571 3881 L 569 3880 L 568 3883 L 571 3883 L 571 3881 Z M 584 3843 L 586 3844 L 586 3844 L 586 3843 L 584 3843 Z M 838 3702 L 838 3705 L 838 3702 Z M 610 3881 L 611 3879 L 610 3878 L 610 3878 L 610 3881 Z M 571 3881 L 573 3882 L 586 3844 L 584 3843 L 581 3843 L 569 3880 L 571 3881 Z M 584 3843 L 586 3843 C 587 3813 600 3769 638 3737 C 676 3706 738 3686 838 3705 L 838 3702 L 839 3700 C 738 3681 674 3700 635 3733 C 596 3766 582 3811 581 3843 L 584 3843 Z M 838 3702 L 838 3705 C 900 3717 937 3737 954 3760 C 972 3782 971 3808 957 3833 C 943 3858 916 3882 882 3899 C 848 3917 807 3928 765 3928 L 765 3931 L 765 3933 C 808 3933 849 3922 884 3904 C 919 3886 947 3862 961 3836 C 976 3809 977 3781 958 3757 C 940 3732 902 3712 839 3700 L 838 3702 Z M 765 3931 L 765 3928 C 732 3928 694 3916 663 3903 C 648 3897 635 3891 626 3886 C 621 3884 617 3882 615 3881 C 614 3880 613 3880 612 3879 C 612 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 611 3879 C 611 3879 611 3879 610 3881 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 609 3883 C 609 3883 609 3883 610 3884 C 610 3884 611 3884 612 3885 C 615 3887 619 3888 623 3891 C 633 3896 646 3902 661 3908 C 692 3921 731 3933 765 3933 L 765 3931 Z M 610 3881 L 610 3878 L 571 3878 L 571 3881 L 571 3883 L 610 3883 L 610 3881 Z" />
+                </svg>
+                <p style="--cx:40.3%; --cy:54.5%; --f:31">Je suis plutôt à 2<br>pattes du paiement<br>refusé ?!</p>
+            </div>
+        </section>
+
+        <!-- Scène station essence -->
+        <section class="station scene" id="carburant">
+            <div class="case">
+                <img class="fond" src="images/station.jpg" alt="Le coq s'est trompé de carburant" width="2440"
+                    height="1664">
+                <img class="fumee anim-fumee" src="images/fumee.png" alt="" style="--px:41.2%; --py:-1.8%; --pl:52.1%">
+                <div class="bulle anim" style="--px:64.4%; --py:25.9%; --pl:25.5%">
+                    <svg viewBox="852 4450 376 266">
+                        <path
+                            d="M856 4663L868 4626C869 4564 916 4450 1098 4487C1324 4534 1184 4712 1031 4712C971 4712 891 4663 891 4663Z" />
+                        <path class="contour"
+                            d="M 856 4663 L 854 4662 L 853 4665 L 856 4665 L 856 4663 Z M 868 4626 L 870 4627 L 870 4626 L 870 4626 L 868 4626 Z M 1098 4487 L 1097 4490 L 1098 4487 Z M 891 4663 L 892 4661 L 892 4660 L 891 4660 L 891 4663 Z M 856 4663 L 858 4664 L 870 4627 L 868 4626 L 865 4625 L 854 4662 L 856 4663 Z M 868 4626 L 870 4626 C 871 4596 883 4552 917 4521 C 951 4490 1007 4471 1097 4490 L 1098 4487 L 1098 4485 C 1007 4466 949 4485 913 4518 C 878 4550 866 4595 865 4626 L 868 4626 Z M 1098 4487 L 1097 4490 C 1153 4501 1186 4521 1202 4544 C 1218 4566 1217 4591 1204 4616 C 1192 4641 1168 4664 1137 4681 C 1106 4699 1069 4710 1031 4710 L 1031 4712 L 1031 4715 C 1070 4715 1108 4703 1139 4686 C 1171 4668 1196 4644 1209 4618 C 1222 4593 1223 4565 1206 4541 C 1189 4517 1155 4497 1098 4485 L 1098 4487 Z M 1031 4712 L 1031 4710 C 1002 4710 967 4697 940 4685 C 926 4679 914 4673 906 4668 C 901 4666 898 4664 896 4663 C 895 4662 894 4662 893 4661 C 893 4661 893 4661 893 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 892 4661 C 892 4661 892 4661 891 4663 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 890 4665 C 890 4665 890 4665 891 4666 C 891 4666 892 4666 893 4667 C 896 4669 899 4670 903 4673 C 912 4677 924 4684 937 4690 C 965 4702 1000 4715 1031 4715 L 1031 4712 Z M 891 4663 L 891 4660 L 856 4660 L 856 4663 L 856 4665 L 891 4665 L 891 4663 Z" />
+                    </svg>
+                    <p style="--cx:51.9%; --cy:57.1%; --f:19.3">Pas cher, pas cher… j’ai<br>versé l’E85 à
+                        l’aveugle<br>pour économiser, adieu<br>mon moteuuur !</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- La route -->
+        <section class="route">
+            <svg class="vague" viewBox="0 5055 1280 1990" preserveAspectRatio="none">
+                <path fill="#ffd800"
+                    d="M 0 5098 C 0 5098 210 5052 627 5052 C 1062 5052 1280 5113 1280 5113 L 1280 6960 L 0 6960 Z" />
+                <path class="trait" d="M 0 5098 C 0 5098 210 5052 627 5052 C 1062 5052 1280 5113 1280 5113" />
+            </svg>
+            <img class="pos" src="images/route.png" alt="" style="--x:292; --y:5046; --l:938">
+
+            <!-- les traces de pattes apparaissent une par une -->
+            <div id="pattes">
+                <img class="pos patte" src="images/patte-1.png" alt="" style="--x:569; --y:5054; --l:18">
+                <img class="pos patte" src="images/patte-2.png" alt="" style="--x:540; --y:5075; --l:18">
+                <img class="pos patte" src="images/patte-3.png" alt="" style="--x:540; --y:5108; --l:18">
+                <img class="pos patte" src="images/patte-4.png" alt="" style="--x:514; --y:5124; --l:18">
+                <img class="pos patte" src="images/patte-5.png" alt="" style="--x:482; --y:5155; --l:23">
+                <img class="pos patte" src="images/patte-6.png" alt="" style="--x:447; --y:5186; --l:23">
+                <img class="pos patte" src="images/patte-7.png" alt="" style="--x:450; --y:5229; --l:23">
+                <img class="pos patte" src="images/patte-8.png" alt="" style="--x:418; --y:5252; --l:23">
+                <img class="pos patte" src="images/patte-9.png" alt="" style="--x:379; --y:5315; --l:25">
+                <img class="pos patte" src="images/patte-10.png" alt="" style="--x:339; --y:5348; --l:26">
+                <img class="pos patte" src="images/patte-11.png" alt="" style="--x:341; --y:5395; --l:26">
+                <img class="pos patte" src="images/patte-12.png" alt="" style="--x:305; --y:5419; --l:26">
+                <img class="pos patte" src="images/patte-13.png" alt="" style="--x:281; --y:5532; --l:38">
+                <img class="pos patte" src="images/patte-14.png" alt="" style="--x:284; --y:5610; --l:39">
+                <img class="pos patte" src="images/patte-15.png" alt="" style="--x:344; --y:5650; --l:38">
+                <img class="pos patte" src="images/patte-16.png" alt="" style="--x:341; --y:5716; --l:39">
+                <img class="pos patte" src="images/patte-17.png" alt="" style="--x:373; --y:5778; --l:42">
+                <img class="pos patte" src="images/patte-18.png" alt="" style="--x:377; --y:5863; --l:42">
+                <img class="pos patte" src="images/patte-19.png" alt="" style="--x:442; --y:5907; --l:42">
+                <img class="pos patte" src="images/patte-20.png" alt="" style="--x:439; --y:5978; --l:42">
+                <img class="pos patte" src="images/patte-21.png" alt="" style="--x:435; --y:5820; --l:34">
+                <img class="pos patte" src="images/patte-22.png" alt="" style="--x:447; --y:6141; --l:52">
+                <img class="pos patte" src="images/patte-23.png" alt="" style="--x:518; --y:6198; --l:52">
+                <img class="pos patte" src="images/patte-24.png" alt="" style="--x:543; --y:6290; --l:48">
+                <img class="pos patte" src="images/patte-25.png" alt="" style="--x:577; --y:6374; --l:48">
+                <img class="pos patte" src="images/patte-26.png" alt="" style="--x:646; --y:6334; --l:47">
+                <img class="pos patte" src="images/patte-27.png" alt="" style="--x:666; --y:6422; --l:47">
+                <img class="pos patte" src="images/patte-28.png" alt="" style="--x:743; --y:6456; --l:46">
+                <img class="pos patte" src="images/patte-29.png" alt="" style="--x:752; --y:6531; --l:47">
+                <img class="pos patte" src="images/patte-30.png" alt="" style="--x:886; --y:6632; --l:47">
+                <img class="pos patte" src="images/patte-31.png" alt="" style="--x:906; --y:6720; --l:47">
+                <img class="pos patte" src="images/patte-32.png" alt="" style="--x:983; --y:6754; --l:46">
+                <img class="pos patte" src="images/patte-33.png" alt="" style="--x:992; --y:6829; --l:47">
+            </div>
+
+            <img class="pos bord-g anim glisse-gauche image-cliquable" tabindex="0" src="images/panneau-2016.png"
+                alt="Prix en 2016 : SP95 1,28 €, SP98 1,36 €, E85 0,69 €, gazole 1,12 €"
+                style="--x:0; --y:5020; --l:445">
+            <img class="pos bord-d anim glisse image-cliquable" tabindex="0" src="images/panneau-2021.png"
+                alt="Prix en 2021 : SP95 1,55 €, SP98 1,61 €, E85 0,68 €, gazole 1,43 €"
+                style="--x:722; --y:5448; --l:558">
+            <img class="pos bord-g anim glisse-gauche image-cliquable" tabindex="0" src="images/panneau-2026.png"
+                alt="Prix en 2026 : SP95 1,97 €, SP98 2,01 €, E85 0,88 €, gazole 2,00 €"
+                style="--x:19; --y:6045; --l:559">
+
+            <img class="pos bord-d pompe" src="images/pompe.png" alt="" style="--x:819; --y:4992; --l:461">
+            <!-- les gouttes qui ouvrent le graphique des carburants -->
+            <button class="pos goutte" data-carburant="gazole" style="--x:795; --y:5165; --l:214"><img
+                    src="images/goutte-gazole.png" alt="Gazole : +79 %. Voir le graphique"></button>
+            <button class="pos goutte" data-carburant="sp95" style="--x:731; --y:5301; --l:175"><img
+                    src="images/goutte-sp95.png" alt="SP95 : +54 %. Voir le graphique"></button>
+            <p class="pos clique" style="--x:690; --y:5520; --l:240">clique sur une goutte !</p>
+
+            <p class="pos chanson chanson1 cadre" style="--x:990; --y:5399; --l:250; --h2:169">2 kilomètres à<br>pattes
+                ça use ça<br>useeeuhh …</p>
+            <img class="pos note" src="images/notes-1.png" alt="" style="--x:1230; --y:5474; --l:28">
+            <p class="pos chanson chanson2 cadre" style="--x:55; --y:5846; --l:260; --h2:151">10 kilomètres à<br>pattes
+                ça use les<br>souliers …</p>
+            <img class="pos note" src="images/notes-2.png" alt="" style="--x:35; --y:5915; --l:97">
+
+            <img class="pos" id="velo" src="images/coq-velo.png" alt="Le coq épuisé sur un petit vélo"
+                style="--x:870; --y:6556; --l:410">
+            <div class="pos bulle anim" style="--x:591; --y:6418; --l:404; --mx:420">
+                <svg viewBox="591 6418 404 290">
+                    <path
+                        d="M993 6648L980 6605C979 6534 927 6401 729 6444C481 6499 634 6705 802 6705C867 6705 955 6648 955 6648Z" />
+                    <path class="contour"
+                        d="M 993 6648 L 995 6647 L 996 6651 L 993 6651 L 993 6648 Z M 980 6605 L 978 6606 L 978 6606 L 978 6605 L 980 6605 Z M 729 6444 L 730 6447 L 729 6444 Z M 955 6648 L 953 6646 L 954 6646 L 955 6646 L 955 6648 Z M 993 6648 L 991 6649 L 978 6606 L 980 6605 L 983 6605 L 995 6647 L 993 6648 Z M 980 6605 L 978 6605 C 977 6570 964 6520 927 6484 C 890 6448 828 6425 730 6447 L 729 6444 L 728 6442 C 828 6420 892 6443 930 6480 C 969 6517 982 6569 983 6605 L 980 6605 Z M 729 6444 L 730 6447 C 668 6460 632 6483 614 6509 C 597 6535 598 6565 612 6594 C 640 6651 719 6703 802 6703 L 802 6705 L 802 6708 C 717 6708 636 6655 607 6596 C 593 6566 592 6535 610 6507 C 629 6479 666 6456 728 6442 L 729 6444 Z M 802 6705 L 802 6703 C 834 6703 872 6688 902 6674 C 917 6667 930 6660 939 6655 C 943 6652 947 6650 950 6648 C 951 6648 952 6647 952 6647 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 953 6646 C 953 6646 953 6646 955 6648 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 956 6650 956 6650 C 956 6650 955 6651 955 6651 C 954 6651 953 6652 952 6653 C 950 6654 946 6656 941 6659 C 932 6664 919 6672 904 6679 C 874 6693 835 6708 802 6708 L 802 6705 Z M 955 6648 L 955 6646 L 993 6646 L 993 6648 L 993 6651 L 955 6651 L 955 6648 Z" />
+                </svg>
+                <p style="--cx:49.8%; --cy:48.6%; --f:27">Nom d’un bec !<br>Un vélo ! Après deux<br>heures à pattes,
+                    j’ai<br>les plumes en feu !</p>
+            </div>
+            <div class="pos damier" aria-hidden="true" style="--y:6901"></div>
+        </section>
+
+        <!-- Le métro -->
+        <section class="metro scene" id="transport">
+            <div class="case">
+                <div class="photo encadre">
+                    <img class="fond" src="images/metro.jpg" alt="Le coq dans un métro rempli de poules" width="2383"
+                        height="1728">
+                </div>
+                <div class="bulle anim" style="--px:49.5%; --py:29.1%; --pl:21.4%">
+                    <svg viewBox="634 7140 302 225">
+                        <path
+                            d="M638 7318L647 7285C648 7230 686 7129 832 7162C1013 7204 901 7361 778 7361C730 7361 666 7318 666 7318Z" />
+                        <path class="contour"
+                            d="M 638 7318 L 636 7317 L 635 7320 L 638 7320 L 638 7318 Z M 647 7285 L 650 7286 L 650 7285 L 650 7285 L 647 7285 Z M 832 7162 L 831 7165 L 832 7162 Z M 666 7318 L 667 7316 L 667 7315 L 666 7315 L 666 7318 Z M 638 7318 L 640 7318 L 650 7286 L 647 7285 L 645 7284 L 636 7317 L 638 7318 Z M 647 7285 L 650 7285 C 650 7258 660 7220 687 7193 C 714 7165 759 7149 831 7165 L 832 7162 L 832 7160 C 759 7143 712 7160 684 7189 C 655 7218 645 7257 645 7285 L 647 7285 Z M 832 7162 L 831 7165 C 876 7175 902 7192 915 7212 C 928 7232 927 7254 917 7276 C 897 7320 839 7359 778 7359 L 778 7361 L 778 7364 C 841 7364 900 7324 921 7278 C 932 7255 933 7231 919 7210 C 906 7188 878 7170 832 7160 L 832 7162 Z M 778 7361 L 778 7359 C 755 7359 727 7348 705 7337 C 694 7332 685 7326 678 7322 C 675 7320 672 7319 670 7317 C 669 7317 669 7316 668 7316 C 668 7316 668 7316 668 7316 C 668 7316 668 7316 668 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 667 7316 C 667 7316 667 7316 666 7318 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 665 7320 665 7320 665 7320 C 666 7321 667 7321 668 7322 C 669 7323 672 7324 676 7327 C 682 7331 692 7336 703 7342 C 725 7352 754 7364 778 7364 L 778 7361 Z M 666 7318 L 666 7315 L 638 7315 L 638 7318 L 638 7320 L 666 7320 L 666 7318 Z" />
+                    </svg>
+                    <p style="--cx:52.0%; --cy:55.1%; --f:17.6">Même le train me picore<br>le moral… encore
+                        un<br>retard, j’suis bon pour<br>la brochette !</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fond de Paris et Navigo -->
+        <section class="paris">
+            <svg class="vague" viewBox="0 7830 1280 1710" preserveAspectRatio="none">
+                <path fill="#4baf50"
+                    d="M 0 7835 C 293 7797 615 7785 615 7785 C 1032 7785 1282 7835 1282 7835 L 1282 9540 L 0 9540 Z" />
+                <path class="trait" d="M 0 7835 C 293 7797 615 7785 615 7785 C 1032 7785 1282 7835 1282 7835" />
+            </svg>
+            <svg class="pos paris-fond" viewBox="0 0 3840 1343" aria-hidden="true" style="--x:-1280; --y:7865; --l:3840" preserveAspectRatio="xMidYMax slice">
+            <g fill="#287127">
+                <rect x="0" y="1150" width="3840" height="200"/>
+                <path d="M 0,1250 L 0,1050 H 50 L 50,1030 H 120 L 120,1050 H 160 L 160,1020 H 220 L 220,1050 H 280 L 280,1000 H 320 L 320,1050 H 380 L 380,1020 H 420 L 420,1050 H 470 L 470,950 H 490 L 490,920 H 510 L 510,950 H 530 L 530,1050 H 600 L 600,1050 L 600,750 H 780 L 780,720 H 980 L 980,750 L 980,1050 H 940 L 940,840 Q 890,840 890,890 L 890,1050 H 640 L 640,890 Q 640,840 690,840 L 690,1050 H 1050 L 1050,1020 H 1100 L 1100,990 H 1150 L 1150,1020 H 1200 L 1200,1050 L 1320,1050 L 1360,950 L 1400,950 L 1420,700 L 1440,700 L 1460,400 L 1480,400 L 1495,120 L 1505,120 L 1520,400 L 1540,400 L 1560,700 L 1580,700 L 1600,950 L 1640,950 L 1680,1050 H 1580 L 1540,970 Q 1490,920 1440,970 L 1400,1050 H 1750 L 1750,1050 L 1750,750 H 1820 L 1820,620 H 1880 L 1880,750 H 1910 L 1910,580 L 1915,580 L 1915,750 H 1950 L 1950,620 H 2010 L 2010,750 L 2010,1050 H 2100 Q 2150,1000 2200,950 L 2200,820 H 2240 L 2240,780 H 2270 L 2270,720 H 2300 Q 2340,650 2340,550 Q 2340,450 2380,450 Q 2420,450 2420,550 Q 2420,650 2460,720 H 2490 L 2490,780 H 2520 L 2520,820 L 2520,950 Q 2580,1020 2650,1050 H 2750 L 2750,960 Q 2850,880 2950,880 Q 3050,880 3150,960 L 3150,1050 H 3220 L 3220,1010 H 3280 L 3280,980 H 3340 L 3340,1010 H 3400 L 3400,1030 H 3460 L 3460,1010 H 3550 L 3550,1030 H 3650 L 3650,1000 H 3750 L 3750,1040 H 3840 L 3840,1250 Z"/>
+            </g>
+        </svg>
+            <img class="pos bord-d soleil" src="images/soleil.png" alt="" style="--x:1029; --y:8470; --l:251">
+            <img class="pos bord-d" src="images/nuage-metro.png" alt="" style="--x:971; --y:7955; --l:309">
+            <img class="pos bord-g" src="images/nuage-metro-2.png" alt="" style="--x:0; --y:8414; --l:204">
+            <img class="pos bord-g image-cliquable" tabindex="0" src="images/ecran.png"
+                alt="Navigo toutes zones : 73 € en 2016, 75,20 € en 2021, 90,80 € actuellement"
+                style="--x:0; --y:7865; --l:1029">
+            <img class="pos bord-g" id="train" src="images/train.png" alt="" style="--x:0; --y:8734; --l:1239">
+            <img class="pos" src="images/rails-large.png" alt="" style="--x:-640; --y:9007; --l:2560">
+            <img class="pos coq-navigo" src="images/coq-navigo.png" alt="Le coq avec son pass Navigo cassé"
+                style="--x:0; --y:8922; --l:588">
+            <div class="pos bulle anim" style="--x:383; --y:9188; --l:405; --mx:560">
+                <svg viewBox="383 9188 405 250">
+                    <path
+                        d="M387 9389L400 9355C401 9297 454 9191 654 9226C905 9269 751 9435 581 9435C514 9435 426 9389 426 9389Z" />
+                    <path class="contour"
+                        d="M 387 9389 L 385 9388 L 383 9392 L 387 9392 L 387 9389 Z M 400 9355 L 402 9356 L 402 9355 L 402 9355 L 400 9355 Z M 654 9226 L 654 9228 L 654 9226 Z M 426 9389 L 427 9387 L 426 9387 L 426 9387 L 426 9389 Z M 387 9389 L 389 9390 L 402 9356 L 400 9355 L 397 9354 L 385 9388 L 387 9389 Z M 400 9355 L 402 9355 C 403 9327 416 9287 454 9258 C 492 9229 554 9211 654 9228 L 654 9226 L 655 9223 C 554 9206 490 9224 451 9254 C 412 9284 398 9326 397 9355 L 400 9355 Z M 654 9226 L 654 9228 C 716 9239 753 9257 771 9278 C 779 9289 783 9300 783 9311 C 784 9322 780 9334 773 9345 C 759 9368 732 9390 698 9406 C 664 9422 623 9433 581 9433 L 581 9435 L 581 9438 C 624 9438 665 9427 700 9411 C 735 9394 763 9372 777 9348 C 785 9336 789 9323 788 9311 C 788 9299 784 9286 774 9275 C 756 9253 718 9234 655 9223 L 654 9226 Z M 581 9435 L 581 9433 C 548 9433 510 9421 479 9410 C 464 9404 451 9398 442 9394 C 437 9392 433 9390 431 9389 C 430 9388 429 9388 428 9388 C 428 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 427 9387 C 427 9387 427 9387 426 9389 C 425 9391 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 425 9392 C 425 9392 425 9392 426 9392 C 426 9392 427 9393 429 9393 C 431 9395 435 9397 440 9399 C 449 9403 462 9409 477 9414 C 508 9426 547 9438 581 9438 L 581 9435 Z M 426 9389 L 426 9387 L 387 9387 L 387 9389 L 387 9392 L 426 9392 L 426 9389 Z" />
+                </svg>
+                <p style="--cx:49.9%; --cy:51.2%; --f:26">Comment je vais<br>faire pour rentrer<br>voir ma poulette ?!
+                </p>
+            </div>
+        </section>
+
+        <!-- Graphique 3 : la ligne de métro des prix -->
+        <section class="navigo">
+            <svg class="vague" viewBox="0 9540 1280 1010" preserveAspectRatio="none">
+                <rect x="0" y="9540" width="1280" height="1010" fill="#4baf50" />
+                <path fill="#004804"
+                    d="M 0 9630 C 149 9718 656 9630 656 9630 C 1162 9541 1280 9678 1280 9678 L 1280 10406 C 1134 10345 656 10406 656 10406 C 177 10467 0 10406 0 10406 Z" />
+            </svg>
+            <img class="pos bord-d carte-navigo" src="images/carte-navigo.png" alt=""
+                style="--x:998; --y:9480; --l:282">
+            <div class="pos carte carte-ligne" style="--x:294; --y:9680; --l:690">
+                <h2>La ligne « Prix du Navigo »</h2>
+                <p class="legende"><span class="bleu"></span> Toutes zones (dézonage depuis 2015) <span
+                        class="rouge"></span> Zones 1-2</p>
+                <svg id="ligne-navigo" viewBox="0 0 660 470" role="group"
+                    aria-label="Prix du forfait Navigo mensuel de 2009 à 2026"></svg>
+                <p class="info" id="info-navigo" aria-live="polite"></p>
+            </div>
+        </section>
+
+        <!-- La bougie -->
+        <section class="bougie scene" id="electricite">
+            <div class="case">
+                <div class="photo">
+                    <img class="fond" src="images/bougie.jpg" alt="Le coq dîne à la bougie, sa facture est impayée"
+                        width="2365" height="1760">
+                    <div class="lueur" aria-hidden="true"></div>
+                </div>
+                <div class="bulle anim" style="--px:69.9%; --py:26.4%; --pl:25.5%">
+                    <svg viewBox="919 10755 360 205">
+                        <path
+                            d="M923 10930L932 10900C930 10851 969 10757 1147 10773C1369 10793 1245 10944 1096 10955C1038 10960 957 10927 957 10927Z" />
+                        <path class="contour"
+                            d="M 923 10930 L 921 10929 L 920 10932 L 924 10932 L 923 10930 Z M 932 10900 L 935 10900 L 935 10900 L 935 10899 L 932 10900 Z M 1147 10773 L 1147 10775 L 1147 10773 Z M 957 10927 L 958 10925 L 958 10924 L 957 10925 L 957 10927 Z M 923 10930 L 926 10930 L 935 10900 L 932 10900 L 930 10899 L 921 10929 L 923 10930 Z M 932 10900 L 935 10899 C 934 10876 942 10841 974 10814 C 1005 10787 1058 10767 1147 10775 L 1147 10773 L 1147 10770 C 1058 10762 1003 10782 970 10810 C 938 10838 929 10875 930 10900 L 932 10900 Z M 1147 10773 L 1147 10775 C 1202 10780 1235 10794 1252 10810 C 1260 10818 1264 10827 1265 10837 C 1266 10846 1264 10856 1258 10866 C 1248 10887 1225 10907 1197 10923 C 1168 10939 1132 10950 1096 10953 L 1096 10955 L 1096 10958 C 1134 10955 1170 10943 1199 10927 C 1228 10911 1251 10890 1263 10869 C 1268 10858 1271 10847 1270 10836 C 1269 10826 1264 10816 1255 10807 C 1237 10789 1203 10776 1147 10770 L 1147 10773 Z M 1096 10955 L 1096 10953 C 1067 10955 1033 10948 1005 10941 C 992 10937 980 10933 972 10930 C 967 10928 964 10927 962 10926 C 961 10926 960 10925 959 10925 C 959 10925 959 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 958 10925 C 958 10925 958 10925 957 10927 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 956 10929 956 10929 C 956 10929 957 10929 957 10929 C 957 10929 957 10930 957 10930 C 958 10930 959 10930 960 10931 C 962 10932 966 10933 970 10934 C 978 10937 990 10941 1004 10945 C 1032 10953 1067 10960 1096 10958 L 1096 10955 Z M 957 10927 L 957 10925 L 923 10927 L 923 10930 L 924 10932 L 958 10929 L 957 10927 Z" />
+                    </svg>
+                    <p style="--cx:49.4%; --cy:52.7%; --f:18.5">Poulette a levé l’aile, le<br>compteur a sauté… je
+                        fonds<br>plus vite que cette bougie.<br>cocoriii-KO ! snifff</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Le noir -->
+        <section class="coupure">
+            <svg class="vague" viewBox="0 11340 1280 3403" preserveAspectRatio="none">
+                <path fill="#111111"
+                    d="M 0 11387 C 318 11353 642 11340 642 11340 C 966 11353 1284 11387 1284 11387 L 1284 14743 L 0 14743 Z" />
+            </svg>
+            <svg class="pos lumieres" viewBox="-1300 11340 3880 3403" aria-hidden="true"
+                style="--x:-1300; --y:11340; --l:3880">
+                <defs>
+                    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1280" y2="0">
+                        <stop offset="0" stop-color="#fde61f" stop-opacity="0.93" />
+                        <stop offset="1" stop-color="#fde61f" stop-opacity="0.25" />
+                    </linearGradient>
+                </defs>
+                <path fill="url(#beam)" d="M -760 12586 L 2580 13939 L 2580 15380 Z" />
+                <g class="halos">
+                    <path d="M -614 11433 L 438 12163 C 342 12143 132 12144 58 12306 Z" />
+                    <path d="M 875 12686 L 1889 11956 L 1212 12836 C 1150 12700 961 12679 875 12686 Z" />
+                </g>
+            </svg>
+
+            <img class="pos ampoule" src="images/ampoule.png" alt="Une ampoule grillée"
+                style="--x:378; --y:11297; --l:507">
+            <p class="pos clac anim" style="--x:725; --y:11668; --l:172">PFFFF ….<br>CLAC</p>
+            <img class="pos bord-d anim pop boum" src="images/boum-aie.png" alt="Aïe !"
+                style="--x:906; --y:11960; --l:374">
+
+            <div class="pos rond anim" style="--x:38; --y:12148; --l:594">
+                <p>Les prix à la consommation<br>de l’électricité ont augmenté<br>entre décembre 2020 et<br>octobre
+                    2021, de l’ordre<br>de 3 %</p>
+            </div>
+            <div class="pos rond anim" style="--x:633; --y:12682; --l:594">
+                <p class="long">L’évolution du prix de<br>l’électricité en France suit une<br>trajectoire ascendante
+                    depuis<br>plus de quinze ans. Entre 2007<br>et 2026, le prix du kWh a bondi<br>de près de 83 %,
+                    passant de<br>0,1061 € à 0,1940 € TTC.</p>
+            </div>
+            <p class="pos trve cadre" style="--x:605; --y:13362; --l:560; --h2:246">Le niveau moyen des TRVE
+                est<br>relevé de +5,98 € TTC/<br>mégawattheure. Cela représente<br>une augmentation moyenne<br>nette de
+                la facture d’électricité<br>d’environ 26€ TTC par an</p>
+
+            <img class="pos bord-g anim pop boum" src="images/boum-ouie.png" alt="Ouïeeee !"
+                style="--x:0; --y:13636; --l:542">
+            <img class="pos coq-lampe" src="images/coq-lampe.png" alt="Le coq avec sa lampe torche"
+                style="--x:813; --y:13769; --l:467">
+            <div class="pos bulle anim" style="--x:436; --y:13752; --l:404; --mx:420">
+                <svg viewBox="436 13752 404 290">
+                    <path
+                        d="M838 13982L825 13939C824 13868 772 13735 574 13778C326 13833 479 14039 646 14039C712 14039 799 13982 799 13982Z" />
+                    <path class="contour"
+                        d="M 838 13982 L 840 13981 L 841 13985 L 838 13985 L 838 13982 Z M 825 13939 L 823 13940 L 822 13940 L 822 13939 L 825 13939 Z M 574 13778 L 574 13781 L 574 13778 Z M 799 13982 L 798 13980 L 799 13980 L 799 13980 L 799 13982 Z M 838 13982 L 835 13983 L 823 13940 L 825 13939 L 827 13939 L 840 13981 L 838 13982 Z M 825 13939 L 822 13939 C 822 13904 809 13854 771 13818 C 734 13782 673 13759 574 13781 L 574 13778 L 573 13776 C 673 13754 736 13777 775 13814 C 813 13851 827 13903 827 13939 L 825 13939 Z M 574 13778 L 574 13781 C 512 13794 476 13817 459 13843 C 442 13869 443 13899 456 13928 C 484 13985 563 14037 646 14037 L 646 14039 L 646 14042 C 562 14042 481 13989 452 13930 C 438 13900 436 13868 455 13841 C 473 13813 511 13790 573 13776 L 574 13778 Z M 646 14039 L 646 14037 C 678 14037 716 14022 746 14008 C 761 14001 774 13994 783 13989 C 788 13986 792 13984 794 13982 C 795 13982 796 13981 797 13981 C 797 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 798 13980 C 798 13980 798 13980 799 13982 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 801 13984 801 13984 C 801 13984 800 13984 800 13984 C 800 13984 800 13985 800 13985 C 799 13985 798 13986 797 13987 C 794 13988 790 13990 786 13993 C 777 13998 764 14006 748 14013 C 718 14027 680 14042 646 14042 L 646 14039 Z M 799 13982 L 799 13980 L 838 13980 L 838 13982 L 838 13985 L 799 13985 L 799 13982 Z" />
+                </svg>
+                <p style="--cx:50.5%; --cy:48.6%; --f:24">J’ai plus une plume et ils<br>veulent que je
+                    paye<br>l’électricité ?! Manquerait<br>plus que je couve un œuf</p>
+            </div>
+
+            <!-- Graphique électricité -->
+            <div class="pos carte carte-bougies" style="--x:120; --y:14059; --l:694">
+                <h2>Évolution du prix moyen de l’électricité<br>pour un particulier en France de 2019 à 2024</h2>
+                <svg id="bougies" viewBox="0 0 640 340" role="group"
+                    aria-label="Prix moyen du kWh de 2019 à 2024"></svg>
+                <p class="info" id="info-bougies" aria-live="polite"></p>
+                <p class="source">Source : Hello Watt, d’après la CRE</p>
+            </div>
+        </section>
+
+        <!-- Ce qu'il faut retenir -->
+        <section class="bilan">
+            <h2>Ce qu’il faut retenir</h2>
+            <ul>
+                <li><b>Alimentation : +34 %</b> entre 2016 et 2025 (Insee).</li>
+                <li><b>Gazole : +87 %</b> et SP95 : +52 % entre 2016 et 2026 (Insee).</li>
+                <li><b>Navigo : +24 %</b>, de 73 € en 2016 à 90,80 € en 2026.</li>
+                <li><b>Électricité : environ +60 %</b> entre 2019 et 2024 (Hello Watt).</li>
+            </ul>
+        </section>
+
+        <footer>
+            <div class="pied">
+                <div>
+                    <img src="images/logo.png" alt="MOD2VIE">
+                    <p>L’inflation vue du poulailler.</p>
+                </div>
+                <div>
+                    <h3>Rubriques</h3>
+                    <a href="#aliments">Alimentation</a>
+                    <a href="#carburant">Carburant</a>
+                    <a href="#transport">Transport</a>
+                    <a href="#electricite">Électricité</a>
+                </div>
+                <div>
+                    <h3>Informations</h3>
+                    <a href="mentions-legales.html">Mentions légales</a>
+                    <a href="mentions-legales.html#donnees">Données personnelles</a>
+                    <a href="mentions-legales.html#sources">Sources et crédits</a>
+                </div>
+            </div>
+            <p class="sources">© MOD2VIE · Personnages fictifs · Sources : Insee, FCD, CRE, Île-de-France Mobilités</p>
+        </footer>
+    </div>
+
+    <!-- Graphique des carburants -->
+    <div class="popup popup-invisible" id="fenetre-carburant">
+        <div class="popup-boite" role="dialog" aria-modal="true" aria-label="Graphique des carburants">
+            <button class="cache-fenetre" aria-label="Fermer">×</button>
+            <h2>Le plein de Mr D. Plumé (50 litres)</h2>
+            <div class="choix">
+                <button data-carburant="sp95">SP95</button>
+                <button data-carburant="sp98">SP98</button>
+                <button data-carburant="gazole">Gazole</button>
+            </div>
+            <div id="gouttes"></div>
+            <p class="info" id="info-carburant" aria-live="polite"></p>
+            <p class="source">Source : Insee, prix moyens annuels (2026 : janvier à novembre)</p>
+        </div>
+    </div>
+
+
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/charger.js"></script>
+</body>
+
+</html>
